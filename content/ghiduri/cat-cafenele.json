@@ -1,0 +1,25 @@
+{
+ "title": "Cafenele în România 2027: ghid și orașe",
+ "description": "Ghid pentru alegerea unei cafenele în România: criterii, tipuri de cafea, locuri pentru lucru sau întâlniri și orașe cu liste de cafenele disponibile.",
+ "intro_html": "<p>Cafeneaua poate fi un loc de întâlnire, de lucru sau pur și simplu o pauză. Aici găsești orașele pentru care avem liste de cafenele, cu adresă, telefon și program, plus câteva idei pentru a alege locul potrivit.</p><p>Alege orașul din listă și compară cafenelele din zona ta.</p><p>Fiecare oraș are cartiere cu atmosferă diferită, așa că merită să încerci mai multe locuri înainte să îți alegi preferata.</p>",
+ "body_html": "<h2>Ce cauți într-o cafenea</h2>\n<p>Nu orice cafenea se potrivește oricărei ocazii. Gândește-te de la început la scop: o discuție liniștită, o ședință de lucru, o întâlnire cu prietenii sau doar o cafea rapidă la pachet.</p>\n<ul><li><strong>Atmosfera:</strong> muzica, nivelul de zgomot și gradul de aglomerare influențează conversația.</li><li><strong>Locuri și prize:</strong> dacă lucrezi pe laptop, întreabă dacă sunt prize și Wi-Fi.</li><li><strong>Programul:</strong> unele cafenele deschid dimineața devreme, altele funcționează până seara târziu.</li><li><strong>Meniul:</strong> pe lângă cafea, verifică opțiunile de ceai, deserturi, mic dejun sau băuturi vegetale.</li><li><strong>Terasa:</strong> utilă în sezonul cald; întreabă dacă este încălzită iarna.</li></ul>\n<h2>Tipuri de cafea pe scurt</h2>\n<p><strong>Espresso</strong> este baza: o băutură mică și concentrată. <strong>Americano</strong> adaugă apă caldă, <strong>cappuccino</strong> adaugă lapte spumat, iar <strong>latte</strong> are mai mult lapte. <strong>Filtru</strong> sau metodele alternative (V60, Aeropress) scot în evidență notele aromatice ale boabelor. Dacă nu ești sigur, cere recomandarea baristului.</p>\n<h2>Cafea de specialitate</h2>\n<p>Cafeaua de specialitate se referă la boabe de calitate superioară, prăjite și preparate cu atenție. Poți întreba de unde provin boabele, cât de proaspăt sunt prăjite și ce metodă recomandă baristul. Nu e nevoie de termeni complicați: spune doar dacă preferi gust mai acid, mai amar sau mai dulce.</p>\n<h2>Prețuri orientative</h2>\n<p>Orientativ, un espresso costă între 8 și 15 lei, iar o cafea cu lapte între 12 și 25 lei, în funcție de oraș și local. Prețurile pot fi mai mari în zonele centrale sau turistice.</p>\n<h2>Sfaturi practice</h2>\n<ol><li>Dacă ai întâlnire de afaceri, alege un local mai liniștit și vino cu zece minute mai devreme.</li><li>Dacă mergi în grup, verifică dacă se pot face rezervări.</li><li>Dacă ai alergii sau intoleranțe, întreabă despre alternativele de lapte și ingrediente.</li><li>La pachet, întreabă dacă poți folosi recipientul propriu.</li></ol>\n<h2>Orașe cu liste</h2>\n<p>Poți începe cu <a href=\"/cafenele/bucuresti/\">cafenelele din București</a>, <a href=\"/cafenele/cluj-napoca/\">Cluj-Napoca</a> sau <a href=\"/cafenele/iasi/\">Iași</a>, în funcție de unde te afli.</p>\n<p>Informațiile din liste provin din surse publice; confirmă programul înainte de deplasare.</p><h2>Cafeneaua ca spațiu de lucru</h2><p>Tot mai mulți oameni lucrează de la cafenea. Fii respectuos: consumă periodic, evită apelurile lungi cu voce tare și folosește căștile. Dacă ai nevoie de liniște pentru ore în șir, alege orele mai puțin aglomerate, de obicei dimineața. Întreabă personalul dacă există reguli privind laptopurile în anumite intervale, în special în weekend.</p><h2>Cafeaua acasă</h2><p>Multe cafenele vând și boabe proaspăt prăjite. Întreabă data prăjirii, cere cafeaua măcinată potrivit metodei tale de preparare (filtru, espressor, ibric) și păstreaz-o într-un recipient închis, ferit de lumină, căldură și umezeală.</p><h2>Cafeaua și somnul</h2><p>Cofeina rămâne în organism ore întregi, așa că cine are somn agitat face bine să evite cafeaua după-amiaza târziu. Dacă îți place gustul, cere varianta decofeinizată. Femeile însărcinate și persoanele cu afecțiuni cardiace ar trebui să discute cu medicul despre cantitatea zilnică potrivită.</p>",
+ "faq": [
+  {
+   "q": "Cum aleg o cafenea pentru lucru?",
+   "a": "Caută un loc cu Wi-Fi, prize și un nivel de zgomot rezonabil. Întreabă dacă există o limită de timp pentru stat la masă."
+  },
+  {
+   "q": "Ce este cafeaua de specialitate?",
+   "a": "Cafea din boabe de calitate superioară, prăjite și preparate cu atenție. Baristul îți poate recomanda metoda potrivită."
+  },
+  {
+   "q": "Cât costă o cafea?",
+   "a": "Orientativ, între 8 și 25 lei, în funcție de tip, local și oraș."
+  },
+  {
+   "q": "Cafenelele au program de weekend?",
+   "a": "Multe da, dar programul variază. Verifică în lista orașului sau sună înainte."
+  }
+ ],
+ "updated": "2026-11-30"
+}

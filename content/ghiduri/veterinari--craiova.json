@@ -1,0 +1,25 @@
+{
+ "title": "Veterinari în Craiova 2027: cabinete și sfaturi",
+ "description": "Cabinete și clinici veterinare din Craiova cu adresă, telefon și program. Cum alegi medicul veterinar, vaccinuri, urgențe și ce să aduci la consultație.",
+ "intro_html": "<p>Dacă ai un câine, o pisică sau alt animal de companie în Craiova, e bine să ai un medic veterinar de încredere înainte să apară o urgență. Lista de mai sus conține adresa, telefonul și programul cabinetelor, acolo unde sunt cunoscute.</p><p>Pentru urgențe, sună mai întâi și anunță simptomele, ca echipa să se pregătească.</p><p>Dacă ai mai multe animale, anunță cabinetul când programezi, pentru a rezerva suficient timp și pentru a evita contactul între animale în sala de așteptare.</p>",
+ "body_html": "<h2>Cum alegi un cabinet veterinar</h2>\n<p>Un medic veterinar este partenerul tău pe termen lung: ține evidența vaccinărilor, a deparazitărilor și a istoricului medical al animalului. Contează comunicarea, răbdarea și claritatea explicațiilor.</p>\n<ul><li><strong>Specia animalului:</strong> câinii și pisicile sunt tratați în aproape toate cabinetele; pentru păsări, rozătoare, iepuri sau reptile, întreabă dacă medicul are experiență.</li><li><strong>Dotarea:</strong> radiografie, ecografie, analize de laborator în cabinet fac diferența la diagnostic.</li><li><strong>Programul de urgență:</strong> afla din timp dacă există gardă sau număr de urgență în afara orelor de program.</li><li><strong>Internare:</strong> dacă animalul necesită supraveghere, întreabă dacă cabinetul are spațiu de internare.</li><li><strong>Tarifele:</strong> cere estimarea costurilor înainte de investigații sau intervenții.</li></ul>\n<h2>Vaccinări și deparazitare</h2>\n<p>Puii se vaccinează după o schemă stabilită de medic, iar adulții primesc rapeluri periodice. Antirabica este obligatorie pentru câini și recomandată pentru pisici, în condițiile prevăzute de legislația în vigoare. Deparazitarea internă și externă se face regulat, după recomandarea medicului, în funcție de vârstă, greutate și stil de viață. Ia carnetul de sănătate la fiecare vizită.</p>\n<h2>Microcipare și acte</h2>\n<p>Câinii trebuie identificați prin microcip și înregistrați în registrul național. Pentru călătorii în străinătate ai nevoie de pașaport pentru animal și de vaccinuri la zi; verifică din timp cerințele țării de destinație, pentru că ele se pot schimba.</p>\n<h2>Prețuri orientative</h2>\n<p>Orientativ, o consultație veterinară de bază poate costa între 80 și 200 lei, iar un vaccin între 80 și 200 lei, în funcție de tip și cabinet. Analizele, imagistica și intervențiile chirurgicale depind de caz. Cere întotdeauna o estimare.</p>\n<h2>Urgențe veterinare</h2>\n<p>Intoxicațiile, traumatismele, convulsiile, dificultățile de respirație, vărsăturile repetate sau imposibilitatea de a urina sunt situații în care trebuie să mergi la medic imediat. Sună la cabinet, descrie simptomele și nu administra medicamente pentru oameni animalului, pentru că multe sunt toxice.</p>\n<h2>Ce aduci la consultație</h2>\n<ol><li>Carnetul de sănătate sau pașaportul.</li><li>O listă cu simptomele și momentul apariției lor.</li><li>Informații despre hrană și medicamente administrate.</li><li>Pentru câini, lesă; pentru pisici, transportor.</li></ol>\n<p>Pentru produse și hrană, vezi <a href=\"/pet-shop/craiova/\">pet shop-urile din Craiova</a>. Informațiile sunt generale și nu înlocuiesc diagnosticul unui medic veterinar.</p><h2>Hrana și greutatea</h2><p>Obezitatea este una dintre cele mai frecvente probleme ale animalelor de companie. Cântărește animalul periodic și discută cu medicul despre porții și tipul de hrană potrivit vârstei. Evită resturile de la masă: ciocolata, strugurii, ceapa, usturoiul și alte alimente pot fi toxice. Asigură-i mereu apă proaspătă.</p><h2>Sterilizarea</h2><p>Sterilizarea reduce riscul unor afecțiuni și previne nașterile nedorite. Momentul potrivit depinde de specie, rasă și vârstă, așa că discută cu medicul veterinar și cere informații despre pregătirea dinainte de operație, de exemplu postul alimentar, și despre îngrijirea de după.</p><h2>Prima vizită cu un pui</h2><p>Dacă ai adoptat recent un animal, programează o vizită de control în primele zile. Medicul îl examinează, verifică dacă are paraziți și stabilește calendarul vaccinărilor. Adu cu tine orice informație primită de la adăpost sau crescător.</p>",
+ "faq": [
+  {
+   "q": "Cât de des trebuie vaccinat un câine adult?",
+   "a": "De regulă anual, după schema stabilită de medicul veterinar și după tipul vaccinului."
+  },
+  {
+   "q": "Ce fac dacă animalul mi s-a îmbolnăvit noaptea?",
+   "a": "Sună la cabinetele cu gardă sau la un număr de urgență. Dacă situația este gravă, nu amâna deplasarea."
+  },
+  {
+   "q": "Pot da animalului medicamente de uz uman?",
+   "a": "Nu fără indicația medicului veterinar. Multe medicamente sunt toxice pentru animale."
+  },
+  {
+   "q": "Ce acte îmi trebuie pentru o călătorie cu animalul?",
+   "a": "De obicei microcip, pașaport și vaccinuri la zi. Cerințele depind de destinație, așa că verifică din timp."
+  }
+ ],
+ "updated": "2026-11-30"
+}
