@@ -1,0 +1,25 @@
+{
+ "title": "Service auto în București 2027: ghid pentru alegere",
+ "description": "Service-uri auto din București cu adresă, telefon și program. Cum alegi un atelier, ce întrebi înainte de reparație și cum eviți surprizele la factură.",
+ "intro_html": "<p>București are o rețea mare de service-uri auto, de la ateliere mici de cartier până la service-uri specializate pe anumite mărci. Lista de mai sus îți arată adresa, telefonul și programul fiecăruia, ca să alegi unul accesibil din zona ta.</p><p>Înainte să lași mașina, cere o estimare scrisă și o programare; așa eviți așteptările lungi și costurile neașteptate.</p>",
+ "body_html": "<h2>Cum alegi un service auto în București</h2>\n<p>Traficul din capitală face ca distanța să conteze: un service în apropierea casei sau a biroului îți economisește timp la predare și la ridicare. Dar locația nu e suficientă; contează cât de clar îți explică mecanicul problema și ce îți propune.</p>\n<h3>Ce să verifici</h3>\n<ul><li><strong>Specializarea:</strong> pentru electrică, transmisii automate, sisteme hibride sau electrice, caută un atelier care lucrează constant cu acele tehnologii.</li><li><strong>Diagnoza:</strong> întreabă dacă folosesc tester de diagnoză și cât costă aceasta, și dacă se scade din reparație.</li><li><strong>Piesele:</strong> cere să știi dacă sunt originale, echivalente de calitate sau second-hand și ce garanție au.</li><li><strong>Estimarea scrisă:</strong> manoperă și piese pe linii separate, cu mențiunea că orice depășire se aprobă de tine.</li><li><strong>Garanția lucrării:</strong> întreabă pe ce perioadă și în ce condiții se acordă.</li></ul>\n<h2>Înainte să lași mașina</h2>\n<ol><li>Descrie simptomele cât mai exact: când apare zgomotul, la ce viteză, rece sau cald.</li><li>Fotografiază bordul (kilometraj, martori aprinși) și starea exterioară.</li><li>Cere un document de predare-primire.</li><li>Cere să ți se returneze piesele înlocuite, dacă vrei să le vezi.</li><li>Scoate obiectele personale și valorile din mașină.</li></ol>\n<h2>Întreținere de rutină</h2>\n<p>Schimbul de ulei și filtre, verificarea frânelor, a suspensiei și a bateriei sunt lucrări frecvente. Urmează intervalele din cartea tehnică a mașinii. Înainte de iarnă, verifică bateria, anvelopele, lichidul de parbriz și sistemul de răcire; pentru roți vezi și <a href=\"/vulcanizari/bucuresti/\">vulcanizările din București</a>.</p>\n<h2>Costuri orientative</h2>\n<p>Prețurile variază mult în funcție de marcă, piese și service. O revizie simplă poate costa, orientativ, de la câteva sute de lei, iar reparațiile la transmisie sau motor pot ajunge la sume mult mai mari. Nu te baza pe cifre generale: cere o ofertă pentru mașina ta. Pentru o reparație scumpă, ia în calcul o a doua părere.</p>\n<h2>ITP și acte</h2>\n<p>Pentru inspecția tehnică periodică (ITP) se merge la o stație autorizată, nu la orice service. Dacă mașina a fost respinsă, service-ul te poate ajuta cu remedierea defectelor consemnate, apoi te reprogramezi la stație. Păstrează facturile de service; ajută la istoricul mașinii în caz de revânzare.</p>\n<h2>Semne că ai nevoie urgent de service</h2>\n<ul><li>martori de motor, frână sau ulei aprinși;</li><li>zgomote metalice la frânare sau vibrații în volan;</li><li>scurgeri de lichide sub mașină;</li><li>supraîncălzire sau fum din capotă.</li></ul>\n<p>În aceste cazuri nu continua drumul; sună un serviciu de asistență rutieră sau un service din listă.</p>\n<h2>Mașini electrice și hibride</h2><p>Numărul de mașini hibride și electrice crește și în București. Dacă ai un astfel de vehicul, întreabă explicit dacă atelierul are personal instruit pentru sisteme de înaltă tensiune. Lucrările pe bateria de tracțiune nu trebuie făcute în ateliere neautorizate, din motive de siguranță.</p><h2>Cum eviți conflictele</h2><p>Păstrează toate documentele: estimarea, factura și garanția. Dacă după reparație problema persistă, revino cât mai repede și cere remedierea conform garanției. În caz de dezacord, poți apela la Protecția Consumatorilor.</p>\n<p><em>Informațiile sunt generale și nu înlocuiesc diagnoza unui mecanic.</em></p>",
+ "faq": [
+  {
+   "q": "Ce întreb la un service înainte de o reparație?",
+   "a": "Cere o estimare scrisă cu piese și manoperă, tipul pieselor, durata lucrării și garanția oferită."
+  },
+  {
+   "q": "Trebuie să mă programez la service?",
+   "a": "De obicei da, mai ales pentru lucrări complexe. Pentru probleme simple unele ateliere primesc și fără programare; <strong>sună înainte</strong>."
+  },
+  {
+   "q": "Pot cere piesele înlocuite înapoi?",
+   "a": "Da, poți cere să ți se returneze piesele schimbate; spune asta la predarea mașinii."
+  },
+  {
+   "q": "Service-ul face și ITP?",
+   "a": "ITP se face doar la stații autorizate. Service-ul poate remedia defectele constatate."
+  }
+ ],
+ "updated": "2026-12-01"
+}

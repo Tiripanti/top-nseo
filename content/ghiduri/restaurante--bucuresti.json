@@ -1,0 +1,25 @@
+{
+ "title": "Restaurante în București 2027: cum alegi unde mănânci",
+ "description": "Restaurante din București cu adresă, telefon și program. Sfaturi pentru rezervări, mese de grup, dietă specială și ora de vârf în weekend.",
+ "intro_html": "<p>București are o ofertă de restaurante foarte variată: bucătărie tradițională românească, internațională, de la locuri mici de cartier la restaurante mari pentru evenimente. Lista de mai sus îți arată adresa, telefonul și programul fiecăruia.</p><p>Pentru weekend, sărbători sau grupuri mai mari, sună și rezervă: multe locuri se ocupă din timp.</p>",
+ "body_html": "<h2>Cum alegi un restaurant în București</h2>\n<p>Alege în funcție de ocazie: prânz rapid în pauza de la birou, cină în doi, masă cu familia sau eveniment. Distanța, zgomotul, parcarea și timpul de așteptare sunt la fel de importante ca meniul.</p>\n<h3>Criterii practice</h3>\n<ul><li><strong>Meniul:</strong> verifică dacă există opțiuni pentru vegetarieni, vegani sau persoane cu alergii. Dacă ai o intoleranță severă, anunță din timp și întreabă personalul despre ingrediente.</li><li><strong>Programul:</strong> unele restaurante închid între prânz și cină sau sunt închise o zi pe săptămână.</li><li><strong>Locul:</strong> terasă, grădină, spațiu pentru copii, acces pentru persoane cu dizabilități.</li><li><strong>Parcarea:</strong> în centru și în zonele aglomerate poți avea dificultăți; ia în calcul transportul public sau un taxi.</li><li><strong>Plata:</strong> întreabă dacă se acceptă card, tichete de masă sau plata separată.</li></ul>\n<h2>Rezervarea</h2>\n<p>Pentru vineri și sâmbătă seara, de sărbători sau pentru grupuri de peste 5-6 persoane, rezervarea este aproape obligatorie. Spune numărul de persoane, ora, dacă ai copii mici sau nevoi speciale și dacă dorești loc în interior sau pe terasă. Anunță dacă întârzii sau anulezi.</p>\n<h2>Evenimente și grupuri</h2>\n<p>Pentru zile de naștere, botezuri sau mese de firmă, cere din timp meniul de grup, prețul pe persoană, avansul necesar și condițiile de anulare. Cere totul în scris. Discută și despre muzică, program și posibilitatea de a aduce tort.</p>\n<h2>Prânz în timpul săptămânii</h2>\n<p>Multe restaurante oferă meniuri de prânz la preț fix, de regulă cu supă sau ciorbă, fel principal și uneori desert. Sunt o variantă practică; întreabă ce intervale orare se aplică. Prețurile diferă mult: orientativ, un meniu de prânz poate ieși mai ieftin decât o comandă la lista de preparate.</p>\n<h2>Livrare și ridicare</h2>\n<p>Dacă preferi să mănânci acasă, întreabă dacă restaurantul livrează sau dacă poți comanda pentru ridicare. Verifică timpul estimat, taxa de livrare și cum se păstrează temperatura mâncării.</p>\n<h2>Sfaturi pentru o masă reușită</h2>\n<ol><li>Citește meniul și gramajele; întreabă despre preparatele zilei.</li><li>Verifică nota și ce este inclus (serviciu, pâine, apă).</li><li>Spune imediat dacă ceva nu este în regulă; personalul poate rezolva pe loc.</li><li>Pentru alergii, nu te baza doar pe descrierea din meniu.</li></ol>\n<h2>Pentru o cafea sau desert</h2>\n<p>Dacă te interesează doar o cafea sau o gustare, vezi <a href=\"/cafenele/bucuresti/\">cafenelele din București</a>. Pentru ocazii mai lungi, caută și <a href=\"/hoteluri/bucuresti/\">hotelurile din oraș</a> care oferă restaurant.</p>\n<h2>Cartiere și atmosferă</h2><p>Centrul vechi, zona Dorobanți-Floreasca și cartierele din jurul parcurilor au ofertă bogată, dar prețurile sunt de regulă mai mari. În zonele rezidențiale, precum Drumul Taberei, Titan sau Berceni, găsești restaurante de cartier cu porții generoase și atmosferă relaxată. Alege după ocazie, nu doar după zonă.</p><h2>Dacă mergi cu copii</h2><p>Întreabă dacă există scaun pentru copii, meniu dedicat și spațiu de joacă. Mesele în familie merg mai bine la ore mai puțin aglomerate, în special duminica la prânz, când multe restaurante sunt pline.</p>\n<p><em>Informațiile sunt orientative; programul și meniurile se pot schimba, deci confirmă telefonic.</em></p>",
+ "faq": [
+  {
+   "q": "Trebuie să fac rezervare?",
+   "a": "Pentru weekend, sărbători și grupuri mari, da. În timpul săptămânii, mai ales la prânz, de multe ori nu este necesar, dar <strong>sună înainte</strong>."
+  },
+  {
+   "q": "Pot găsi restaurante deschise târziu?",
+   "a": "Unele funcționează după miezul nopții, în special în centru. Verifică programul din listă."
+  },
+  {
+   "q": "Ce fac dacă am alergii alimentare?",
+   "a": "Anunță personalul înainte de comandă și întreabă despre ingrediente și contaminarea încrucișată."
+  },
+  {
+   "q": "Cum organizez o masă pentru un grup?",
+   "a": "Cere din timp meniu de grup, preț pe persoană, avans și condiții de anulare, de preferat în scris."
+  }
+ ],
+ "updated": "2026-12-01"
+}

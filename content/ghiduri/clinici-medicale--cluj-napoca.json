@@ -1,0 +1,25 @@
+{
+ "title": "Clinici medicale în Cluj-Napoca 2027: ghid de alegere",
+ "description": "Clinici medicale din Cluj-Napoca cu adresă, telefon și program. Cum alegi o clinică, ce acte ai nevoie și cum te pregătești pentru consult.",
+ "intro_html": "<p>Cluj-Napoca este un centru medical important în Transilvania, cu clinici private, policlinici și centre de investigații. Lista de mai sus îți arată adresa, telefonul și programul, ca să compari ușor opțiunile din zona ta.</p><p>Programarea prealabilă este regula; sună și întreabă ce specialități sunt disponibile, dacă există contract cu casa de asigurări și ce documente trebuie să aduci.</p>",
+ "body_html": "<h2>Cum alegi o clinică medicală</h2>\n<p>O clinică bună nu înseamnă neapărat cea mai mare sau cea mai scumpă. Pentru un consult de rutină contează accesul rapid, o programare realistă și un medic care are timp să te asculte. Pentru investigații complexe contează dotarea și experiența echipei.</p>\n<h3>Întrebări utile la telefon</h3>\n<ul><li>Ce specialități sunt disponibile și cât de repede pot primi o programare?</li><li>Cât costă consultul și ce include (investigații, ecografie, recomandări scrise)?</li><li>Aveți contract cu casa de asigurări de sănătate pentru unele servicii?</li><li>Se eliberează bilet de trimitere, rețete și adeverințe?</li><li>Pot primi rezultatele online sau în format tipărit?</li></ul>\n<h2>Cum te pregătești pentru consult</h2>\n<ol><li>Notează simptomele: de când apar, cât durează, ce le agravează sau le ameliorează.</li><li>Adu cartea de identitate, cardul de sănătate și, dacă ai, bilet de trimitere.</li><li>Adu analizele și investigațiile anterioare, într-un dosar ordonat.</li><li>Fă o listă cu medicamentele și suplimentele pe care le iei.</li><li>Pregătește câteva întrebări pentru medic, ca să nu uiți nimic.</li></ol>\n<h2>Analize și investigații</h2>\n<p>Multe clinici oferă recoltare de analize, ecografii, electrocardiogramă sau alte investigații. Pentru analize cu recoltare de sânge, întreabă dacă e nevoie de repaus alimentar și cât timp înainte. Respectă indicațiile, pentru că ele influențează rezultatele.</p>\n<h2>Costuri orientative</h2>\n<p>Tarifele consultațiilor private diferă după specialitate, medic și clinică. Orientativ, un consult de specialitate poate costa de la câteva sute de lei, iar investigațiile complexe sunt mai scumpe. Cere tariful exact înainte de programare și întreabă dacă există pachete sau controale periodice.</p>\n<h2>Urgențe</h2>\n<p>Clinicile private nu înlocuiesc unitatea de primiri urgențe. Pentru dureri în piept, dificultăți de respirație, pierderea cunoștinței, semne de accident vascular sau traumatisme grave, sună la <strong>112</strong>.</p>\n<h2>Rețete și farmacii</h2>\n<p>După consult, medicamentele se iau din farmacie pe baza rețetei. Vezi și <a href=\"/farmacii/cluj-napoca/\">farmaciile din Cluj-Napoca</a>. Pentru probleme dentare, poți consulta <a href=\"/stomatologi/cluj-napoca/\">stomatologii din oraș</a>.</p>\n<h2>Medicină de familie și specialități</h2><p>Primul pas, pentru multe probleme, este medicul de familie, care te poate trimite la specialist și poate coordona investigațiile. În clinicile private poți ajunge direct la specialist, dar un bilet de trimitere este necesar dacă vrei servicii decontate. Dacă ai afecțiuni cronice, un medic care îți cunoaște istoricul este mai valoros decât consulturi izolate la clinici diferite.</p><h2>Controale periodice</h2><p>Multe clinici oferă pachete de control pentru adulți, cu analize de bază și consult. Întreabă ce include pachetul și ce investigații sunt recomandate la vârsta ta.</p>\n<h2>Confidențialitate și documente</h2><p>Ai dreptul să ceri o copie a fișei medicale, a rezultatelor și a recomandărilor scrise. Păstrează-le într-un dosar sau în format electronic, ca să le poți arăta altui medic. Întreabă cum sunt protejate datele tale personale și dacă rezultatele pot fi trimise pe e-mail în siguranță. Dacă un tratament îți este propus fără explicații clare, cere detalii sau o a doua opinie.</p>\n<p><em>Textul este informativ și nu constituie sfat medical. Consultă întotdeauna un medic.</em></p>",
+ "faq": [
+  {
+   "q": "Am nevoie de bilet de trimitere?",
+   "a": "Pentru servicii decontate de casa de asigurări, da, de regulă. Pentru consultațiile private, de obicei nu; confirmă la programare."
+  },
+  {
+   "q": "Pot merge fără programare?",
+   "a": "Majoritatea clinicilor lucrează pe bază de programare. Unele primesc și fără, dar cu timp de așteptare. <strong>Sună înainte</strong>."
+  },
+  {
+   "q": "Ce aduc la prima vizită?",
+   "a": "Actul de identitate, cardul de sănătate, analizele anterioare și lista medicamentelor pe care le iei."
+  },
+  {
+   "q": "Ce fac în caz de urgență?",
+   "a": "Sună la <strong>112</strong> sau mergi la unitatea de primiri urgențe, nu la o clinică privată."
+  }
+ ],
+ "updated": "2026-12-01"
+}
