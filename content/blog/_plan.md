@@ -3,8 +3,9 @@
 ## Publicate
 - 2026-11-30 — program-farmacii-magazine-craciun-revelion-2026
 
+- 2026-12-01 — anvelope-de-iarna-obligatorii-amenzi-2027
+
 ## Coadă
-1. anvelope de iarnă obligații legale și amenzi
 2. cât costă ITP-ul și ce acte îți trebuie
 3. farmacii de gardă și non-stop: cum le găsești
 4. cât costă un implant dentar
