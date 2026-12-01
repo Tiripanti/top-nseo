@@ -1,0 +1,25 @@
+{
+ "title": "Farmacii în Iași 2027: program, gărzi, ghid",
+ "description": "Farmacii din Iași cu adresă, telefon și program. Cum găsești o farmacie deschisă târziu sau în weekend și ce verifici înainte de deplasare.",
+ "intro_html": "<p>Iași are farmacii în toate zonele orașului, de la Copou și Centru până la Tătărași, Păcurari, Nicolina și Podu Roș. Lista de mai sus îți arată adresa, telefonul și programul, când acestea sunt disponibile.</p><p>Fiind un centru universitar și medical important, orașul primește pacienți din toată Moldova, ceea ce face ca unele medicamente specifice să fie mai solicitate. Sună înainte, dacă ai nevoie de un produs anume.</p>",
+ "body_html": "<h2>Cum alegi farmacia potrivită în Iași</h2>\n<p>Pentru produse uzuale poți merge la farmacia cea mai apropiată. Dacă ai însă o rețetă pentru un tratament de lungă durată, merită să stabilești o farmacie de încredere unde să mergi constant, pentru că aici se păstrează un istoric al tratamentelor, iar farmacistul poate observa mai ușor eventuale interacțiuni.</p>\n<h3>Ce poți urmări</h3>\n<ul><li><strong>Programul:</strong> multe farmacii închid seara, iar unele lucrează și duminica. Verifică orarul în listă și confirmă telefonic.</li>\n<li><strong>Compensarea:</strong> pentru rețete compensate, întreabă dacă farmacia are contract cu Casa de Asigurări de Sănătate Iași.</li>\n<li><strong>Disponibilitatea:</strong> pentru medicamente mai rare, întreabă dacă pot fi comandate și în cât timp.</li>\n<li><strong>Discuția cu farmacistul:</strong> pune întrebări despre mod de păstrare, momentul administrării din prospect și posibile interacțiuni, dar nu aștepta de la el diagnostic sau schimbarea tratamentului prescris.</li>\n<li><strong>Accesul:</strong> în zonele aglomerate, cum este Centrul sau zona Palas, parcarea poate fi limitată; transportul în comun sau mersul pe jos pot fi mai simple.</li></ul>\n<h2>Seara, noaptea și în weekend</h2>\n<p>Nu toate farmaciile au program prelungit. Dacă ai nevoie de ceva după ora 21:00 sau duminica, caută în listă unitățile cu orar extins și sună pentru confirmare. De sărbători, programul se modifică, așa că planifică din timp achiziția medicamentelor cronice, mai ales înainte de Crăciun și de Anul Nou.</p>\n<h2>Ce documente și informații să ai la tine</h2>\n<ul><li>rețeta medicală, dacă produsul se eliberează cu prescripție;</li>\n<li>cardul de sănătate și buletinul, pentru compensare;</li>\n<li>denumirea exactă a medicamentului și doza prescrisă de medic;</li>\n<li>lista medicamentelor și suplimentelor pe care le iei, inclusiv cele fără rețetă.</li></ul>\n<h2>Câteva reguli de siguranță</h2>\n<p>Nu opri și nu schimba un tratament prescris fără să discuți cu medicul. Respectă intervalul dintre doze și nu depăși cantitățile din prospect. Verifică data de expirare și păstrează medicamentele conform instrucțiunilor, ferit de copii. Dacă apar reacții adverse neobișnuite, contactează medicul sau, în caz grav, apelează 112.</p>\n<h2>Produse de îngrijire și suplimente</h2>\n<p>Pe lângă medicamente, farmaciile vând dermatocosmetice, produse pentru bebeluși și suplimente. Suplimentele nu înlocuiesc tratamentul și nu au efecte garantate. Întreabă medicul dacă ai o afecțiune sau urmezi un tratament.</p>\n<h2>Cum păstrezi medicamentele acasă</h2><p>Păstrează medicamentele în ambalajul original, cu prospectul, într-un loc uscat, ferit de lumină și de căldură și inaccesibil copiilor. Nu le ține în baie, unde umezeala le poate strica. Notează data deschiderii pentru siropuri și picături, care au termen de utilizare mai scurt după deschidere. Medicamentele expirate pot fi predate, de obicei, la farmacii care participă la colectarea lor; întreabă unitatea din apropiere.</p><p>Dacă faci drumuri dese între Iași și alte localități din județ, ține o mică trusă de bază, dar nu o completa cu antibiotice rămase de la tratamente anterioare: acestea se iau doar la recomandarea medicului.</p><h2>Despre listă</h2>\n<p>Datele sunt colectate din surse publice și pot fi incomplete. Ghidul este informativ și nu înlocuiește sfatul medicului sau al farmacistului. Pentru consulturi dentare vezi și <a href=\"/stomatologi/iasi/\">stomatologii din Iași</a>.</p>",
+ "faq": [
+  {
+   "q": "Pot găsi o farmacie deschisă duminica în Iași?",
+   "a": "Da, unele farmacii lucrează și duminica sau au program prelungit. Verifică lista și sună pentru confirmare."
+  },
+  {
+   "q": "Ce fac dacă medicamentul nu este în stoc?",
+   "a": "Întreabă farmacistul dacă poate fi comandat și în cât timp. Pentru un înlocuitor, cere sfatul medicului sau al farmacistului."
+  },
+  {
+   "q": "Am nevoie de rețetă pentru toate medicamentele?",
+   "a": "Nu. Multe produse se eliberează fără rețetă, dar altele cer prescripție, iar farmacia nu le poate elibera fără ea."
+  },
+  {
+   "q": "Pot returna un medicament cumpărat?",
+   "a": "De regulă, medicamentele eliberate nu se returnează din motive de siguranță. Verifică politica farmaciei înainte de achiziție."
+  }
+ ],
+ "updated": "2026-12-01"
+}

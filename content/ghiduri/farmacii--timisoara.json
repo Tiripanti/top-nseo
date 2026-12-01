@@ -1,0 +1,25 @@
+{
+ "title": "Farmacii în Timișoara 2027: program, gărzi, ghid",
+ "description": "Farmacii din Timișoara cu adresă, telefon și program. Cum găsești o farmacie deschisă seara sau în weekend și ce să întrebi înainte să pleci.",
+ "intro_html": "<p>Timișoara are farmacii în toate cartierele, de la zona Iosefin și Cetate până la Circumvalațiunii și Mehala. Lista de mai sus îți arată adresa, telefonul și programul fiecăreia, când acestea sunt disponibile.</p><p>Pentru o urgență sau un program prelungit, sună înainte de deplasare: stocul și orarul pot diferi între unități, mai ales în weekend și de sărbători.</p>",
+ "body_html": "<h2>Cum alegi o farmacie în Timișoara</h2>\n<p>Pentru nevoi curente, cea mai apropiată farmacie este de obicei alegerea potrivită. Dacă însă ai o rețetă cu un medicament mai puțin obișnuit sau un tratament cronic, merită să suni înainte și să întrebi dacă produsul este în stoc, pentru a nu face drumuri degeaba.</p>\n<h3>Criterii utile</h3>\n<ul><li><strong>Programul:</strong> multe farmacii închid la 20:00-21:00, iar unele rămân deschise până mai târziu sau în weekend. Verifică orarul în listă și confirmă telefonic.</li>\n<li><strong>Medicamente compensate:</strong> dacă ai rețetă cu compensare, întreabă dacă farmacia are contract cu Casa de Asigurări de Sănătate.</li>\n<li><strong>Stocul:</strong> pentru produse specifice, de exemplu medicamente pentru copii sau suplimente recomandate de medic, cere informații despre disponibilitate.</li>\n<li><strong>Consultanța:</strong> farmacistul poate explica modul de administrare scris pe prospect, interacțiunile cunoscute și condițiile de păstrare.</li>\n<li><strong>Accesibilitatea:</strong> în centrul Timișoarei parcarea poate fi dificilă, iar tramvaiul sau bicicleta ajung adesea mai repede.</li></ul>\n<h2>Farmacii de gardă, seara și în weekend</h2>\n<p>În România nu toate farmaciile au program non-stop. Dacă ai nevoie de un medicament noaptea sau duminica, sună mai întâi la farmaciile care anunță un program extins sau la cele marcate în listă ca deschise la orele respective. Orarele de sărbători legale diferă, așa că verifică din timp înainte de Crăciun, Revelion sau Paște.</p>\n<h2>Ce să ai la tine</h2>\n<ul><li>rețeta, dacă medicamentul se eliberează pe bază de prescripție;</li>\n<li>cardul de sănătate și actul de identitate pentru rețetele compensate;</li>\n<li>numele exact al medicamentului și al substanței active, dacă îl cunoști;</li>\n<li>lista medicamentelor pe care le iei deja, pentru verificarea interacțiunilor.</li></ul>\n<h2>Cum folosești farmacia în siguranță</h2>\n<p>Citește prospectul înainte de prima utilizare și respectă recomandările medicului. Farmacistul poate oferi informații generale, dar nu pune diagnostice și nu înlocuiește consultul medical. Verifică termenul de valabilitate și integritatea ambalajului. Dacă ești însărcinată, alăptezi sau ai boli cronice, întreabă medicul înainte de a combina medicamente fără prescripție cu tratamentul curent.</p>\n<h2>Medicamente fără rețetă și produse uzuale</h2>\n<p>Pentru răceli, dureri ușoare sau afecțiuni digestive banale, multe produse se eliberează fără rețetă, dar asta nu înseamnă că sunt lipsite de riscuri. Dacă simptomele persistă mai mult de câteva zile sau se agravează, mergi la medic. Pentru copii, nu administra niciodată medicamente la întâmplare.</p>\n<h2>Cum păstrezi medicamentele acasă</h2><p>Păstrează medicamentele în ambalajul original, cu prospectul, într-un loc uscat, ferit de lumină și de căldură și inaccesibil copiilor. Nu le ține în baie, unde umezeala le poate strica. Notează data deschiderii pentru siropuri și picături, care au termen de utilizare mai scurt după deschidere. Medicamentele expirate nu se aruncă la gunoiul menajer: multe farmacii acceptă returnarea lor pentru eliminare corectă, așa că întreabă la unitatea din apropiere.</p><h2>Despre listă</h2>\n<p>Informațiile sunt preluate din surse publice și pot fi incomplete. Acest ghid este informativ și nu înlocuiește sfatul unui medic sau al unui farmacist. Dacă ai nevoie și de un consult, vezi și <a href=\"/stomatologi/timisoara/\">stomatologii din Timișoara</a>.</p>",
+ "faq": [
+  {
+   "q": "Există farmacii deschise non-stop în Timișoara?",
+   "a": "Unele farmacii anunță program extins sau non-stop, dar nu toate. Verifică lista de mai sus și sună pentru confirmare înainte de deplasare."
+  },
+  {
+   "q": "Pot cumpăra medicamente fără rețetă?",
+   "a": "Da, pentru produsele care se eliberează fără prescripție. Pentru cele pe bază de rețetă, farmacia nu le poate elibera fără document valid."
+  },
+  {
+   "q": "Cum aflu dacă farmacia are medicamentul de care am nevoie?",
+   "a": "Cel mai simplu este să suni și să dai numele exact al produsului. Farmacistul îți poate spune dacă este în stoc sau îl poate comanda."
+  },
+  {
+   "q": "Ce fac dacă am o urgență medicală?",
+   "a": "Sună la 112. Farmacia nu înlocuiește serviciile medicale de urgență."
+  }
+ ],
+ "updated": "2026-12-01"
+}

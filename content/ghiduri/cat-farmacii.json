@@ -1,0 +1,25 @@
+{
+ "title": "Farmacii în România 2027: ghid pe orașe",
+ "description": "Găsește farmacii în orașele din România, cu adresă, telefon și program. Ghid despre farmacii de gardă, medicamente compensate și program de sărbători.",
+ "intro_html": "<p>Aici găsești farmaciile din zeci de orașe din România, organizate pe localități. Alege orașul din listă pentru a vedea adresa, telefonul și programul fiecărei unități, atunci când datele sunt disponibile.</p><p>Programul poate diferi mult de la o farmacie la alta, mai ales seara, duminica și de sărbători. Sună înainte de deplasare, dacă ai nevoie urgentă de un medicament.</p>",
+ "body_html": "<h2>Cum folosești lista de farmacii</h2>\n<p>Pagina de categorie te trimite către listele pe orașe. În fiecare listă vei vedea adresele, numerele de telefon și, acolo unde există informații, orarul. Pentru un oraș mare, filtrează după zonă: nu are rost să traversezi orașul pentru o farmacie, dacă una asemănătoare este la câteva străzi distanță.</p>\n<h2>Tipuri de farmacii</h2>\n<ul><li><strong>Farmacii din lanțuri mari:</strong> au de obicei program extins, stocuri mai bune și multe puncte de lucru în același oraș.</li>\n<li><strong>Farmacii independente:</strong> pot oferi relație mai personalizată și, uneori, produse mai greu de găsit.</li>\n<li><strong>Farmacii din centre comerciale:</strong> lucrează după programul centrului, de multe ori inclusiv duminica.</li>\n<li><strong>Farmacii cu program prelungit sau non-stop:</strong> sunt mai rare și mai numeroase în orașele mari.</li></ul>\n<h2>Medicamente cu rețetă și fără rețetă</h2>\n<p>Unele medicamente se eliberează doar pe bază de prescripție medicală, altele sunt disponibile fără rețetă. Chiar și pentru produsele fără rețetă citește prospectul și întreabă farmacistul ce trebuie să știi despre administrare, contraindicații și interacțiuni. Pentru boli cronice, nu schimba tratamentul fără acordul medicului.</p>\n<h2>Rețete compensate</h2>\n<p>Pentru tratamente compensate sau gratuite ai nevoie de rețeta electronică sau pe suport hârtie, de cardul de sănătate și de actul de identitate. Nu toate farmaciile au contract cu Casa de Asigurări de Sănătate, așa că întreabă înainte. Dacă medicamentul nu e în stoc, cere să fie comandat sau întreabă ce alternativă poți discuta cu medicul.</p>\n<h2>Program de sărbători</h2>\n<p>În preajma Crăciunului, a Anului Nou, a Paștelui și a altor zile libere legale programul se schimbă. Multe farmacii închid mai devreme sau nu lucrează deloc în prima zi de sărbătoare. Dacă urmezi un tratament continuu, fă rezerva de medicamente din timp și verifică valabilitatea rețetei.</p>\n<h2>Siguranță și bune practici</h2>\n<ul><li>Verifică data de expirare și integritatea ambalajului.</li>\n<li>Păstrează medicamentele conform indicațiilor, ferit de lumină și de umezeală.</li>\n<li>Nu folosi medicamentele altei persoane și nu depăși dozele din prospect.</li>\n<li>Dacă ai o urgență sau reacții adverse grave, sună la 112.</li></ul>\n<h2>Orașe cu liste disponibile</h2>\n<p>Poți începe cu listele din orașe mari, precum <a href=\"/farmacii/bucuresti/\">București</a>, <a href=\"/farmacii/cluj-napoca/\">Cluj-Napoca</a> sau <a href=\"/farmacii/timisoara/\">Timișoara</a>, apoi poți continua cu orașul tău. Datele provin din surse publice și pot fi neactualizate, deci confirmă informațiile la telefon. Ghidul este informativ și nu înlocuiește sfatul unui medic sau al unui farmacist.</p><h2>Cum compari două farmacii</h2><p>Dacă ai de ales între mai multe unități din același cartier, compară programul, disponibilitatea medicamentelor de care ai nevoie și relația cu farmacistul. Prețul unui medicament cu rețetă compensată este stabilit prin reglementări, dar la produsele fără rețetă și la suplimente prețurile pot diferi de la o farmacie la alta. Merită să întrebi telefonic sau să compari online înainte de achiziții mai mari, dar nu amâna un tratament doar pentru o diferență mică.</p><p>Pentru copii, vârstnici și persoane cu boli cronice, stabilitatea este importantă: o farmacie în care ești cunoscut te poate ajuta să observi din timp dubluri de tratament sau interacțiuni.</p>",
+ "faq": [
+  {
+   "q": "Cum găsesc o farmacie deschisă noaptea?",
+   "a": "Intră în lista orașului tău și caută unitățile cu program extins sau non-stop, apoi sună pentru confirmare. Nu toate orașele au farmacii deschise permanent."
+  },
+  {
+   "q": "Ce documente îmi trebuie pentru medicamente compensate?",
+   "a": "De regulă ai nevoie de rețetă, de cardul de sănătate și de actul de identitate. Farmacia trebuie să aibă contract cu Casa de Asigurări de Sănătate."
+  },
+  {
+   "q": "Pot cumpăra medicamente fără să merg la medic?",
+   "a": "Doar pe cele care se eliberează fără prescripție. Pentru medicamentele pe bază de rețetă este necesar un document valid."
+  },
+  {
+   "q": "De unde provin datele din liste?",
+   "a": "Din surse publice, în special din OpenStreetMap. Pot exista diferențe față de realitate, de aceea recomandăm confirmarea telefonică."
+  }
+ ],
+ "updated": "2026-12-01"
+}
