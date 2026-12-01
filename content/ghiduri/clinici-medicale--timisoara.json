@@ -1,0 +1,25 @@
+{
+ "title": "Clinici medicale în Timișoara 2027: ghid pacient",
+ "description": "Cum alegi o clinică medicală în Timișoara: programări, analize, specialități, documente necesare, urgențe, costuri orientative și lista cu telefoane.",
+ "intro_html": "<p>Timișoara are un număr mare de clinici și centre medicale private, în completarea spitalelor publice. Lista conține adrese, telefoane și program pentru unitățile găsite în OpenStreetMap.</p><p>Ghidul explică cum alegi clinica, ce documente aduci și când ai nevoie de urgență, nu de programare. Verifică întotdeauna programul și disponibilitatea medicilor, pentru că acestea se schimbă frecvent.</p>",
+ "body_html": "<h2>Cum alegi o clinică</h2><p>Începe de la nevoia ta: consult de specialitate, analize de laborator, investigații imagistice sau control periodic. Unele clinici sunt multidisciplinare, altele se concentrează pe o singură specialitate. Verifică pe site-ul clinicii sau prin telefon lista specialităților, programul medicilor și modul de programare.</p><h3>Criterii utile</h3><ul><li><strong>Autorizare:</strong> unitatea trebuie să funcționeze legal, iar medicii să fie înscriși în Colegiul Medicilor.</li><li><strong>Contract cu Casa de Asigurări:</strong> dacă ai bilet de trimitere, întreabă dacă unitatea are contract și locuri disponibile.</li><li><strong>Abonamente corporate:</strong> dacă angajatorul oferă asigurare medicală privată, verifică dacă clinica face parte din rețea.</li><li><strong>Timp de așteptare</strong> pentru programare și pentru rezultate.</li></ul><h2>Ce documente aduci</h2><ol><li>Cartea de identitate.</li><li>Cardul de sănătate, dacă ai bilet de trimitere sau servicii decontate.</li><li>Biletul de trimitere de la medicul de familie, unde este cazul.</li><li>Rezultate anterioare, scrisori medicale, lista tratamentelor curente.</li></ol><h2>Analize de laborator</h2><p>Pentru multe analize de sânge se cere să fii à jeun, adică după 8–12 ore fără mâncare, cu apă permisă. Întreabă la programare dacă există reguli speciale, de exemplu pentru ore de recoltare sau oprirea unor suplimente. Interpretarea rezultatelor aparține medicului, nu comparației cu valori găsite online.</p><h2>Când nu este vorba de programare</h2><p>Durerile în piept, dificultățile de respirație, semnele de accident vascular (față căzută, slăbiciune pe o parte, vorbire încețoșată), sângerările abundente sau pierderea conștienței sunt urgențe. Sună <strong>112</strong>, nu aștepta o programare la clinică.</p><h2>Costuri</h2><p>Tarifele diferă după specialitate, vechimea medicului și complexitatea investigației. Cere prețul înainte de consult și întreabă ce include: consultul, ecografia, recomandări scrise, control ulterior. Păstrează facturile pentru eventuale decontări de la asigurări.</p><h2>Sfaturi practice</h2><ul><li>Programează-te din timp pentru specialități cu cerere mare.</li><li>Ajunge cu 10–15 minute mai devreme pentru formalități.</li><li>Scrie-ți întrebările înainte de consult.</li><li>Cere o copie a rezultatelor și a recomandărilor.</li></ul><p>Pentru probleme dentare, vezi <a href=\"/stomatologi/timisoara/\">stomatologii din Timișoara</a>. Informațiile din acest ghid sunt generale și nu înlocuiesc sfatul medicului.</p><h2>Recomandări pentru pacienți</h2><p>Dacă ai o afecțiune cronică, merită să păstrezi toate rezultatele într-un dosar sau într-o aplicație, astfel încât orice medic nou să vadă istoricul. Cere întotdeauna scrisoare medicală sau recomandări în scris după consult, inclusiv data controlului următor.</p><p>Fii atent la mesajele promoționale care promit rezultate garantate sau tratamente „miraculoase”. Un medic serios explică opțiunile, riscurile și alternativele. Dacă nu ești sigur de un diagnostic, ai dreptul să ceri o a doua opinie, la un alt medic sau în altă unitate. Pentru copii, întreabă dacă medicul are experiență pediatrică și dacă există un spațiu de așteptare adaptat.</p><p>În Timișoara există și spitale universitare publice; pentru situații grave sau care cer internare, acestea rămân prima opțiune alături de serviciile de urgență.</p><h2>Întrebări de pus la programare</h2><ul><li>Cât durează consultul și când primesc rezultatele?</li><li>Medicul oferă control gratuit după investigații?</li><li>Se poate anula sau reprograma fără taxă?</li><li>Există parcare sau acces facil cu transportul public?</li></ul>",
+ "faq": [
+  {
+   "q": "Am nevoie de bilet de trimitere?",
+   "a": "Pentru servicii decontate de Casa de Asigurări, da. Pentru servicii private plătite direct, de regulă nu."
+  },
+  {
+   "q": "Cum mă pregătesc pentru analize?",
+   "a": "Întreabă clinica; multe analize cer repaus alimentar de 8–12 ore. Urmează instrucțiunile primite."
+  },
+  {
+   "q": "Când sun la 112?",
+   "a": "În caz de durere toracică, respirație grea, semne de AVC, hemoragie sau pierderea cunoștinței."
+  },
+  {
+   "q": "Cum aflu costul unui consult?",
+   "a": "Sună la clinică și cere tariful înainte de programare, inclusiv ce servicii include."
+  }
+ ],
+ "updated": "2026-12-01"
+}

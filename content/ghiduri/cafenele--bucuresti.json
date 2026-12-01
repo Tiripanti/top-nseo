@@ -1,0 +1,25 @@
+{
+ "title": "Cafenele în București 2027: ghid pentru alegere",
+ "description": "Ghid pentru cafenelele din București: cum alegi un loc pentru lucru, întâlniri sau cafea de specialitate, zone, program și sfaturi, plus lista cu adrese.",
+ "intro_html": "<p>București are mii de cafenele, de la ceainării liniștite la locuri cu cafea de specialitate și spații de coworking. Lista îți arată adresa, telefonul și programul pentru cele găsite în OpenStreetMap.</p><p>Ghidul te ajută să găsești locul potrivit în funcție de ce cauți: lucru, citit, o întâlnire sau o cafea bună. Programul real și meniul se pot schimba, așa că sună înainte dacă mergi cu un grup sau ai o oră fixă.</p>",
+ "body_html": "<h2>Cum alegi cafeneaua potrivită</h2><p>Nu orice cafenea merge pentru orice scop. Pentru o întâlnire de afaceri alege un loc liniștit, cu mese stabile și zgomot redus. Pentru lucru de la laptop caută prize disponibile, Wi-Fi stabil și o politică flexibilă privind timpul petrecut la masă. Pentru o plimbare, o terasă sau un local lângă parc este mai potrivit.</p><h3>Zone în care găsești multe opțiuni</h3><ul><li><strong>Centrul Vechi și zona Universității:</strong> mulți turiști, vârfuri de aglomerare la prânz și seara.</li><li><strong>Zona Floreasca, Dorobanți, Aviatorilor:</strong> cafenele cu clientelă de birouri, mai liniștite în weekend dimineața.</li><li><strong>Cotroceni, Cișmigiu și zona Herăstrău:</strong> localuri aproape de spații verzi.</li><li><strong>Cartierele rezidențiale (Drumul Taberei, Titan, Berceni):</strong> cafenele de cartier, de obicei mai accesibile.</li></ul><h2>Tipuri de cafea și termeni</h2><ul><li><strong>Espresso:</strong> băutura de bază, mică și concentrată.</li><li><strong>Cappuccino, flat white, latte:</strong> diferă prin proporția de lapte și spumă.</li><li><strong>Filter / V60 / Chemex:</strong> metode de preparare lentă pentru cafea de specialitate.</li><li><strong>Cold brew:</strong> cafea extrasă la rece.</li></ul><p>Dacă te interesează cafeaua de specialitate, întreabă baristul despre origine și gradul de prăjire; un local serios răspunde cu plăcere.</p><h2>Ce verifici înainte</h2><ol><li><strong>Programul:</strong> multe cafenele deschid dimineața devreme, dar unele ating vârful între 8 și 10 sau după ora 17.</li><li><strong>Plata cu cardul</strong> și eventuale praguri minime.</li><li><strong>Accesul pentru persoane cu dizabilități</strong> și pentru cărucioare.</li><li><strong>Politica pentru animale de companie</strong>, dacă ai un câine.</li><li><strong>Alternative de lapte</strong> și opțiuni fără gluten sau vegane.</li></ol><h2>Lucrul din cafenea</h2><p>Cumpără periodic ceva dacă stai mai multe ore, folosește căști și evită apelurile lungi pe difuzor. Dacă ai nevoie de liniște deplină, caută un spațiu de coworking sau o bibliotecă.</p><h2>Prețuri</h2><p>Un espresso sau un cappuccino poate costa mult diferit între o cafenea de cartier și una din zonele centrale sau cu cafea de specialitate. Orientativ, compară meniul afișat la intrare înainte să comanzi.</p><h2>Combină cu o masă</h2><p>Dacă vrei și ceva de mâncare, vezi <a href=\"/restaurante/bucuresti/\">restaurantele din București</a> sau <a href=\"/patiserii-brutarii/bucuresti/\">patiseriile și brutăriile</a>. Confirmă programul telefonic, deoarece datele din surse deschise pot fi depășite.</p><h2>Sfaturi pentru vizite mai plăcute</h2><p>În weekend, cafenelele populare se aglomerează între orele 11 și 15, așa că vino mai devreme dacă vrei o masă liberă. Dacă ești în grup mai mare, sună în prealabil: unele localuri nu fac rezervări, dar te pot sfătui când e mai liber. Vara, terasele sunt căutate, iar iarna merită să întrebi dacă există zonă pentru nefumători separată și cât de bine e încălzit spațiul.</p><p>Pentru un cadou sau o cafea la pachet, întreabă dacă se vinde cafea boabe proaspăt prăjită și cere să fie măcinată după metoda ta de preparare acasă (filtru, moka, french press). Evită cafeaua măcinată ținută luni de zile, pentru că își pierde aroma.</p><h2>Cafea acasă sau la pachet</h2><p>Multe cafenele oferă cafea la pachet, în pahar reutilizabil sau în cel propriu, uneori cu mică reducere. Dacă lucrezi în apropiere, întreabă dacă există abonamente sau cartele de fidelitate. Pentru comenzi mari, de exemplu pentru o ședință, sună cu o zi înainte.</p>",
+ "faq": [
+  {
+   "q": "Ce cafenele sunt potrivite pentru lucru?",
+   "a": "Caută locuri cu Wi-Fi, prize și mese spațioase. Sună înainte pentru a afla politica privind timpul petrecut."
+  },
+  {
+   "q": "Pot merge cu câinele?",
+   "a": "Depinde de local. Unele cafenele acceptă animale, mai ales la terasă; întreabă la telefon."
+  },
+  {
+   "q": "Ce înseamnă cafea de specialitate?",
+   "a": "Cafea cu origine trasabilă, prăjită atent și pregătită de barista; de obicei este mai scumpă decât cafeaua obișnuită."
+  },
+  {
+   "q": "Care este cea mai liniștită perioadă?",
+   "a": "De obicei dimineața devreme sau după-amiaza târziu, în timpul săptămânii, în afara orelor de prânz."
+  }
+ ],
+ "updated": "2026-12-01"
+}

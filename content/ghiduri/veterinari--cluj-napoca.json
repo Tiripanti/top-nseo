@@ -1,0 +1,25 @@
+{
+ "title": "Veterinari în Cluj-Napoca 2027: ghid pentru stăpâni",
+ "description": "Cum alegi un cabinet veterinar în Cluj-Napoca: urgențe, vaccinări, microcipare, consultații la domiciliu și ce întrebi înainte, cu adrese și telefoane.",
+ "intro_html": "<p>Cabinetele și clinicile veterinare din Cluj-Napoca oferă consultații, vaccinări, microcipare, analize și intervenții. În listă găsești adrese, telefoane și program, acolo unde datele sunt disponibile.</p><p>Ghidul de mai jos te ajută să alegi un veterinar potrivit pentru animalul tău și să știi ce faci în caz de urgență. Programul cabinetelor se poate schimba, deci sună înainte, mai ales dacă animalul are probleme urgente.</p>",
+ "body_html": "<h2>Cum alegi un cabinet veterinar</h2><p>O relație de durată cu un medic veterinar este avantajoasă: acesta cunoaște istoricul animalului și poate observa schimbările de la o vizită la alta. Alege în funcție de apropiere, program, specializare (animale de companie, exotice, rase mari) și comunicare: un bun medic explică opțiunile și costurile pe înțelesul tău.</p><h3>Cabinet, clinică sau spital veterinar</h3><ul><li><strong>Cabinetul</strong> acoperă consultații, vaccinări și tratamente simple.</li><li><strong>Clinica</strong> are de obicei laborator, ecograf sau radiografie.</li><li><strong>Spitalul veterinar</strong> oferă chirurgie, internare și uneori program non-stop.</li></ul><h2>Servicii uzuale</h2><ul><li>Vaccinări și deparazitări conform calendarului recomandat de medic.</li><li><strong>Microcipare și înregistrare</strong> în registrul de evidență a câinilor, obligatorie pentru câini în România.</li><li>Pașaport european pentru călătorii cu animalul.</li><li>Sterilizare și castrare.</li><li>Analize de sânge, ecografii, radiografii.</li><li>Stomatologie veterinară și toaletare, la unele locuri.</li></ul><h2>Urgențe</h2><p>Semnele care cer o vizită rapidă includ dificultăți de respirație, vărsături repetate, convulsii, sângerări, traumatisme, imposibilitatea de a urina sau suspiciunea de otrăvire. Nu administra medicamente pentru oameni și nu aștepta „să treacă”. Sună înainte și anunță că vii, ca echipa să se pregătească. Programul non-stop există doar la anumite unități, așa că află din timp numărul unui loc care primește urgențe și ține-l salvat în telefon.</p><h2>Ce să aduci la prima vizită</h2><ol><li>Carnetul de sănătate sau pașaportul animalului, dacă există.</li><li>O listă cu simptomele, momentul apariției și ce a mâncat animalul.</li><li>Medicamentele primite anterior.</li><li>Un colier sau o cutie de transport pentru siguranță.</li></ol><h2>Întrebări utile</h2><ul><li>Care este costul consultației și ce include?</li><li>Se oferă estimare scrisă înainte de intervenții?</li><li>Există posibilitatea de consultație la domiciliu?</li><li>Ce se întâmplă după program, dacă apar complicații?</li></ul><h2>Costuri</h2><p>Prețurile variază semnificativ în funcție de specie, greutate și complexitate. Nu compara doar tarifele: contează echipamentul, experiența și disponibilitatea. Pentru întrebări de sănătate, decizia aparține întotdeauna medicului veterinar care examinează animalul.</p><p>Pentru produse și hrană, vezi și <a href=\"/pet-shop/cluj-napoca/\">pet-shop-urile din Cluj-Napoca</a>.</p><h2>Prevenție și îngrijire de rutină</h2><p>Controlul anual, vaccinările la zi și deparazitarea regulată sunt cele mai eficiente metode de a evita probleme grave. Medicul îți poate recomanda un calendar în funcție de vârstă, stilul de viață și zona în care locuiești: dacă ieși des în natură, de exemplu pe dealurile din jurul Clujului, protecția împotriva căpușelor este importantă.</p><p>Observă apetitul, apa băută, energia și greutatea animalului. Schimbările bruște merită discutate cu medicul. Îngrijirea danturii, a ochilor și a urechilor face parte din rutină. La animalele în vârstă, controalele la 6 luni pot depista timpuriu afecțiuni cronice. Medicul veterinar decide tratamentul; nu da animalului medicamente fără indicația lui.</p><h2>Adopția și primele vizite</h2><p>Dacă ai adoptat recent un animal, programează o vizită în primele zile pentru examen general, vaccinuri, deparazitare și discuții despre hrană. Întreabă despre sterilizare și despre comportament. Un medic bun te ajută să construiești o rutină sănătoasă încă de la început.</p>",
+ "faq": [
+  {
+   "q": "Microciparea este obligatorie?",
+   "a": "Pentru câini, da, conform legislației din România. Medicul veterinar te poate îndruma și cu înregistrarea în registru."
+  },
+  {
+   "q": "Ce fac dacă am o urgență noaptea?",
+   "a": "Sună la unitățile din listă care anunță program non-stop sau urgențe; ține un număr salvat din timp."
+  },
+  {
+   "q": "Pot cere consultație la domiciliu?",
+   "a": "Unele cabinete oferă această opțiune, mai ales pentru animale în vârstă sau agitate. Întreabă la telefon."
+  },
+  {
+   "q": "Cât costă o consultație?",
+   "a": "Costul diferă între cabinete; cere tariful și ce include înainte de programare."
+  }
+ ],
+ "updated": "2026-12-01"
+}
