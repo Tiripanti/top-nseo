@@ -1,0 +1,25 @@
+{
+ "title": "Service auto în Craiova 2027: cum alegi atelierul",
+ "description": "Service auto în Craiova cu adresă, telefon și program. Cum alegi atelierul, ce ceri în ofertă și ce verifici la preluarea mașinii din service.",
+ "intro_html": "<p>Mai sus găsești service-urile auto din Craiova care apar în OpenStreetMap, cu adresă și, acolo unde există, telefon și program. Sunt utile pentru a vedea ce ai aproape, dar alegerea depinde de tipul lucrării și al mașinii.</p><p>Pentru reparații mai complexe sună înainte, descrie problema și întreabă dacă atelierul lucrează pe marca ta.</p>",
+ "body_html": "<h2>Cum alegi un service auto</h2>\n<ul><li><strong>Experiența pe marca ta:</strong> un atelier specializat recunoaște mai repede defecte frecvente.</li>\n<li><strong>Diagnoza:</strong> întreabă dacă există tester și cum se tarifează diagnosticarea.</li>\n<li><strong>Piesele:</strong> cere să știi dacă sunt originale, de calitate echivalentă sau recondiționate.</li>\n<li><strong>Devizul:</strong> solicită o ofertă scrisă cu manoperă și piese separat.</li>\n<li><strong>Garanția:</strong> întreabă ce garanție primești la piese și la manoperă.</li></ul>\n<h2>Înainte să lași mașina</h2>\n<ol><li>Descrie simptomele cât mai precis: când apar, la ce viteză, la rece sau la cald.</li>\n<li>Fă poze cu mașina, cu kilometrajul și cu eventualele zgârieturi existente.</li>\n<li>Scoate obiectele de valoare din habitaclu și din portbagaj.</li>\n<li>Cere confirmare că vei fi sunat înainte de orice lucrare care depășește oferta.</li></ol>\n<h2>Servicii uzuale</h2>\n<p>Majoritatea atelierelor fac revizii periodice (ulei, filtre), frâne, suspensie, distribuție, climatizare, electrică și diagnoză computerizată. Unele oferă și vulcanizare sau geometrie. Pentru lucrări specifice, precum cutii automate sau sisteme hibride, caută un atelier care declară explicit experiență în domeniu.</p>\n<h2>Revizia și mentenanța preventivă</h2>\n<p>Respectă intervalele din cartea tehnică: uleiul și filtrele se schimbă periodic, iar lichidul de frână și antigelul au și ele termene. Un defect mic descoperit la timp costă mult mai puțin decât o reparație majoră. Dacă te pregătești de ITP, cere o verificare prealabilă a frânelor, luminilor, pneurilor și emisiilor.</p>\n<h2>Prețuri orientative</h2>\n<p>Costurile variază mult în funcție de marcă și de piese. Orientativ, o revizie simplă poate costa între 300 și 800 de lei, schimbul plăcuțelor de frână pe o axă între 150 și 400 de lei manoperă, iar diagnoza computerizată între 100 și 300 de lei. Sunt estimări generale, nu oferte.</p>\n<h2>Semnale că ai nevoie urgent de service</h2>\n<ul><li>Martori aprinși pe bord, mai ales cei roșii (ulei, temperatură, frână).</li>\n<li>Zgomote sau vibrații noi la frânare ori viraje.</li>\n<li>Fum, miros de ars sau pierderi de lichide sub mașină.</li>\n<li>Mașina trage într-o parte sau volanul vibrează.</li></ul>\n<p>În astfel de cazuri oprește-te în siguranță și nu continua drumul dacă riști o avarie gravă. Pentru anvelope vezi și <a href=\"/vulcanizari/craiova/\">vulcanizările din Craiova</a>.</p>\n<p>La ridicarea mașinii cere factura detaliată, piesele înlocuite (dacă dorești să le vezi) și un test scurt pe drum. Păstrează documentele pentru garanție.</p>\n<h2>Ce să faci dacă nu ești de acord cu factura</h2><p>Dacă suma finală diferă de deviz, cere o explicație pe articole: ce piese au fost montate, câte ore de manoperă s-au calculat și de ce au apărut lucrări suplimentare. Un atelier serios acceptă să discute transparent. Păstrează comunicările scrise și, în caz de neînțelegere persistentă, poți apela la instituțiile de protecția consumatorului.</p><h2>Pe drumurile din zona Craiovei</h2><p>Dacă faci frecvent drumuri lungi spre alte orașe din Oltenia, verifică înainte de plecare uleiul, lichidul de răcire, presiunea din roți și frânele. O inspecție scurtă înainte de sezonul rece sau de vacanță poate evita imobilizarea pe drum.</p>",
+ "faq": [
+  {
+   "q": "Cum aflu cât costă o reparație înainte să încep?",
+   "a": "Cere un deviz scris cu piese și manoperă separat și solicită să fii sunat dacă apar lucrări suplimentare."
+  },
+  {
+   "q": "Pot cere să văd piesele înlocuite?",
+   "a": "Da, este o practică obișnuită; spune-o la preluarea mașinii."
+  },
+  {
+   "q": "Ce garanție primesc la reparație?",
+   "a": "Depinde de atelier și de piesă. Întreabă înainte și păstrează factura."
+  },
+  {
+   "q": "Când trebuie să fac revizia?",
+   "a": "Conform cărții tehnice, de obicei după o anumită distanță sau o dată pe an, oricare apare prima."
+  }
+ ],
+ "updated": "2026-12-02"
+}

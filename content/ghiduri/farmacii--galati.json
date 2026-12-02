@@ -1,0 +1,25 @@
+{
+ "title": "Farmacii în Galați 2027: adrese, program, non-stop",
+ "description": "Farmacii în Galați cu adresă, telefon și program. Cum găsești o farmacie deschisă seara, în weekend sau non-stop și ce să verifici înainte să pornești.",
+ "intro_html": "<p>Mai sus găsești farmaciile din Galați din OpenStreetMap, cu adresă și, unde sunt disponibile, telefon și program. Galațiul este un oraș lung, așezat de-a lungul Dunării, deci distanțele între cartiere pot conta.</p><p>Programul se modifică uneori, mai ales în weekend și de sărbători, așa că pentru o nevoie urgentă confirmă telefonic.</p>",
+ "body_html": "<h2>Cum alegi o farmacie în Galați</h2>\n<p>Orașul se întinde pe mai multe zone, de la centru la cartierele mari, iar traficul pe arterele principale și pe podul peste Siret poate lungi un drum aparent scurt. De aceea, o farmacie aproape de casă sau de serviciu este de multe ori cea mai practică alegere.</p>\n<ul><li><strong>Program:</strong> alege în funcție de ora la care ai nevoie.</li>\n<li><strong>Stoc:</strong> sună să afli dacă produsul există, mai ales pentru medicamente mai rar cerute.</li>\n<li><strong>Acces:</strong> verifică dacă este ușor de ajuns cu căruciorul sau pentru persoane cu mobilitate redusă.</li>\n<li><strong>Sfat farmaceutic:</strong> farmacistul poate explica modul de administrare scris în prospect și când e bine să vezi un medic.</li></ul>\n<h2>Rețete și documente</h2>\n<p>Pentru medicamentele cu prescripție ai nevoie de rețetă. Pentru cele compensate se folosește și cardul de sănătate. Dacă ridici medicamentele pentru o altă persoană, ia rețeta și un document de identitate. Nu înlocui singur un medicament prescris cu altul.</p>\n<h2>Situații în afara programului</h2>\n<ol><li>Caută în listă farmacii cu program extins sau non-stop.</li>\n<li>Sună și confirmă disponibilitatea produsului.</li>\n<li>Pentru simptome grave nu amâna: sună la 112.</li></ol>\n<p>În zilele de sărbătoare publică programul se reduce frecvent. Dacă tratezi o boală cronică, procură-ți medicamentele cu o săptămână înainte de perioadele libere.</p>\n<h2>Trusa de prim ajutor de acasă</h2>\n<p>Este util să ai în casă o mică trusă: pansamente, soluție de dezinfectat, termometru, comprese sterile și medicamentele pe care medicul ți le-a recomandat în general. Verifică din când în când termenele de valabilitate și înlocuiește ce a expirat. Nu păstra medicamentele în baie sau în locuri calde.</p>\n<h2>Sfaturi la cumpărare</h2>\n<ul><li>Citește prospectul și respectă recomandările din el.</li>\n<li>Spune farmacistului ce alte medicamente iei, pentru a evita interacțiunile.</li>\n<li>Pentru copii și gravide cere întotdeauna sfatul medicului înainte de a folosi un produs.</li>\n<li>Păstrează bonul și ambalajul, pentru situații care necesită verificare.</li></ul>\n<p>Pentru consult sau investigații vezi și <a href=\"/clinici-medicale/galati/\">clinicile medicale din Galați</a>. Informațiile sunt generale și nu înlocuiesc sfatul unui medic sau farmacist.</p>\n<h2>Gestionează stocul de medicamente</h2><p>Fă o dată pe an o inventariere a medicamentelor din casă: scoate ce a expirat și completează ce lipsește din trusa de bază. Pentru o familie cu copii, ține medicamentele în afara lor de atingere, într-un loc închis. Dacă locuiești în Galați și lucrezi în alt cartier, poți alege o farmacie aflată pe traseul zilnic, pentru a nu pierde timp suplimentar.</p>\n<h2>Sezonul rece și alergiile</h2><p>În perioadele cu viroze, farmaciile se aglomerează, deci vino în orele mai liniștite din timpul zilei. Pentru răceală și gripă, odihna și hidratarea sunt de bază, iar medicamentele fără prescripție doar ameliorează simptomele; dacă febra persistă mai mult de câteva zile sau apar dificultăți de respirație, mergi la medic. Persoanele cu alergii sezoniere pot cere medicului un plan din timp, înainte de începerea sezonului de polen.</p>",
+ "faq": [
+  {
+   "q": "Există farmacii non-stop în Galați?",
+   "a": "Pot exista; verifică lista de mai sus și sună pentru confirmare, deoarece programul se poate schimba."
+  },
+  {
+   "q": "Pot ridica medicamente pentru altcineva?",
+   "a": "De obicei da, cu rețeta și, dacă se cere, un act de identitate; întreabă la farmacie."
+  },
+  {
+   "q": "Ce fac dacă un medicament nu e în stoc?",
+   "a": "Sună la altă farmacie sau cere farmacistului o variantă echivalentă, fără a schimba tratamentul fără acordul medicului."
+  },
+  {
+   "q": "Când merg la medic în loc de farmacie?",
+   "a": "Dacă simptomele sunt severe, persistă sau se agravează, consultă medicul; în urgențe sună la 112."
+  }
+ ],
+ "updated": "2026-12-02"
+}

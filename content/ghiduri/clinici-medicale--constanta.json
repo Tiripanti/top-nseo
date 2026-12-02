@@ -1,0 +1,25 @@
+{
+ "title": "Clinici medicale în Constanța 2027: ghid de alegere",
+ "description": "Clinici medicale în Constanța cu adresă, telefon și program. Cum alegi clinica, ce documente ai nevoie și ce întrebi înainte de programare. Informații utile.",
+ "intro_html": "<p>Pagina de mai sus adună clinicile medicale din Constanța găsite în OpenStreetMap, cu adresă și, unde sunt disponibile, telefon și program. Poți compara variantele aflate aproape de zona ta.</p><p>Programarea se face de regulă telefonic sau online, așa că sună înainte și întreabă ce specialități și servicii sunt disponibile.</p>",
+ "body_html": "<h2>Cum alegi o clinică medicală</h2>\n<ul><li><strong>Specialitățile:</strong> verifică dacă are medicul de care ai nevoie sau mai multe specialități sub același acoperiș.</li>\n<li><strong>Investigațiile:</strong> unele clinici au laborator și imagistică în incintă, ceea ce scutește deplasările.</li>\n<li><strong>Contractul cu casa de asigurări:</strong> întreabă dacă oferă servicii decontate sau doar cu plată.</li>\n<li><strong>Timpul de așteptare:</strong> cât durează până la prima programare disponibilă.</li>\n<li><strong>Programul:</strong> clinicile cu orar de seară sau sâmbătă ajută dacă lucrezi.</li></ul>\n<h2>Ce documente iei cu tine</h2>\n<ol><li>Actul de identitate.</li>\n<li>Cardul de sănătate, dacă folosești servicii decontate.</li>\n<li>Bilet de trimitere, dacă este necesar pentru serviciul respectiv.</li>\n<li>Rezultate anterioare de analize, ecografii sau scrisori medicale.</li>\n<li>Lista medicamentelor pe care le iei.</li></ol>\n<h2>Ce întrebi la programare</h2>\n<p>Spune pe scurt motivul vizitei și întreabă cât durează consultul, dacă trebuie să fii a jeun pentru anumite analize, dacă există pregătire specială și cât costă serviciul. Pentru investigații precum ecografii sau RMN, întreabă și când primești rezultatul.</p>\n<h2>Vară și sezon turistic</h2>\n<p>Constanța are cerere crescută de servicii medicale în sezonul estival, când populația se mărește și în stațiunile din apropiere. Pentru afecțiuni minore sau controale, programează în afara perioadei aglomerate dacă poți. Pentru urgențe nu aștepta o programare: sună la 112 sau mergi la unitatea de primiri urgențe.</p>\n<h2>Prețuri orientative</h2>\n<p>Costurile depind de specialitate și de clinică. Orientativ, un consult de specialitate privat poate costa între 150 și 400 de lei, iar o ecografie între 150 și 350 de lei. Sunt doar repere generale; cere tariful exact la programare.</p>\n<h2>Sfaturi pentru o vizită eficientă</h2>\n<ul><li>Notează simptomele, de când apar și ce le agravează sau ameliorează.</li>\n<li>Pregătește întrebările pentru medic.</li>\n<li>Cere rezultatele și recomandările în scris.</li>\n<li>Întreabă când este nevoie de reevaluare.</li></ul>\n<p>Pentru medicamente prescrise vezi <a href=\"/farmacii/constanta/\">farmaciile din Constanța</a>, iar pentru probleme dentare consultă <a href=\"/stomatologi/constanta/\">stomatologii din Constanța</a>. Informațiile de aici sunt generale și nu înlocuiesc consultul medical.</p>\n<h2>Analize și investigații</h2><p>Dacă faci analize de sânge, întreabă din timp dacă trebuie să eviți anumite alimente sau medicamente. Pentru investigații imagistice, spune medicului dacă ești însărcinată sau ai implanturi metalice. Rezultatele se interpretează de medic, în context; nu te baza doar pe valorile de referință tipărite pe buletin.</p><h2>Controale de rutină</h2><p>Chiar fără simptome, controalele periodice sunt utile, mai ales după 40 de ani sau dacă ai antecedente familiale. Medicul de familie îți poate recomanda ce investigații sunt potrivite vârstei și stării tale.</p>\n<h2>Plata și actele după consult</h2><p>După consult cere factura sau bonul fiscal, care pot fi necesare pentru asigurări private sau abonamente medicale. Dacă ai abonament la o rețea de clinici, întreabă ce servicii sunt incluse și dacă există limite anuale. Păstrează un dosar cu rezultatele tale medicale, scrisori medicale și imagistică: te ajută la fiecare vizită nouă, mai ales dacă schimbi medicul sau clinica.</p><p>Dacă ai un copil, cere informații despre cabinetele pediatrice și programările pentru vaccinări sau controale periodice.</p>",
+ "faq": [
+  {
+   "q": "Am nevoie de bilet de trimitere?",
+   "a": "Pentru servicii decontate de obicei da; pentru consulturi private nu este necesar. Confirmă la programare."
+  },
+  {
+   "q": "Cum mă pregătesc pentru analize?",
+   "a": "Întreabă clinica; de multe ori trebuie să fii a jeun, dar regulile diferă în funcție de analiză."
+  },
+  {
+   "q": "Pot primi rezultatele online?",
+   "a": "Multe clinici oferă acest serviciu; întreabă la programare."
+  },
+  {
+   "q": "Ce fac în caz de urgență?",
+   "a": "Nu aștepta o programare: sună la <strong>112</strong> sau mergi la o unitate de primiri urgențe."
+  }
+ ],
+ "updated": "2026-12-02"
+}

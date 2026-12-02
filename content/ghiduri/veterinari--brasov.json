@@ -1,0 +1,25 @@
+{
+ "title": "Veterinari în Brașov 2027: cabinete și ghid",
+ "description": "Cabinete veterinare în Brașov cu adresă, telefon și program. Cum alegi medicul, ce să ai la vizită, vaccinări și ce faci în caz de urgență. Informații utile.",
+ "intro_html": "<p>Lista de mai sus include cabinetele și clinicile veterinare din Brașov găsite în OpenStreetMap, cu adresă și, unde există, telefon și program. Te ajută să găsești un medic aproape de casă pentru controale și urgențe.</p><p>Pentru o urgență sună mai întâi și anunță că vii, ca echipa să se pregătească.</p>",
+ "body_html": "<h2>Cum alegi un cabinet veterinar</h2>\n<ul><li><strong>Specia animalului:</strong> majoritatea cabinetelor tratează câini și pisici; pentru animale exotice, păsări sau rozătoare caută un medic cu experiență.</li>\n<li><strong>Servicii în incintă:</strong> laborator, ecografie, radiografie sau chirurgie scutesc deplasările.</li>\n<li><strong>Programul și urgențele:</strong> verifică dacă există program de seară sau permanență.</li>\n<li><strong>Comunicarea:</strong> un medic bun explică diagnosticul și opțiunile de tratament, fără să te grăbească.</li>\n<li><strong>Distanța:</strong> pentru un animal bolnav, un drum scurt contează.</li></ul>\n<h2>Ce iei la prima vizită</h2>\n<ol><li>Carnetul de sănătate sau pașaportul animalului, dacă îl are.</li>\n<li>Istoricul vaccinărilor și al deparazitărilor.</li>\n<li>Lista de simptome, de când apar și ce a mâncat animalul.</li>\n<li>Un coș de transport pentru pisici sau lesă și botniță pentru câini, după caz.</li></ol>\n<h2>Vaccinări și prevenție</h2>\n<p>Vaccinările și deparazitările periodice sunt baza prevenției. Programul exact îl stabilește medicul, în funcție de vârsta, specia și stilul de viață al animalului. Brașovul este înconjurat de păduri și zone montane, deci căpușele și paraziții merită luați în serios, mai ales dacă ieși cu animalul la plimbare în natură. Cere medicului recomandări pentru protecția antiparazitară.</p>\n<h2>Sterilizare și microcipare</h2>\n<p>Sterilizarea previne unele probleme de sănătate și supraaglomerarea cu animale fără stăpân. Microciparea și înregistrarea în registrul de evidență sunt obligatorii în anumite situații, mai ales pentru câini; informează-te la medic despre pașii actuali și documentele necesare. Pentru călătorii în străinătate cere din timp lista cerințelor sanitar-veterinare.</p>\n<h2>Urgențe veterinare</h2>\n<p>Dificultăți de respirație, convulsii, sângerare abundentă, traumatisme, otrăviri sau imposibilitatea de a urina cer intervenție rapidă. Nu administra medicamente umane fără indicația medicului, pentru că multe sunt toxice pentru animale. Sună cabinetele cu program extins din listă și explică situația.</p>\n<h2>Prețuri orientative</h2>\n<p>Orientativ, un consult poate costa între 80 și 200 de lei, iar o vaccinare între 100 și 250 de lei, în funcție de vaccin. Chirurgia și investigațiile sunt mai scumpe. Cere o estimare înainte de proceduri.</p>\n<p>Pentru hrană, accesorii și produse de îngrijire vezi și <a href=\"/pet-shop/brasov/\">pet-shop-urile din Brașov</a>. Acest ghid oferă informații generale și nu înlocuiește consultul veterinar.</p>\n<h2>Alimentație și îngrijire</h2><p>Hrana potrivită vârstei și mărimii animalului previne multe probleme. Evită resturile de la masă, ciocolata, strugurii, ceapa și oasele fierte, care pot fi periculoase. Asigură apă proaspătă și mișcare zilnică. Periajul regulat și controlul urechilor, ghearelor și dinților se pot face și acasă, iar medicul te poate învăța cum.</p><p>Dacă observi schimbări de comportament, apetit sau greutate, programează un control: animalele maschează adesea durerea.</p>\n<h2>Pisici, câini și animale exotice</h2><p>Pisicile stresează ușor la drum, așa că lasă coșul de transport deschis acasă cu câteva zile înainte, pentru obișnuire. Câinii agitați merg mai liniștiți cu o jucărie sau o recompensă. Pentru păsări, reptile, iepuri sau rozătoare, sună înainte și întreabă dacă medicul are experiență cu specia; unele cabinete se axează doar pe câini și pisici. Nu schimba brusc hrana animalului în ziua consultului.</p>",
+ "faq": [
+  {
+   "q": "Cât de des duc animalul la control?",
+   "a": "De obicei o dată pe an, iar puii și animalele vârstnice sau bolnave mai des, la recomandarea medicului."
+  },
+  {
+   "q": "Ce fac dacă animalul a mâncat ceva toxic?",
+   "a": "Sună imediat un cabinet veterinar și spune ce și cât a ingerat; nu provoca vărsătura fără indicația medicului."
+  },
+  {
+   "q": "Trebuie să microcipez câinele?",
+   "a": "Pentru câini există obligații legale în anumite situații; întreabă medicul ce se aplică în cazul tău."
+  },
+  {
+   "q": "Pot merge fără programare?",
+   "a": "Unele cabinete primesc și fără programare, dar pentru consulturi planificate sună înainte."
+  }
+ ],
+ "updated": "2026-12-02"
+}
