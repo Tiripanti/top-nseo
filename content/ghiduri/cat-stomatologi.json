@@ -1,0 +1,25 @@
+{
+ "title": "Stomatologi în România 2027: ghid de alegere",
+ "description": "Cabinete stomatologice din orașele României, cu adresă, telefon și program. Ghid despre alegerea medicului, urgențe dentare și prevenție. Date actualizate.",
+ "intro_html": "<p>Aici găsești cabinete și clinici stomatologice din zeci de orașe din România. Alege orașul din listă pentru a vedea adresa, telefonul și programul fiecărui cabinet, atunci când datele sunt disponibile.</p><p>Înainte de tratament, cere un plan scris, iar pentru lucrări costisitoare compară cel puțin două opinii.</p>",
+ "body_html": "<h2>Cum folosești această pagină</h2>\n<p>Pagina de categorie te trimite către listele pe orașe. Pentru fiecare oraș vei vedea cabinetele cu date publice, iar programul sau telefonul pot lipsi dacă nu sunt disponibile în sursă. Verifică telefonic informațiile esențiale înainte de deplasare.</p>\n<h2>Criterii pentru alegerea unui cabinet</h2>\n<ul><li><strong>Specializare:</strong> medic dentist generalist pentru controale și carii, ortodont pentru aparate, parodontolog pentru gingii, chirurg pentru implanturi.</li>\n<li><strong>Explicații clare:</strong> un medic bun îți spune ce are dintele, ce variante există și ce riscuri apar.</li>\n<li><strong>Igienă și siguranță:</strong> sterilizarea instrumentelor și folosirea materialelor de unică folosință.</li>\n<li><strong>Costuri:</strong> deviz scris și condiții de plată, mai ales pentru lucrări în etape.</li>\n<li><strong>Garanție și urmărire:</strong> ce se întâmplă dacă lucrarea cedează sau apar complicații.</li></ul>\n<h2>Cum te pregătești pentru consult</h2>\n<ol><li>Notează simptomele: de când apar, ce le agravează.</li>\n<li>Pregătește lista medicamentelor și alergiilor.</li>\n<li>Adu radiografii sau fișe anterioare, dacă le ai.</li>\n<li>Pune întrebări despre alternative, durată și costuri.</li></ol>\n<h2>Urgențe dentare</h2>\n<p>Durerea intensă, abcesul, traumatismele și dintele scos necesită intervenție rapidă. Sună cabinetele din orașul tău și precizează că este urgență. Dacă ai febră, umflătură care se extinde sau probleme de respirație ori de înghițire, mergi la camera de gardă sau sună la 112.</p>\n<h2>Prețuri: ce poți aștepta</h2>\n<p>Prețurile variază în funcție de oraș, clinică și materiale. Un consult costă orientativ între 100 și 250 de lei, iar costurile pentru obturații, tratamente de canal, coroane sau implanturi diferă foarte mult. Nu te baza doar pe cifre generale: cere un deviz personalizat. Evită deciziile pripite doar pe baza unui preț foarte mic.</p>\n<h2>Prevenția</h2>\n<p>Igiena corectă și controalele regulate rămân cele mai eficiente metode de a evita tratamente complicate. Periază-te de două ori pe zi, folosește ață dentară și mergi la control o dată sau de două ori pe an.</p>\n<h2>Orașe frecvent căutate</h2>\n<p>Poți începe cu orașele mari: <a href=\"/stomatologi/bucuresti/\">București</a>, <a href=\"/stomatologi/cluj-napoca/\">Cluj-Napoca</a> sau <a href=\"/stomatologi/iasi/\">Iași</a>. Informațiile din ghid sunt generale și nu înlocuiesc consultul unui medic stomatolog.</p>\n<h2>Tratamente frecvente, pe scurt</h2><ul><li><strong>Obturații:</strong> repară cariile; materialele diferă ca durabilitate și aspect.</li><li><strong>Tratament de canal:</strong> salvează dintele afectat în profunzime; poate necesita mai multe ședințe.</li><li><strong>Detartraj:</strong> curăță depunerile de tartru; recomandat periodic.</li><li><strong>Coroane și punți:</strong> refac dinții distruși sau lipsă.</li><li><strong>Implanturi:</strong> înlocuiesc rădăcina dintelui lipsă; necesită evaluare atentă și igienă riguroasă.</li><li><strong>Ortodonție:</strong> corectează poziția dinților, cu aparate fixe sau mobile.</li></ul><p>Fiecare tratament are indicații și riscuri; medicul trebuie să ți le explice clar înainte de începerea lucrării.</p>\n<h2>Înainte să pleci de acasă</h2><p>Un drum scurt de verificare te scutește de timp pierdut: confirmă telefonic că unitatea este deschisă, că poate oferi serviciul de care ai nevoie și ce documente sau detalii trebuie să ai la tine. Notează adresa exactă, verifică unde poți parca și, dacă este posibil, programează-te dinainte. Dacă ceva nu corespunde cu datele din listă, ia în calcul că informațiile din surse deschise pot fi incomplete sau schimbate între timp.</p>",
+ "faq": [
+  {
+   "q": "Cum aleg un stomatolog?",
+   "a": "Urmărește specializarea, comunicarea, igiena cabinetului și transparența prețurilor. Pentru lucrări mari, cere un plan scris și, dacă ai dubii, o a doua opinie."
+  },
+  {
+   "q": "Cât costă un consult dentar?",
+   "a": "Orientativ, între 100 și 250 de lei, dar diferă de la un oraș și o clinică la alta."
+  },
+  {
+   "q": "Ce fac în caz de durere puternică de dinte?",
+   "a": "Sună un cabinet și spune că este urgență. Dacă ai febră sau umflături importante, mergi la urgențe sau sună la 112."
+  },
+  {
+   "q": "Cât de des merg la control?",
+   "a": "De regulă o dată sau de două ori pe an, conform recomandării medicului."
+  }
+ ],
+ "updated": "2026-12-02"
+}
