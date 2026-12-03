@@ -7,8 +7,9 @@
 
 - 2026-12-02 — farmacii-de-garda-si-non-stop-cum-le-gasesti
 
+- 2026-12-03 — cat-costa-itp-2027-acte-necesare-interval
+
 ## Coadă
-2. cât costă ITP-ul și ce acte îți trebuie
 4. cât costă un implant dentar
 5. cât costă o plombă și un detartraj
 6. analize medicale anuale: ce include un check-up
