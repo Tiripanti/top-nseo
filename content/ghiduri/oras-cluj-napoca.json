@@ -1,0 +1,25 @@
+{
+ "title": "Ghid Cluj-Napoca 2027: servicii și firme locale",
+ "description": "Ghid Cluj-Napoca: cum găsești medici, servicii auto, restaurante și alte firme locale pe cartiere. Sfaturi practice pentru localnici și vizitatori.",
+ "intro_html": "<p>Cluj-Napoca este unul dintre cele mai dinamice orașe din țară: centru universitar, medical și de afaceri, cu cartiere variate precum Mănăștur, Gheorgheni, Mărăști, Zorilor, Grigorescu și Someșeni. Pe această pagină găsești categorii de servicii locale cu adrese, telefoane și program.</p><p>Fie că te muți aici, ești student sau vizitezi orașul, mai jos ai câteva sfaturi pentru a găsi mai repede ce ai nevoie.</p>",
+ "body_html": "<h2>Cum te orientezi în Cluj-Napoca</h2>\n<p>Orașul are un centru compact, dar traficul poate fi aglomerat la orele de vârf, mai ales pe axele către Mănăștur, Florești și Gheorgheni. Pentru servicii de rutină, caută în cartierul în care locuiești sau lucrezi: economisești timp și ocolești parcarea din zona centrală, care este limitată și, în general, plătită.</p>\n<h3>Categorii frecvent căutate</h3>\n<ul><li><strong>Sănătate:</strong> <a href=\"/clinici-medicale/cluj-napoca/\">clinicile medicale</a>, stomatologii și farmaciile sunt răspândite în tot orașul; pentru urgențe adresează-te serviciului de urgență, nu unei clinici private.</li>\n<li><strong>Auto:</strong> servicii, vulcanizări și spălătorii sunt mai numeroase în zonele industriale și pe arterele mari. Programează-te dacă ai nevoie de o reparație complexă.</li>\n<li><strong>Mâncare și cafea:</strong> orașul are o scenă bogată de restaurante și cafenele, de la locuri tradiționale la propuneri internaționale. În weekend, rezervă masa.</li>\n<li><strong>Îngrijire personală:</strong> frizerii, coafori și saloane sunt ușor de găsit, dar orele bune se ocupă repede.</li>\n<li><strong>Sport:</strong> săli de fitness în aproape toate cartierele, adesea cu acces la cursuri de grup.</li></ul>\n<h2>Pentru studenți și nou-veniți</h2>\n<p>Cluj găzduiește un număr mare de studenți, iar chiriile și cererea de locuri la cabinete sunt influențate de calendarul universitar. Dacă te muți în oraș, înscrie-te la un medic de familie din apropiere, găsește o farmacie, un service auto de încredere și, dacă ai copii, o grădiniță din zona de domiciliu. Pentru actele necesare la tranzacții imobiliare, cere informații de la un <a href=\"/notari/cluj-napoca/\">notar din Cluj-Napoca</a>.</p>\n<h3>Sfaturi pentru vizitatori</h3>\n<ol><li>Sună înainte, mai ales în weekend și de sărbători: programul se poate schimba.</li>\n<li>Folosește transportul în comun sau mersul pe jos în centru.</li>\n<li>Pentru cazare, rezervă din timp în perioadele de festivaluri.</li>\n<li>Pentru urgențe medicale, apelează 112.</li></ol>\n<h2>Cum alegi un furnizor local</h2>\n<p>Indiferent de domeniu, criteriile se repetă: transparența prețurilor, comunicarea clară, programul potrivit și locația accesibilă. Cere o ofertă înainte de lucrări sau tratamente, întreabă despre garanție și păstrează documentele (facturi, fișe, devize).</p>\n<p>Datele din listele noastre provin din surse publice, în special din OpenStreetMap, și pot fi incomplete sau depășite. Confirmă mereu telefonic programul înainte de deplasare.</p>\n<h2>Explorează după categorie</h2>\n<p>Din meniul site-ului poți alege o categorie și apoi orașul. Fiecare pagină include ghiduri specifice, cu criterii de alegere și întrebări utile. Dacă lipsește o firmă, datele pot fi completate în OpenStreetMap, iar modificările vor apărea ulterior și aici.</p>\n<h2>Cluj-Napoca pe scurt</h2><p>Orașul are o structură policentrică: Centrul concentrează instituții, restaurante și cultură, în timp ce cartierele mari (Mănăștur, Gheorgheni, Mărăști) oferă servicii de zi cu zi, magazine și transport. Zona metropolitană, cu Florești, Apahida sau Baciu, folosește adesea serviciile din oraș, ceea ce explică aglomerația la orele de vârf. Planifică-ți deplasările cu timp și alege, când poți, servicii în apropierea locuinței sau a locului de muncă.</p><p>Pentru a economisi timp, grupează mai multe treburi în aceeași zonă și programează-te în afara orelor de vârf, între 10 și 15 sau seara târziu.</p>",
+ "faq": [
+  {
+   "q": "Cum găsesc rapid un serviciu în Cluj-Napoca?",
+   "a": "Alege categoria dorită și orașul Cluj-Napoca, apoi caută în cartierul tău după adresă, telefon și program."
+  },
+  {
+   "q": "De unde provin datele?",
+   "a": "Din surse publice, în special OpenStreetMap. Pot fi incomplete, deci confirmă telefonic."
+  },
+  {
+   "q": "Cum parchez în centru?",
+   "a": "Zonele centrale au locuri limitate și plătite. Transportul în comun sau mersul pe jos sunt, de multe ori, mai simple."
+  },
+  {
+   "q": "Ce fac în caz de urgență medicală?",
+   "a": "Sună la 112. Clinicile private nu înlocuiesc serviciul de urgență."
+  }
+ ],
+ "updated": "2026-12-03"
+}
