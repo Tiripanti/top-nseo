@@ -1,0 +1,25 @@
+{
+ "title": "Veterinari în Iași 2027: cabinete și ghid practic",
+ "description": "Cabinete veterinare din Iași cu adresă, telefon și program. Cum alegi medicul veterinar, ce iei la vizită, vaccinări și ce faci într-o urgență.",
+ "intro_html": "<p>Lista de mai sus cuprinde cabinetele și clinicile veterinare din Iași găsite în OpenStreetMap, cu adresă și, unde există, telefon și program. Te ajută să găsești un medic aproape de casă, pentru controale de rutină sau situații urgente.</p><p>În caz de urgență, sună mai întâi și descrie pe scurt situația, astfel încât echipa să se pregătească înainte să ajungi.</p>",
+ "body_html": "<h2>Cum alegi un cabinet veterinar în Iași</h2>\n<ul><li><strong>Specia animalului:</strong> pentru câini și pisici găsești ușor opțiuni; pentru păsări, reptile sau rozătoare întreabă dacă medicul are experiență.</li>\n<li><strong>Dotări:</strong> radiografie, ecografie sau analize de laborator în incintă reduc timpul până la diagnostic.</li>\n<li><strong>Program:</strong> verifică orele de seară și weekend, plus dacă există permanență.</li>\n<li><strong>Comunicare:</strong> un medic bun explică opțiunile și costurile înainte de tratament.</li>\n<li><strong>Acces:</strong> distanța și parcarea contează când animalul este bolnav sau speriat.</li></ul>\n<h2>Ce iei la prima vizită</h2>\n<ol><li>Carnetul de sănătate sau pașaportul animalului.</li>\n<li>Datele ultimelor vaccinări și deparazitări.</li>\n<li>O listă cu simptomele observate și momentul apariției lor.</li>\n<li>Numele alimentelor sau medicamentelor pe care le primește.</li>\n<li>Lesă, cușcă de transport sau lesă scurtă, pentru siguranța tuturor.</li></ol>\n<h2>Vaccinări și profilaxie</h2>\n<p>Calendarul exact îl stabilește medicul în funcție de specie, vârstă și stil de viață. În general, pui și adulți au nevoie de vaccinuri periodice, de deparazitare internă și externă și, în anumite zone, de protecție împotriva căpușelor. Vaccinarea antirabică este reglementată; întreabă medicul ce documente trebuie să primești. Microcipul și înregistrarea în registrul animalelor sunt obligatorii pentru câini, iar medicul te poate îndruma.</p>\n<h2>Pui și animale în vârstă</h2><p>Puii au nevoie de un program atent de vaccinări și deparazitări, iar prima vizită la medic este bine să aibă loc la scurt timp după adopție. Animalele în vârstă beneficiază de controale mai dese, de analize de sânge periodice și de ajustarea dietei. Discută cu medicul despre semnele de îmbătrânire, precum scăderea apetitului, dificultățile la mers sau schimbările de comportament.</p><h2>Adopție și prima vizită</h2><p>Dacă ai adoptat recent un animal, programează un consult complet: verificarea microcipului, a stării generale și a istoricului medical disponibil. Întreabă și despre sterilizare, nutriție și socializare.</p><h2>Urgențe</h2>\n<p>Situații precum dificultăți de respirație, sângerări, convulsii, intoxicații, traumatisme sau imposibilitatea de a urina necesită consult rapid. Nu administra medicamente umane fără indicația medicului, pentru că unele sunt toxice pentru animale. Dacă este noapte sau weekend, verifică în listă ce locuri au program extins și sună înainte.</p>\n<h2>Costuri orientative</h2>\n<p>Orientativ, o consultație de rutină se poate afla între 80 și 200 lei, iar vaccinurile și analizele se adaugă separat. Procedurile chirurgicale și spitalizarea variază mult. Cere un deviz estimativ înainte de proceduri mai complexe.</p>\n<h2>Costuri și plată</h2><p>Întreabă ce metode de plată se acceptă și dacă există pachete de vaccinare sau controale. Pentru intervenții mai ample, cere un deviz estimativ și detalii despre ce include internarea sau medicația ulterioară. Păstrează chitanțele și documentele medicale ale animalului.</p><h2>Sfaturi suplimentare</h2>\n<p>În Iași, traficul din zonele centrale și de pe arterele mari poate încetini drumul; plănuiește timp suplimentar pentru programări. Pentru pisici, folosește un cărucior de transport închis, iar pentru câini mari anunță cabinetul la programare. Pentru alte categorii utile, vezi <a href=\"/pet-shop/iasi/\">pet shop-urile din Iași</a>.</p>\n<p>Acest ghid are caracter general și nu înlocuiește consultul veterinar.</p>",
+ "faq": [
+  {
+   "q": "Există veterinari de urgență în Iași?",
+   "a": "Unele cabinete au program extins sau permanență. Verifică programul din listă și sună înainte de deplasare."
+  },
+  {
+   "q": "Ce documente primesc la vaccinare?",
+   "a": "De regulă, medicul completează carnetul sau pașaportul animalului cu data, tipul de vaccin și, la nevoie, lotul."
+  },
+  {
+   "q": "Cât costă o consultație veterinară în Iași?",
+   "a": "Orientativ, între 80 și 200 lei, fără analize sau tratamente. Prețurile diferă între cabinete."
+  },
+  {
+   "q": "Pot da animalului medicamente de uz uman?",
+   "a": "Nu fără indicația medicului. Multe substanțe comune sunt periculoase pentru câini și pisici."
+  }
+ ],
+ "updated": "2026-12-03"
+}

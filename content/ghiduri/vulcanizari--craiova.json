@@ -1,0 +1,25 @@
+{
+ "title": "Vulcanizări în Craiova 2027: ghid pentru anvelope",
+ "description": "Vulcanizări din Craiova cu adresă, telefon și program. Cum alegi atelierul, ce servicii să ceri, schimbul sezonier, echilibrare și prețuri orientative.",
+ "intro_html": "<p>Lista de mai sus reunește vulcanizările din Craiova găsite în OpenStreetMap, cu adresă și, unde există, telefon și program. Te ajută să alegi un atelier aproape de tine pentru schimbul sezonier, reparații sau echilibrare.</p><p>Toamna și primăvara apar cozi, așa că sună din timp și întreabă dacă lucrează cu programare.</p>",
+ "body_html": "<h2>Ce servicii oferă o vulcanizare</h2>\n<ul><li>Montat și demontat anvelope, schimb sezonier.</li>\n<li>Echilibrare roți.</li>\n<li>Reparații pentru pană, în limitele în care este sigur.</li>\n<li>Verificarea presiunii și uzurii.</li>\n<li>La unele ateliere: geometrie, depozitare anvelope, vânzare de anvelope noi sau second-hand.</li></ul>\n<h2>Cum alegi atelierul</h2>\n<ol><li><strong>Echipamente:</strong> aparate moderne de montat și echilibrat protejează jantele, mai ales cele de aliaj.</li>\n<li><strong>Transparență:</strong> cere prețul pe roată sau pe set înainte de lucrare.</li>\n<li><strong>Timp de așteptare:</strong> întreabă cât durează și dacă poți aștepta sau lași mașina.</li>\n<li><strong>Program:</strong> unele locuri lucrează sâmbăta sau seara, util dacă ești ocupat în timpul săptămânii.</li>\n<li><strong>Garanție:</strong> întreabă dacă lucrarea are garanție, mai ales la reparații.</li></ol>\n<h2>Când schimbi anvelopele</h2>\n<p>Ca reper general, anvelopele de iarnă sunt recomandate când temperaturile scad constant sub 7 grade Celsius, iar cele de vară se montează când se încălzește. Verifică adâncimea profilului: legislația impune un minim, iar siguranța scade vizibil pe măsură ce banda de rulare se uzează. Anvelopele mai vechi de câțiva ani pot avea cauciucul îmbătrânit chiar dacă par în stare bună; data fabricației este marcată prin codul DOT de pe flanc.</p>\n<h2>Reparația unei pene</h2>\n<p>Nu orice pană poate fi reparată. Perforările în banda de rulare, în limitele indicate de producător, se pot repara corect din interior. Tăieturile în flanc sau deteriorările mari impun înlocuirea anvelopei. Dacă ai rulat pe pană dezumflată, anvelopa trebuie inspectată pe interior.</p>\n<h2>Prețuri orientative</h2>\n<p>Orientativ, schimbul sezonier cu echilibrare pentru un set de patru roți se poate afla între 100 și 250 lei, în funcție de diametrul jantei și de tipul mașinii. Repararea unei pene costă de obicei mai puțin. Sunt cifre orientative și variază între ateliere.</p>\n<h2>Sfaturi practice</h2>\n<ul><li>Verifică strângerea piulițelor după câțiva zeci de kilometri.</li>\n<li>Controlează presiunea lunar și înainte de drumuri lungi.</li>\n<li>Marchează pozițiile roților dacă le depozitezi.</li>\n<li>Roțile de rezervă sau kitul de reparații trebuie verificate periodic.</li></ul>\n<p>Dacă mașina are și alte probleme, vezi <a href=\"/service-auto/craiova/\">service-urile auto din Craiova</a>.</p><h2>Jante, senzori și particularități</h2><p>Jantele de aliaj necesită atenție la montare, pentru a evita zgârieturile. Dacă mașina ta are senzori de presiune în roți (TPMS), anunță atelierul, deoarece acești senzori trebuie manevrați corect și uneori recalibrați. La anvelopele cu sens de rulare sau cu montare asimetrică, respectarea marcajelor este esențială. Pentru SUV-uri și utilitare, verifică dacă atelierul are echipamentul potrivit pentru dimensiuni mari.</p><h2>Siguranță pe drum</h2><p>Vibrațiile la volan, tragerea mașinii într-o parte sau uzura inegală a profilului sunt semne că ai nevoie de echilibrare sau geometrie. Nu amâna verificarea: anvelopele sunt singurul contact al mașinii cu drumul, iar starea lor influențează distanța de frânare, mai ales pe ploaie sau polei.</p><h2>Depozitarea anvelopelor</h2><p>Unele ateliere oferă depozitare pentru setul de sezon. Dacă le păstrezi acasă, așază-le într-un loc răcoros, uscat și ferit de lumină, curățate în prealabil.</p>\n<p>Cere întotdeauna ca roțile să fie strânse cu cheie dinamometrică sau, cel puțin, verificate la final, iar după montare mai verifică o dată presiunea.</p>",
+ "faq": [
+  {
+   "q": "Când trebuie să montez anvelopele de iarnă?",
+   "a": "Ca reper, când temperaturile rămân constant sub aproximativ 7 grade Celsius. Programează din timp, pentru a evita aglomerația."
+  },
+  {
+   "q": "Cât costă schimbul sezonier în Craiova?",
+   "a": "Orientativ, între 100 și 250 lei pentru un set de patru roți, cu echilibrare, în funcție de dimensiune."
+  },
+  {
+   "q": "Se poate repara orice pană?",
+   "a": "Nu. Tăieturile în flanc sau deteriorările mari necesită înlocuirea anvelopei. Atelierul evaluează situația."
+  },
+  {
+   "q": "Trebuie să fac programare?",
+   "a": "Nu întotdeauna, dar în sezoanele aglomerate programarea evită așteptarea. Sună înainte."
+  }
+ ],
+ "updated": "2026-12-03"
+}

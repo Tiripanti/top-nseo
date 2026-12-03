@@ -1,0 +1,25 @@
+{
+ "title": "Clinici medicale în Craiova 2027: cum alegi",
+ "description": "Clinici medicale din Craiova cu adresă, telefon și program. Ce să verifici înainte de programare, ce documente aduci și cum te pregătești pentru consult.",
+ "intro_html": "<p>Lista de mai sus include clinicile și centrele medicale din Craiova găsite în OpenStreetMap, cu adresă și, acolo unde există, telefon și program. Te poate ajuta să găsești rapid o unitate apropiată pentru consulturi, analize sau investigații.</p><p>Informațiile sunt orientative; pentru programări și servicii exacte, contactează direct clinica.</p>",
+ "body_html": "<h2>Ce să verifici înainte de programare</h2>\n<ul><li><strong>Specialitățile disponibile:</strong> confirmă că medicul sau serviciul de care ai nevoie există la clinica respectivă.</li>\n<li><strong>Contractul cu casa de asigurări:</strong> întreabă dacă unitatea are contract cu CJAS Dolj pentru serviciile dorite și ce trebuie să ai, de pildă bilet de trimitere.</li>\n<li><strong>Autorizații și medici:</strong> medicii practică pe baza unui drept de liberă practică; poți cere informații despre cabinet.</li>\n<li><strong>Program și timp de așteptare:</strong> întreabă când este primul loc disponibil și dacă există program de seară sau sâmbătă.</li>\n<li><strong>Tarife:</strong> solicită prețul consultului și al investigațiilor înainte de programare.</li></ul>\n<h2>Ce documente aduci</h2>\n<ol><li>Actul de identitate.</li>\n<li>Cardul de sănătate, dacă ai asigurare.</li>\n<li>Biletul de trimitere, dacă serviciul este decontat.</li>\n<li>Rezultate anterioare: analize, imagistică, scrisori medicale.</li>\n<li>Lista medicamentelor pe care le iei.</li></ol>\n<h2>Cum te pregătești pentru consult</h2>\n<p>Notează simptomele, de când apar, ce le agravează sau le ameliorează și ce întrebări ai. Pentru analize de sânge, întreabă dacă trebuie să fii pe nemâncate și ce medicamente poți continua. Pentru investigații imagistice, află dacă sunt necesare pregătiri speciale, cum ar fi vezica urinară plină la ecografia abdominală sau pelvină.</p>\n<h2>Clinică privată sau serviciu decontat?</h2>\n<p>Serviciile decontate necesită, în mod obișnuit, trimitere de la medicul de familie și respectă listele de așteptare ale unității. Clinicile private oferă adesea programări mai rapide, dar cu plata integrală sau parțială a serviciilor. Alegerea depinde de urgența situației și de buget. Unele clinici oferă abonamente sau pachete de analize; compară ce includ.</p>\n<h2>Cum compari două clinici</h2><p>Dacă eziți între două unități, compară nu doar prețul, ci și timpul până la primul consult, claritatea informațiilor primite la telefon și modul în care sunt livrate rezultatele (în format fizic sau electronic). Întreabă dacă medicul te poate vedea și la control, dacă există continuitate între vizite și dacă dosarul tău medical este păstrat la clinică. Un personal care răspunde politicos și precis la întrebări este un semn bun pentru organizarea unității.</p><h2>Drepturile pacientului</h2><p>Ai dreptul să primești informații clare despre diagnostic, opțiuni de tratament și costuri, să ceri o a doua opinie și să îți fie respectată confidențialitatea datelor. Nu ezita să ceri explicații sau documente scrise dacă ceva nu este clar.</p><h2>Urgențe</h2>\n<p>Clinicile din listă nu înlocuiesc serviciile de urgență. Pentru situații care pun viața în pericol, de exemplu durere în piept, dificultăți severe de respirație, pierderea cunoștinței sau sângerări abundente, sună la <strong>112</strong>.</p>\n<h2>După consult</h2><p>Cere recomandările în scris, notează dacă ai de făcut analize sau controale suplimentare și întreabă când sunt gata rezultatele. Dacă primești rețetă, verifică dacă este compensată și păstrează documentele medicale într-un dosar, pentru viitoarele vizite.</p><h2>Context local</h2>\n<p>Craiova are unități medicale concentrate în zona centrală și în apropierea spitalelor mari. Verifică parcarea sau accesul cu transportul în comun înainte de a pleca, mai ales pentru programări dimineața devreme. Pentru medicamente, consultă <a href=\"/farmacii/craiova/\">farmaciile din Craiova</a>.</p>\n<p>Acest ghid este informativ și nu înlocuiește sfatul medicului.</p>",
+ "faq": [
+  {
+   "q": "Am nevoie de bilet de trimitere la o clinică?",
+   "a": "Pentru servicii decontate de casa de asigurări, de regulă da. Pentru servicii private, de obicei nu. Confirmă la programare."
+  },
+  {
+   "q": "Cum aflu cât costă un consult?",
+   "a": "Întreabă la programare sau consultă lista de tarife a clinicii. Cere detalii despre investigațiile incluse."
+  },
+  {
+   "q": "Trebuie să fiu pe nemâncate pentru analize?",
+   "a": "Depinde de analize. Pentru multe teste de sânge se recomandă, dar întreabă clinica și medicul."
+  },
+  {
+   "q": "Ce fac într-o urgență?",
+   "a": "Sună la 112. Clinicile private pot să nu ofere servicii de urgență 24 de ore."
+  }
+ ],
+ "updated": "2026-12-03"
+}

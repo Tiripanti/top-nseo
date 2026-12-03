@@ -1,0 +1,25 @@
+{
+ "title": "Veterinari în Constanța 2027: cabinete și sfaturi",
+ "description": "Cabinete veterinare din Constanța cu adresă, telefon și program. Cum alegi medicul, ce să ai la vizită, vaccinări, urgențe și sfaturi pentru sezonul estival.",
+ "intro_html": "<p>Mai sus găsești cabinetele și clinicile veterinare din Constanța preluate din OpenStreetMap, cu adresă și, dacă sunt disponibile, telefon și program. Lista te ajută să găsești rapid un medic apropiat, fie pe litoral, fie în cartierele mari ale orașului.</p><p>Programul și serviciile se pot schimba, așa că sună înainte, mai ales dacă animalul are nevoie de ajutor urgent.</p>",
+ "body_html": "<h2>Criterii de alegere</h2>\n<ul><li><strong>Experiența cu specia:</strong> pentru câini, pisici, iepuri sau păsări, întreabă direct dacă medicul îi tratează în mod curent.</li>\n<li><strong>Servicii disponibile:</strong> vaccinări, chirurgie, stomatologie veterinară, analize, ecografie.</li>\n<li><strong>Orar:</strong> program prelungit sau permanență dacă lucrezi până târziu.</li>\n<li><strong>Transparență:</strong> un deviz clar pentru intervenții importante.</li>\n<li><strong>Loc de parcare și acces:</strong> important când transporți un animal mare sau accidentat.</li></ul>\n<h2>Particularități ale zonei de litoral</h2>\n<p>În Constanța și pe litoral, căldura din sezonul estival crește riscul de insolație la câini și pisici. Nu lăsa animalul în mașină, oferă mereu apă și evită plimbările în orele de maximă căldură. Apa mării și nisipul pot irita pielea și ochii; clătește animalul cu apă dulce după plajă. Căpușele și puricii sunt frecvente în zone cu vegetație și în parcuri, deci discută cu medicul schema de protecție adecvată.</p>\n<h2>Vaccinări și acte</h2>\n<p>Medicul îți stabilește calendarul în funcție de vârstă și mod de viață. Dacă pleci în vacanță sau în străinătate cu animalul, cere din timp informații despre documentele necesare: pașaport, microcip, vaccin antirabic valabil. Ține minte că unele hoteluri și pensiuni cer dovada vaccinărilor.</p>\n<h2>Când mergi urgent la medic</h2>\n<ol><li>Respirație dificilă sau gingii palide.</li>\n<li>Vărsături sau diaree repetate, mai ales la pui.</li>\n<li>Accidente, mușcături sau răni adânci.</li>\n<li>Posibilă ingestie de substanțe toxice sau obiecte.</li>\n<li>Abdomen umflat sau dureros.</li></ol>\n<p>Sună medicul, descrie simptomele și urmează instrucțiunile primite. Nu administra tratamente fără sfatul unui specialist.</p>\n<h2>Costuri orientative</h2>\n<p>Orientativ, o consultație obișnuită poate costa între 80 și 200 lei. Vaccinurile, analizele și procedurile se tarifează separat. Cere o estimare înainte de orice intervenție mai costisitoare.</p>\n<h2>Pregătirea vizitei</h2>\n<p>Adu carnetul de sănătate, notează simptomele și ține animalul în lesă sau în cușcă. Dacă este speriat, un prosop familiar poate ajuta. Pentru accesorii și hrană, vezi <a href=\"/pet-shop/constanta/\">pet shop-urile din Constanța</a>.</p>\n<p>Informațiile sunt generale și nu înlocuiesc recomandarea medicului veterinar.</p><h2>Alimentația și greutatea animalului</h2><p>Un animal cu greutate normală trăiește de regulă mai mult și are mai puține probleme articulare și cardiace. Discută cu medicul despre hrana potrivită vârstei și activității, despre porții și despre gustări. Evită resturile de la masă, deoarece unele alimente comune, precum ciocolata, strugurii sau ceapa, pot fi periculoase.</p><h2>Pentru proprietarii de pisici</h2><p>Pisicile ascund adesea durerea și semnele de boală. Dacă observi schimbări în apetit, în comportamentul la litieră sau în nivelul de energie, nu aștepta; un consult timpuriu poate face diferența. Folosește un cărucior de transport stabil și acoperă-l cu un prosop pentru a reduce stresul.</p><h2>Sterilizarea și controalele periodice</h2><p>Sterilizarea este o decizie pe care o discuți cu medicul, în funcție de specie, vârstă și rasă. Controalele periodice, chiar și când animalul pare sănătos, ajută la depistarea timpurie a problemelor, mai ales la animalele în vârstă.</p>\n<p>Păstrează la îndemână numărul cabinetului și al unui medic de încredere, plus o listă cu alergiile sau afecțiunile cunoscute ale animalului.</p>",
+ "faq": [
+  {
+   "q": "Cum protejez animalul de căldură pe litoral?",
+   "a": "Oferă apă și umbră, evită plimbările la prânz și nu-l lăsa niciodată în mașină parcată la soare."
+  },
+  {
+   "q": "Ce acte trebuie pentru călătorii cu animalul?",
+   "a": "De obicei pașaport, microcip și vaccin antirabic valabil. Întreabă medicul din timp pentru cerințele exacte."
+  },
+  {
+   "q": "Cât costă o vizită la veterinar în Constanța?",
+   "a": "Orientativ, între 80 și 200 lei pentru consult, fără analize sau tratamente."
+  },
+  {
+   "q": "Unde găsesc un medic pentru urgențe?",
+   "a": "Verifică programul din listă pentru locuri cu orar extins și sună înainte de deplasare."
+  }
+ ],
+ "updated": "2026-12-03"
+}

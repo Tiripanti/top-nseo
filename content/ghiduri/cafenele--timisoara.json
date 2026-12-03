@@ -1,0 +1,25 @@
+{
+ "title": "Cafenele în Timișoara 2027: ghid pentru cafea",
+ "description": "Cafenele din Timișoara cu adresă, telefon și program. Cum alegi între cafea de specialitate, terase și locuri de lucru, plus sfaturi practice pentru vizită.",
+ "intro_html": "<p>Mai sus găsești cafenelele din Timișoara preluate din OpenStreetMap, cu adresă și, dacă există, telefon și program. Timișoara are o cultură a cafenelelor și teraselor bine înrădăcinată, mai ales în jurul zonelor pietonale.</p><p>Fiind date colectate de voluntari, unele informații pot lipsi sau pot fi depășite; un telefon rapid clarifică orice nesiguranță.</p>",
+ "body_html": "<h2>Tipuri de cafenele pe care le poți întâlni</h2>\n<ul><li><strong>Cafenele de specialitate:</strong> accent pe boabe, metode de extracție (espresso, filtru, V60) și pe baristi instruiți.</li>\n<li><strong>Cafenele-terasă:</strong> potrivite pentru zilele însorite și socializare, cu program prelungit vara.</li>\n<li><strong>Cafenele cu patiserie:</strong> bune pentru un mic dejun sau desert alături de cafea.</li>\n<li><strong>Locuri hibrid:</strong> cafenea și bar, cu evenimente în serile de weekend.</li></ul>\n<h2>Cum alegi locul potrivit</h2>\n<p>Stabilește mai întâi ce vrei. Pentru conversații liniștite, caută spații cu muzică ambientală discretă. Pentru lucru, ai nevoie de Wi-Fi stabil, mese cu spațiu suficient și priză la îndemână. Pentru un grup, verifică dacă se pot uni mesele sau dacă există zonă separată. Dacă ești fumător sau nefumător, află dacă terasa sau interiorul sunt amenajate corespunzător.</p>\n<h2>Zone din oraș</h2>\n<p>Zona Pieței Victoriei și a Pieței Unirii concentrează multe locuri, cu atmosferă animată în special seara. În Cetate, în jurul Pieței Libertății, vei găsi cafenele în clădiri istorice. În cartiere precum Iosefin sau Elisabetin există cafenele mai mici, adesea frecventate de localnici. Parcarea în centru este limitată; tramvaiul, bicicleta sau mersul pe jos sunt adesea soluții mai comode.</p>\n<h2>Programul și serviciile utile</h2>\n<p>Verifică programul zilnic, pentru că în weekend și în sărbători variază. Multe cafenele oferă cafea la pachet, iar unele permit comanda prin telefon. Întreabă despre opțiuni fără lactoză, lapte vegetal sau deserturi fără gluten dacă ai nevoie.</p>\n<h2>Prețuri orientative</h2>\n<p>Orientativ, un espresso costă între 8 și 13 lei, iar cafelele cu lapte între 11 și 19 lei. Diferențele depind de zonă, calitatea boabelor și de conceptul locului. Sunt doar repere și se pot modifica.</p>\n<h2>Greșeli frecvente</h2>\n<ol><li>Să mergi fără să verifici programul într-o zi de sărbătoare.</li>\n<li>Să presupui că toate locurile au priză și Wi-Fi.</li>\n<li>Să alegi doar după ambianță, fără să întrebi de ce cafea se servește.</li>\n<li>Să nu rezervi pentru grupuri mari în weekend.</li></ol>\n<h2>Pentru turiști și vizite scurte</h2><p>Dacă ești în vizită în Timișoara, o cafenea este un punct bun de pornire pentru o zi de plimbare prin centru. Poți cere recomandări de la personal pentru ce merită vizitat în apropiere, de la clădirile din Piața Victoriei la parcurile de pe malul Begăi. Verifică dacă locul acceptă carduri străine și dacă meniul este disponibil și în engleză. În zilele de sărbătoare publică, unele cafenele își modifică programul, deci confirmă înainte.</p><h2>Alimente și opțiuni dietetice</h2><p>Multe cafenele oferă mic dejun, sandvișuri și deserturi. Dacă ai restricții alimentare, întreabă despre ingrediente și despre contaminarea încrucișată. Opțiunile fără lactoză sau fără gluten sunt tot mai frecvente, dar disponibilitatea variază de la o zi la alta.</p><h2>Seara și weekendul</h2><p>Seara, multe cafenele din Timișoara se transformă în locuri de întâlnire cu muzică sau mici evenimente. Dacă vrei liniște, alege ore mai devreme sau zilele de peste săptămână. În weekend, mesele de la terasă se ocupă repede, așa că rezervarea sau sosirea din timp îți economisește așteptarea.</p><h2>În continuare</h2>\n<p>Dacă planifici o zi în oraș, vezi și <a href=\"/restaurante/timisoara/\">restaurantele din Timișoara</a> sau <a href=\"/oras/timisoara/\">pagina orașului</a>.</p>",
+ "faq": [
+  {
+   "q": "Există cafenele cu terasă în Timișoara?",
+   "a": "Da, multe cafenele au terasă, în special în zonele pietonale. Disponibilitatea depinde de sezon, deci verifică programul."
+  },
+  {
+   "q": "Cum aflu dacă o cafenea are Wi-Fi?",
+   "a": "Datele din listă nu includ întotdeauna acest detaliu. Cel mai sigur este să suni sau să întrebi la fața locului."
+  },
+  {
+   "q": "Care este un preț orientativ pentru un espresso?",
+   "a": "Orientativ, între 8 și 13 lei, în funcție de locație și calitatea boabelor."
+  },
+  {
+   "q": "Pot veni cu câinele la cafenea?",
+   "a": "Depinde de fiecare local. Unele acceptă animale pe terasă sau în interior; întreabă în prealabil."
+  }
+ ],
+ "updated": "2026-12-03"
+}
