@@ -9,6 +9,8 @@
 
 - 2026-12-03 — cat-costa-itp-2027-acte-necesare-interval
 
+- 2026-12-04 — rezervare-masa-revelion-2027-restaurant-ghid
+
 ## Coadă
 4. cât costă un implant dentar
 5. cât costă o plombă și un detartraj
@@ -35,7 +37,6 @@
 26. cum alegi o creșă
 27. unde faci analize de urgență
 28. cum alegi un salon de înfrumusețare
-29. program restaurante de Revelion și rezervări
 30. cum alegi un notar
 31. autorizație de construcție: acte
 32. cât costă un certificat de urbanism
