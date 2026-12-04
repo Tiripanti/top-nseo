@@ -1,0 +1,25 @@
+{
+ "title": "Service auto în România 2027: ghid pe orașe",
+ "description": "Găsește service-uri auto în orașele din România: cum alegi atelierul, ce verifici la deviz, garanția lucrărilor și pașii pentru ITP și revizii. Ghid 2027.",
+ "intro_html": "<p>Aici găsești service-uri auto din zeci de orașe din România, organizate pe localități. Alege orașul din listă pentru a vedea adresa, telefonul și programul fiecărui atelier, atunci când datele sunt disponibile.</p><p>Înainte de a lăsa mașina, cere un deviz scris și întreabă ce garanție primești pentru piese și manoperă.</p>",
+ "body_html": "<h2>Cum folosești lista de service-uri</h2>\n<p>Pagina de categorie te trimite către listele pe orașe, de exemplu <a href=\"/service-auto/bucuresti/\">service auto în București</a> sau <a href=\"/service-auto/cluj-napoca/\">service auto în Cluj-Napoca</a>. Compară mai multe ateliere după distanță, program și tipul lucrărilor. Un atelier mic poate fi excelent pentru revizii și reparații obișnuite, dar pentru sisteme electronice complexe poate fi nevoie de unul cu diagnoză specializată.</p>\n<h2>Tipuri de service</h2>\n<ul><li><strong>Service autorizat de marcă:</strong> lucrează cu piese originale și cu scule specifice, uneori cu prețuri mai mari. Util dacă mașina este în garanție.</li>\n<li><strong>Service independent:</strong> mai flexibil la prețuri și la piese alternative; calitatea depinde de experiența atelierului.</li>\n<li><strong>Ateliere specializate:</strong> mecanică, electrică, tinichigerie și vopsitorie, climatizare, injecție sau cutii automate.</li></ul>\n<h2>Cum alegi un service</h2>\n<ol><li>Cere recomandări de la persoane care au o mașină asemănătoare.</li>\n<li>Vizitează atelierul: ordine, echipamente de diagnoză, spațiu de lucru.</li>\n<li>Cere deviz scris, cu piese și manoperă separate.</li>\n<li>Întreabă ce garanție se acordă pentru lucrare și pentru piese.</li>\n<li>Cere piesele înlocuite, dacă vrei să vezi ce s-a schimbat.</li></ol>\n<h2>Ce ai de verificat în deviz</h2>\n<ul><li>Denumirea și codul pieselor, precum și dacă sunt noi, originale sau echivalente.</li>\n<li>Tariful orar și numărul de ore estimat.</li>\n<li>Termenul de livrare.</li>\n<li>Faptul că orice lucrare suplimentară se aprobă înainte de executare.</li></ul>\n<h2>Revizii și întreținere</h2>\n<p>Revizia periodică urmează de obicei recomandările producătorului, la un anumit număr de kilometri sau la un interval de timp. Include de regulă schimbul de ulei și filtre, verificarea frânelor, a suspensiei și a luminilor. Păstrează facturile și cartea de service, deoarece ajută la revânzare și la garanție.</p>\n<h2>ITP, RAR și acte</h2>\n<p>Inspecția tehnică periodică se face la stații autorizate, nu în orice service. Verifică valabilitatea ITP-ului și programează-te din timp. Pentru modificări la autovehicul, discută cu atelierul despre omologare și acte necesare.</p>\n<h2>Situații urgente</h2>\n<p>Dacă mașina se oprește pe drum, scoate-o în siguranță, pornește avariile și apelează asistența rutieră sau un service cu platformă. Pentru accidente, apelează 112. Nu accepta reparații mari fără deviz, chiar și în situații presante.</p>\n<h2>Sfaturi finale</h2>\n<ul><li>Nu alege doar după preț; piesele ieftine pot costa mai mult pe termen lung.</li>\n<li>Cere explicații pe înțelesul tău pentru fiecare lucrare.</li>\n<li>Dacă ai dubii la o ofertă mare, cere o a doua părere.</li></ul>\n<p>Pentru anvelope vezi și <a href=\"/vulcanizari/\">vulcanizările</a>.</p>\n<h2>Piese originale, echivalente sau second-hand</h2><p>Piesele originale vin de la producătorul mașinii și costă mai mult. Cele echivalente sunt fabricate de alți producători, uneori furnizori ai constructorului. Piesele second-hand pot fi o soluție la tinichigerie, dar la frâne, direcție și suspensie siguranța e prioritară. Cere factura pentru orice piesă montată și păstrează-o pentru eventuale reclamații.</p>\n<h2>Costuri și buget</h2><p>Pentru lucrări mari, cere ofertă de la două ateliere și compară, nu doar prețul final, ci și piesele, manopera și garanția. Orientativ, o revizie simplă poate costa de la câteva sute de lei, iar reparațiile la motor sau cutie pot ajunge la mii. Păstrează o rezervă financiară pentru defecțiuni neprevăzute, mai ales la mașinile mai vechi.</p>",
+ "faq": [
+  {
+   "q": "Ce garanție se acordă pentru reparații?",
+   "a": "Depinde de atelier și de lucrare. Cere garanția în scris, separat pentru piese și manoperă."
+  },
+  {
+   "q": "Pot să-mi aduc piesele proprii?",
+   "a": "Unele ateliere acceptă, dar pot refuza garanția pentru piese aduse de client. Întreabă înainte."
+  },
+  {
+   "q": "Cum aleg între service autorizat și independent?",
+   "a": "Dacă mașina este în garanție, un service autorizat este adesea necesar. Altfel, compară devizele, experiența și recomandările."
+  },
+  {
+   "q": "Fac ITP la service?",
+   "a": "ITP-ul se face doar la stații autorizate. Unele ateliere pot ajuta la pregătirea mașinii."
+  }
+ ],
+ "updated": "2026-12-04"
+}
