@@ -1,0 +1,25 @@
+{
+ "title": "Service auto în Ploiești 2027: ghid pentru șoferi",
+ "description": "Service auto în Ploiești cu adresă, telefon și program. Cum alegi atelierul, ce documente ai nevoie și ce ceri în ofertă înainte de reparație.",
+ "intro_html": "<p>Pe această pagină sunt listate service-urile auto din Ploiești existente în OpenStreetMap, cu adresă și, acolo unde sunt disponibile, telefon și program. Poți filtra rapid după apropiere și apoi suna pentru detalii.</p><p>Ploieștiul are trafic intens spre Prahova și București, așa că merită să alegi un atelier convenabil ca locație și program.</p>",
+ "body_html": "<h2>Ce ai de verificat înainte</h2>\n<p>Înainte de programare, stabilește clar ce vrei: diagnoză, revizie, reparație punctuală sau o lucrare mare. Cu cât descrierea este mai exactă, cu atât oferta primită este mai apropiată de costul final.</p>\n<ul><li><strong>Programarea:</strong> întreabă când poți lăsa mașina și cât durează lucrarea estimată.</li>\n<li><strong>Mașina la schimb:</strong> unele ateliere oferă, altele nu; dacă ai nevoie zilnic de mașină, întreabă din timp.</li>\n<li><strong>Plata:</strong> care sunt variantele (numerar, card, factură pe firmă).</li>\n<li><strong>Specializarea:</strong> motoare diesel, benzină, hibrid sau electrice cer competențe diferite.</li></ul>\n<h2>Documente și pregătire</h2>\n<ol><li>Cartea de identitate a vehiculului sau talonul, pentru fișa de intrare.</li>\n<li>Cartea de service sau istoricul lucrărilor, dacă le ai.</li>\n<li>Codul radio, dacă bateria urmează să fie deconectată.</li>\n<li>Cheia de rezervă sau cheile pentru roți cu piulițe antifurt.</li></ol>\n<h2>Cum citești oferta</h2>\n<p>O ofertă clară enumeră piesele cu denumire și cantitate, manopera pe operațiuni și eventualele consumabile. Dacă vezi o sumă globală fără detalii, cere defalcarea. Compară ofertele pe aceleași lucrări, nu doar totalul: o piesă mai ieftină poate avea o durată de viață mai mică.</p>\n<h2>Revizia sezonieră</h2>\n<ul><li><strong>Înainte de iarnă:</strong> baterie, anvelope, lichid de parbriz, lichid de răcire, ștergătoare, iluminare.</li>\n<li><strong>Înainte de vară:</strong> climatizare, sistem de răcire, frâne și starea anvelopelor.</li>\n<li><strong>Înainte de drumuri lungi:</strong> nivelurile de lichide, presiunea în roți, lumini și frâne.</li></ul>\n<h2>Probleme frecvente</h2>\n<p>Dacă aprinde un martor pe bord, nu-l ignora: unii indică o simplă eroare de senzor, alții necesită oprirea imediată a mașinii. La martorul de ulei sau de temperatură oprește în siguranță și sună pentru asistență. Pentru zgomote la frânare sau o pedală care coboară spre podea, nu continua să rulezi.</p>\n<p>La final, verifică lucrarea efectuată, testează mașina pe un traseu scurt și păstrează factura. Pentru roți și echilibrări vezi și <a href=\"/vulcanizari/ploiesti/\">vulcanizările din Ploiești</a>. Ordinea din listă nu este un clasament.</p>\n<h2>Mașina înainte de ITP</h2><p>Dacă urmează inspecția tehnică periodică, o verificare prealabilă a frânelor, a iluminării, a emisiilor și a stării anvelopelor reduce riscul să fii respins. Cere atelierului o scurtă verificare și remedierea deficiențelor evidente.</p><h2>Cum păstrezi dosarul mașinii</h2><ul><li>Adună într-un dosar toate facturile și fișele de lucru.</li><li>Notează kilometrajul la fiecare lucrare.</li><li>Fotografiază documentele, pentru cazul în care se pierd.</li></ul><p>Un istoric ordonat ajută la diagnosticare, la garanție și la revânzare.</p>\n<h2>Vehicule electrice și hibride</h2><p>Dacă ai o mașină hibridă sau electrică, întreabă dacă atelierul are personal instruit și echipament pentru sistemele de înaltă tensiune. Multe lucrări simple (anvelope, frâne, lichide) pot fi făcute în ateliere obișnuite, dar bateria și electronica de putere cer competențe speciale.</p><h2>Reparații după accident</h2><p>După un eveniment rutier, cere o evaluare a daunelor și compară cu cea a asiguratorului. Verifică dacă se folosesc piese noi, echivalente sau recondiționate și solicită fotografii înainte și după lucrare. Clarifică cine plătește diferențele, dacă există.</p>",
+ "faq": [
+  {
+   "q": "Pot lăsa mașina fără programare?",
+   "a": "Unele ateliere acceptă, dar pentru lucrări de durată este mai sigur să te programezi."
+  },
+  {
+   "q": "Cum știu dacă prețul este corect?",
+   "a": "Cere o ofertă detaliată și, pentru lucrări costisitoare, compar-o cu o a doua ofertă."
+  },
+  {
+   "q": "Ce garanție ar trebui să primesc?",
+   "a": "Depinde de lucrare și de piese. Cere garanția în scris, cu termenul și condițiile."
+  },
+  {
+   "q": "De unde provin datele?",
+   "a": "Din OpenStreetMap. Pot lipsi telefoane sau programe; confirmă înainte de a pleca."
+  }
+ ],
+ "updated": "2026-12-04"
+}

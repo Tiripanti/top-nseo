@@ -1,0 +1,25 @@
+{
+ "title": "Stomatologi în Ploiești 2027: ghid pentru pacienți",
+ "description": "Cabinete stomatologice din Ploiești cu adresă, telefon și program. Ce întrebi la programare, cum te pregătești și când este o urgență dentară.",
+ "intro_html": "<p>Această pagină listează cabinetele stomatologice din Ploiești care apar în OpenStreetMap, cu adresă și, acolo unde sunt disponibile, telefon și program. Poți începe cu cele din apropiere și să suni pentru detalii.</p><p>Costurile și durata unui tratament depind de situația ta, așa că ghidul de mai jos este general și te ajută să pui întrebările potrivite.</p>",
+ "body_html": "<h2>De la ce să pornești</h2>\n<p>Dacă nu ai un medic stomatolog la care mergi regulat, o recomandare de la familie sau prieteni este un bun început, dar merită să verifici și singur câteva lucruri: dacă ți se explică opțiunile, dacă ai timp să decizi și dacă nu ești grăbit să accepți o lucrare costisitoare din prima ședință.</p>\n<h2>Întrebări bune la programare</h2>\n<ul><li>Cât durează consultația și ce include?</li>\n<li>Se pot face radiografii în cabinet sau trebuie să mergi în altă parte?</li>\n<li>Există program seara sau sâmbăta?</li>\n<li>Se pot plăti lucrările în etape?</li>\n<li>Primesc un document cu tratamentele efectuate și cu garanția?</li></ul>\n<h2>Cum decurge un tratament</h2>\n<ol><li><strong>Consultul:</strong> medicul examinează dinții, gingiile și, dacă este cazul, cere o radiografie.</li>\n<li><strong>Planul:</strong> primești recomandări ordonate după urgență, de exemplu întâi eliminarea durerii și a infecțiilor, apoi restaurările.</li>\n<li><strong>Tratamentul:</strong> se efectuează în una sau mai multe ședințe, cu anestezie locală când este necesar.</li>\n<li><strong>Controlul:</strong> se stabilește o revenire pentru verificare, mai ales după lucrări protetice sau tratamente de canal.</li></ol>\n<h2>Despre costuri</h2>\n<p>Prețurile pentru aceleași servicii pot diferi semnificativ între cabinete, în funcție de materiale, tehnologie și experiența medicului. Nu compara doar cifrele: verifică ce este inclus (anestezie, radiografie, materiale, controale ulterioare). O ofertă clară, în scris, este un semn bun de transparență.</p>\n<h2>Copii și anxietate</h2>\n<p>Dacă te temi de dentist sau mergi cu un copil, spune asta la programare. Un medic cu experiență va încetini ritmul, va explica fiecare pas și va programa ședințe scurte. Prima vizită a unui copil poate fi doar una de familiarizare, fără tratament.</p>\n<h2>Când este urgență</h2>\n<p>Durere pulsatilă care nu cedează, față umflată, sângerare care nu se oprește sau dinte pierdut în urma unei lovituri cer programare în aceeași zi. Dacă ai dificultăți la respirație sau la înghițire sau febră mare, mergi la urgențe ori sună la <strong>112</strong>.</p>\n<h2>Igiena de acasă</h2>\n<ul><li>Periaj blând, timp de două minute, de două ori pe zi.</li>\n<li>Ață dentară sau periuțe interdentare zilnic.</li>\n<li>Schimbarea periuței la 3 luni sau mai devreme dacă firele s-au deformat.</li></ul>\n<p>Ghidul nu înlocuiește consultul medical. Pentru medicamente și produse de igienă orală vezi și <a href=\"/farmacii/ploiesti/\">farmaciile din Ploiești</a>.</p>\n<h2>Lucrări protetice și implanturi</h2><p>Coroanele, punțile și implanturile sunt lucrări de durată, cu mai multe etape și cu laborator dentar implicat. Întreabă ce materiale se folosesc, cât durează fabricarea, câte ședințe sunt necesare și ce garanție se acordă. În cazul implanturilor, medicul trebuie să evalueze mai întâi osul și starea gingiilor, iar timpul de vindecare poate varia de la o persoană la alta.</p><h2>Ortodonție</h2><p>Aparatul dentar se poate pune la orice vârstă, nu doar în adolescență, dar planul diferă. Cere un consult, o estimare a duratei și a costurilor lunare și informații despre retainer, necesar după încheierea tratamentului. Igiena în timpul purtării aparatului este esențială.</p>",
+ "faq": [
+  {
+   "q": "Cum aleg un stomatolog în Ploiești?",
+   "a": "Verifică specializarea, cere un plan de tratament clar și alege un cabinet unde ți se răspunde la întrebări fără grabă."
+  },
+  {
+   "q": "Se poate face tratament în rate?",
+   "a": "Unele cabinete oferă plata în etape. Întreabă la programare și cere condițiile în scris."
+  },
+  {
+   "q": "Ce fac dacă am o durere puternică de dinte în weekend?",
+   "a": "Sună la cabinetele cu program de sâmbătă sau la cele care primesc urgențe. Dacă ai febră sau față umflată, mergi la urgențe sau sună la <strong>112</strong>."
+  },
+  {
+   "q": "Datele din listă sunt oficiale?",
+   "a": "Nu, provin din OpenStreetMap și pot fi incomplete. Confirmă programul și serviciile telefonic."
+  }
+ ],
+ "updated": "2026-12-04"
+}

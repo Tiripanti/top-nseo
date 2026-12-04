@@ -1,0 +1,25 @@
+{
+ "title": "Restaurante în Craiova 2027: cum alegi unde mănânci",
+ "description": "Restaurante în Craiova cu adresă, telefon și program. Cum alegi locul potrivit pentru masă în familie, cu prietenii sau eveniment, și ce întrebi la rezervare.",
+ "intro_html": "<p>Mai sus găsești restaurantele din Craiova preluate din OpenStreetMap, cu adresă și, când există, telefon și program. Lista te ajută să vezi ce ai în apropiere, dar alegerea depinde de ocazie și de preferințe.</p><p>Pentru seara de vineri, sâmbătă sau pentru grupuri mari, sună și rezervă din timp.</p>",
+ "body_html": "<h2>Cum alegi un restaurant</h2>\n<p>Un restaurant bun pentru o cină romantică nu este neapărat cel mai potrivit pentru o aniversare cu copii. Gândește-te mai întâi la ocazie și apoi la bucătărie, zonă și buget.</p>\n<ul><li><strong>Ocazia:</strong> masă rapidă de prânz, cină liniștită, ieșire cu grupul sau eveniment.</li>\n<li><strong>Bucătăria:</strong> tradițională românească, internațională, grătar, pizza, paste sau meniuri pentru vegetarieni.</li>\n<li><strong>Locația:</strong> centrul Craiovei este convenabil pe jos, dar parcarea poate fi dificilă seara; în alte zone găsești mai ușor loc.</li>\n<li><strong>Atmosfera:</strong> terasă, grădină, sală liniștită sau cu muzică, aspect important pentru conversație.</li></ul>\n<h2>Ce întrebi la rezervare</h2>\n<ol><li>Numărul exact de persoane și ora, plus toleranța pentru întârziere.</li>\n<li>Dacă există masă în interior sau pe terasă și ce se întâmplă la vreme rea.</li>\n<li>Dacă meniul include opțiuni pentru vegetarieni, pentru alergii sau pentru copii.</li>\n<li>Dacă se percepe un minim de consum, taxă pentru torturi sau pentru muzică live.</li>\n<li>Cum se poate plăti: numerar, card, tichete de masă.</li></ol>\n<h2>Mese cu copii și evenimente</h2>\n<p>Dacă mergi cu copii mici, întreabă dacă există scaune înalte, meniu pentru copii și un spațiu în care pot petrece timpul. Pentru botezuri, aniversări sau mese de firmă, cere o ofertă scrisă cu meniul, numărul de persoane, durata și ce este inclus. Clarifică politica de anulare și avansul solicitat.</p>\n<h2>Alergii și restricții alimentare</h2>\n<p>Dacă ai o alergie, anunț-o la rezervare și din nou la comandă. Întreabă direct cum se pregătesc preparatele și dacă pot apărea urme ale alergenului. Pentru reacții grave, ține cont că o asigurare verbală nu înlocuiește precauția ta.</p>\n<h2>Preț și valoare</h2>\n<p>Un meniu zilnic de prânz este adesea mai avantajos decât o comandă à la carte. Verifică în meniu dacă prețurile sunt pe porție sau la gram și ce include nota de plată. Nu te baza doar pe numărul de stele din aplicații; citește comentariile recente și observă dacă detaliile se repetă.</p>\n<h2>Programul</h2>\n<p>Unele localuri închid mai devreme duminica sau o zi pe săptămână. Cu programul din listă ca reper, sună pentru confirmare. Dacă vrei o cafea sau un desert după masă, vezi și <a href=\"/cafenele/craiova/\">cafenelele din Craiova</a>. Ordinea din listă nu reprezintă un clasament al calității.</p>\n<h2>Sezonalitate și specific local</h2><p>Meniurile se schimbă în funcție de sezon: vara sunt populare terasele și preparatele ușoare, iarna cele consistente, cum ar fi ciorbele, sarmalele sau tocănițele. Dacă vrei să încerci bucătăria regională, întreabă ce se recomandă și ce este pregătit în ziua respectivă. Evită să te bazezi doar pe recenzii vechi: o bucătărie se poate schimba mult în timp.</p><h2>Accesibilitate</h2><p>Dacă ai nevoie de acces pentru cărucior sau pentru persoane cu dificultăți de deplasare, întreabă la rezervare despre trepte, lifturi și toalete accesibile.</p>\n<h2>Terase și sezon cald</h2><p>Vara, locurile de pe terasă se ocupă repede, mai ales seara. Întreabă dacă terasa este acoperită, dacă există încălzire în sezonul rece și dacă se mai servește la ore târzii. Pentru liniște, alege o masă departe de intrare și de bar.</p>",
+ "faq": [
+  {
+   "q": "Trebuie să rezerv masă într-un restaurant din Craiova?",
+   "a": "În weekend și pentru grupuri este recomandat. În timpul săptămânii, de multe ori găsești loc fără rezervare."
+  },
+  {
+   "q": "Cum aflu dacă au meniu pentru vegetarieni?",
+   "a": "Întreabă la rezervare sau cere meniul. Anunță și restricțiile alimentare la comandă."
+  },
+  {
+   "q": "Pot organiza o aniversare într-un restaurant?",
+   "a": "Multe localuri acceptă evenimente. Cere o ofertă scrisă cu meniul, durata și condițiile de anulare."
+  },
+  {
+   "q": "Programul din listă este sigur?",
+   "a": "Provine din OpenStreetMap și poate fi depășit. Confirmă telefonic."
+  }
+ ],
+ "updated": "2026-12-04"
+}

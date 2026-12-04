@@ -1,0 +1,25 @@
+{
+ "title": "Restaurante în Galați 2027: unde mănânci și ce întrebi",
+ "description": "Restaurante în Galați cu adresă, telefon și program. Cum alegi între terasă, meniu zilnic sau cină în grup și ce afli înainte de rezervare.",
+ "intro_html": "<p>Pe această pagină sunt restaurantele din Galați existente în OpenStreetMap, cu adresă și, unde sunt disponibile, telefon și program. Poți începe cu cele din apropiere și să suni pentru detalii despre meniu sau rezervare.</p><p>Galațiul are o zonă de promenadă la Dunăre, iar în sezonul cald terasele sunt solicitate, deci rezervarea merită făcută din timp.</p>",
+ "body_html": "<h2>Cum îți alegi locul</h2>\n<p>Un oraș de la Dunăre este asociat adesea cu preparate din pește, dar găsești și bucătărie tradițională, grătar, pizza sau mâncare internațională. Alege după ocazie, nu doar după ce apare primul în listă.</p>\n<ul><li><strong>Prânz rapid:</strong> caută meniul zilnic, de obicei mai avantajos ca preț și mai rapid la servire.</li>\n<li><strong>Cină în doi:</strong> alege un local liniștit, unde se aude conversația, și rezervă masă.</li>\n<li><strong>Familie cu copii:</strong> întreabă de meniu pentru copii și de spațiu de joacă.</li>\n<li><strong>Grup mare:</strong> sună cu câteva zile înainte și cere o ofertă pentru meniu fix.</li></ul>\n<h2>Pești și fructe de mare</h2>\n<p>Dacă alegi un preparat din pește, întreabă dacă este proaspăt sau congelat, cum se calculează prețul (pe porție sau la 100 g) și ce garnitură include. Peștele la grătar se servește de obicei întreg, iar greutatea afișată poate fi cea înainte de preparare. Cere lămuriri ca nota să nu te surprindă.</p>\n<h2>Înainte de a pleca</h2>\n<ol><li>Verifică programul, mai ales duminica și în zilele de sărbătoare.</li>\n<li>Sună pentru rezervare dacă vrei masă în weekend sau pe terasă.</li>\n<li>Întreabă dacă există parcare sau dacă locul este accesibil cu transportul în comun.</li>\n<li>Confirmă modalitățile de plată, inclusiv cardul și tichetele de masă.</li></ol>\n<h2>Livrare și comenzi la pachet</h2>\n<p>Unele restaurante oferă livrare sau ridicare personală. Întreabă despre timpul estimat, comanda minimă, taxa de livrare și zona acoperită. Pentru comenzi mari, sună în loc să folosești doar aplicațiile, pentru a evita neînțelegerile.</p>\n<h2>Alergii și restricții</h2>\n<p>Dacă ai alergii, anunță de la început. Spune ce nu poți consuma și cere să afli ingredientele preparatului. Pentru alergii severe, precauția rămâne a ta, iar asigurările generale nu garantează absența urmelor.</p>\n<h2>Citirea notei de plată</h2>\n<p>Verifică dacă s-au adăugat servicii sau extra, cum ar fi pâinea sau garnituri, și dacă prețurile corespund meniului. Bacșișul este opțional și se acordă după experiența ta.</p>\n<p>Pentru o cafea sau un desert vezi și <a href=\"/cafenele/galati/\">cafenelele din Galați</a>. Ordinea din listă nu este un clasament.</p>\n<h2>Gânduri despre buget</h2><p>Stabilește din start un buget pe persoană și întreabă prețurile băuturilor, care pot ridica nota mai mult decât mâncarea. Meniurile fixe pentru grupuri sunt adesea mai previzibile, iar la masa à la carte merită să ceri recomandări pentru porții, ca să nu comanzi în exces.</p><h2>Mese de firmă și evenimente</h2><p>Pentru o masă de echipă, trimite din timp numărul de persoane, o limită de buget și eventualele restricții alimentare. Cere oferta în scris și confirmă data cu o zi înainte.</p>\n<h2>Zone și deplasare</h2><p>Dacă alegi un loc în afara centrului, verifică traseul, parcarea și cum ajungi înapoi seara. Pentru grupuri, stabilește din timp cine conduce sau folosește un taxi. Un loc pe malul Dunării poate fi mai aglomerat în weekendurile de vară, așa că pleacă mai devreme.</p>",
+ "faq": [
+  {
+   "q": "Cum găsesc un restaurant cu pește în Galați?",
+   "a": "Caută în listă după numele sau tipul de bucătărie și sună pentru a verifica meniul și disponibilitatea."
+  },
+  {
+   "q": "Este nevoie de rezervare pe terasă?",
+   "a": "În weekend și în serile calde este recomandat să rezervi, mai ales pentru grupuri."
+  },
+  {
+   "q": "Se poate comanda la pachet?",
+   "a": "Multe localuri oferă comenzi la pachet sau livrare. Confirmă telefonic condițiile."
+  },
+  {
+   "q": "De unde sunt datele?",
+   "a": "Din OpenStreetMap, deci pot fi incomplete sau depășite. Verifică înainte de deplasare."
+  }
+ ],
+ "updated": "2026-12-04"
+}

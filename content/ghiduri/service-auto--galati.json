@@ -1,0 +1,25 @@
+{
+ "title": "Service auto în Galați 2027: cum alegi atelierul",
+ "description": "Service auto în Galați cu adresă, telefon și program. Ce verifici înainte să lași mașina, cum citești devizul și cum eviți surprizele la facturare.",
+ "intro_html": "<p>Mai sus găsești service-urile auto din Galați preluate din OpenStreetMap, cu adresă și, unde există, telefon și program. Sunt un punct de plecare pentru a vedea ce ai aproape de casă sau de serviciu.</p><p>Pentru lucrări mai ample sună în prealabil, descrie problema și întreabă dacă atelierul lucrează pe marca mașinii tale.</p>",
+ "body_html": "<h2>Cum alegi un service auto</h2>\n<p>Un atelier bun nu este neapărat cel mai ieftin sau cel mai mare. Contează comunicarea, transparența și capacitatea de a rezolva defectul real, nu doar simptomele.</p>\n<ul><li><strong>Marca și tipul lucrării:</strong> un service de mecanică generală poate fi suficient pentru revizie, dar electronica și transmisiile cer adesea echipamente specifice.</li>\n<li><strong>Diagnoza:</strong> întreabă dacă există tester și cum se taxează diagnosticarea; uneori se scade din costul reparației.</li>\n<li><strong>Piesele:</strong> cere să știi dacă sunt originale, echivalente de calitate sau recondiționate.</li>\n<li><strong>Termenul:</strong> un termen realist și anunțarea întârzierilor sunt semne de seriozitate.</li>\n<li><strong>Garanția:</strong> ce acoperă pentru piese și pentru manoperă și pentru cât timp.</li></ul>\n<h2>Devizul și acordul</h2>\n<ol><li>Cere o ofertă scrisă, cu piese și manoperă separate.</li>\n<li>Stabilește pragul de la care atelierul trebuie să te sune înainte de a continua.</li>\n<li>Cere să-ți fie returnate piesele înlocuite, dacă dorești să le vezi.</li>\n<li>Păstrează factura și fișa de lucru; sunt necesare pentru garanție.</li></ol>\n<h2>Pregătirea mașinii</h2>\n<p>Notează simptomele: zgomote, vibrații, martori aprinși, comportamentul la rece sau la cald. Fotografiază bordul (kilometraj, martori) și caroseria. Scoate obiectele personale și lasă doar documentele necesare. Dacă defectul apare intermitent, un filmuleț scurt făcut cu telefonul poate fi util mecanicului.</p>\n<h2>Lucrări uzuale și periodicitate</h2>\n<ul><li><strong>Revizie:</strong> ulei și filtre, conform cărții tehnice a mașinii.</li>\n<li><strong>Frâne:</strong> plăcuțe, discuri și lichid de frână; zgomotele sau pedala moale nu se amână.</li>\n<li><strong>Suspensie și direcție:</strong> uzura apare mai repede pe drumurile cu denivelări.</li>\n<li><strong>Climatizare:</strong> verificată de regulă înainte de sezonul cald.</li>\n<li><strong>Distribuția:</strong> intervalul de schimb recomandat de producător contează; ignorarea lui poate duce la avarii costisitoare.</li></ul>\n<h2>Semnale de atenție</h2>\n<p>Fii precaut dacă ți se cere avans mare fără ofertă, dacă nu primești explicații la întrebări simple sau dacă lucrările sunt prezentate ca urgente fără o justificare clară. O a doua părere este legitimă pentru reparații costisitoare.</p>\n<p>Ordinea din listă nu reprezintă un clasament. Pentru roți și anvelope vezi și <a href=\"/vulcanizari/galati/\">vulcanizările din Galați</a>; tarifele diferă de la caz la caz, deci confirmă telefonic.</p>\n<h2>Mașini second-hand</h2><p>Dacă ai cumpărat o mașină second-hand, o verificare completă la un service înainte de a o folosi intens este o investiție bună: ulei și filtre, curele, frâne, suspensie, lichide și o citire a erorilor. Întreabă dacă pot analiza istoricul lucrărilor și starea generală, apoi ia o decizie informată privind reparațiile prioritare.</p><h2>Anvelope, baterie și iluminare</h2><p>Pe lângă mecanica propriu-zisă, verifică adâncimea profilului anvelopelor, data de fabricație a bateriei și alinierea farurilor. Acestea influențează siguranța și sunt verificate și la ITP.</p>\n<h2>Când merită o a doua părere</h2><p>Pentru reparații de valoare mare, cum ar fi motorul, cutia de viteze sau un sistem electronic, cere o a doua evaluare în alt atelier. Compară diagnosticul, nu doar prețul. Dacă două ateliere ajung la aceeași concluzie, ai o certitudine mai mare. Dacă diferă mult, cere explicații concrete despre defect și despre ce a fost verificat. Nu lăsa mașina demontată pe termen lung fără un acord clar.</p><h2>Reclamații</h2><p>Dacă nu ești mulțumit de o lucrare, contactează mai întâi atelierul, în scris, cu fotografii și factura. Păstrează dovezile și cere remedierea în termenul din garanție.</p>",
+ "faq": [
+  {
+   "q": "Cum evit costurile neașteptate la service?",
+   "a": "Cere o ofertă scrisă și stabilește că ești sunat înainte de orice lucrare suplimentară."
+  },
+  {
+   "q": "Pot cere să văd piesele înlocuite?",
+   "a": "Da, este o practică normală. Spune-o înainte de lucrare, ca piesele să fie păstrate."
+  },
+  {
+   "q": "Trebuie să fac revizia numai la service autorizat?",
+   "a": "Nu neapărat, dar păstrează facturile și respectă specificațiile producătorului, mai ales cât timp mașina este în garanție."
+  },
+  {
+   "q": "Cât de actuale sunt datele din listă?",
+   "a": "Provin din OpenStreetMap și pot fi depășite. Sună înainte să te deplasezi."
+  }
+ ],
+ "updated": "2026-12-04"
+}

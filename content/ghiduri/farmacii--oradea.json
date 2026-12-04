@@ -1,0 +1,25 @@
+{
+ "title": "Farmacii în Oradea 2027: program, telefon, sfaturi",
+ "description": "Farmacii în Oradea cu adresă, telefon și program. Ce să verifici înainte de a pleca, cum cauți o farmacie deschisă târziu și ce să întrebi farmacistul.",
+ "intro_html": "<p>Pe această pagină găsești farmaciile din Oradea preluate din OpenStreetMap, cu adresă și, unde există, telefon și program de funcționare. Poți alege rapid o unitate din apropierea locuinței, a locului de muncă sau a unui cabinet medical.</p><p>Orele de funcționare pot varia în weekend și de sărbători, deci pentru situații urgente confirmă telefonic.</p>",
+ "body_html": "<h2>Cum alegi o farmacie în Oradea</h2>\n<p>Oradea este un oraș compact, iar farmaciile sunt răspândite atât în centru, cât și în cartierele mari. Pentru majoritatea nevoilor este suficientă cea mai apropiată unitate deschisă, dar câteva criterii te pot ajuta să alegi mai bine.</p>\n<ul><li><strong>Locația:</strong> pentru tratamente de lungă durată, o farmacie pe drumul de zi cu zi te scutește de deplasări suplimentare.</li>\n<li><strong>Programul real:</strong> verifică ora de închidere, mai ales sâmbătă și duminică.</li>\n<li><strong>Disponibilitatea:</strong> pentru medicamente mai rare, un telefon prealabil evită drumurile inutile.</li>\n<li><strong>Explicațiile primite:</strong> o farmacie bună îți explică pe scurt cum se administrează produsul, nu doar îți dă cutia.</li></ul>\n<h2>Cum citești prospectul și eticheta</h2>\n<ol><li>Verifică <strong>data de expirare</strong> și forma farmaceutică (comprimate, sirop, picături).</li>\n<li>Citește <strong>contraindicațiile</strong>: alergii, sarcină, alăptare, boli cronice.</li>\n<li>Reține intervalul dintre doze așa cum a fost recomandat de medic, nu cel presupus.</li>\n<li>Păstrează medicamentul conform indicațiilor, ferit de lumină și de umiditate, departe de copii.</li></ol>\n<h2>Rețete și documente</h2>\n<p>Pentru rețetele compensate ai nevoie de rețeta emisă de medic, de cardul de sănătate și de un act de identitate. Dacă ți s-a prescris un tratament pe termen lung, întreabă medicul de familie cât timp este valabilă prescripția și când trebuie reînnoită, ca să nu rămâi fără medicamente în plin weekend.</p>\n<h2>Când ai nevoie de ajutor după program</h2>\n<p>Dacă cauți o farmacie seara târziu, filtrează lista după programul afișat și sună. Dacă farmacia nu răspunde, afișul de la intrare indică de regulă cea mai apropiată unitate cu program prelungit. Pentru urgențe reale, nu aștepta: apelează <strong>112</strong>.</p>\n<h2>Sfaturi practice</h2>\n<ul><li>Ține o mică trusă de prim ajutor acasă și verifică la fiecare câteva luni datele de expirare.</li>\n<li>Nu combina mai multe produse cu aceeași substanță activă fără să afli de la farmacist.</li>\n<li>Pentru copii și vârstnici, cere explicații suplimentare despre administrare.</li>\n<li>Nu cumpăra și nu primi medicamente din surse neverificate.</li></ul>\n<p>Textul are caracter general și nu înlocuiește consultul medical. Dacă simptomele persistă, programează o consultație; poți găsi cabinete în pagina <a href=\"/stomatologi/oradea/\">stomatologi din Oradea</a> sau pe paginile de clinici medicale.</p>\n<h2>Produse și servicii în farmacie</h2><p>În afara medicamentelor, multe farmacii din Oradea vând produse dermatocosmetice, vitamine, articole ortopedice și dispozitive de măsurare a tensiunii sau a glicemiei. Unele pot oferi măsurarea tensiunii sau consiliere pentru utilizarea dispozitivelor. Întreabă ce servicii sunt disponibile în unitatea pe care o alegi, pentru că ele diferă de la o farmacie la alta.</p><h2>Medicamente pentru călătorii</h2><p>Dacă pleci din țară sau într-o excursie lungă, ia medicamentele de uz cronic într-o cantitate suficientă, în ambalajul original, și o copie a rețetei. Pentru zborurile și trecerile de frontieră, verifică regulile privind substanțele controlate. Cere medicului o listă cu denumirea internațională a substanței active, utilă în străinătate.</p>\n<h2>Întrebări despre rețete electronice</h2><p>Rețeta electronică este emisă de medic și o poți prezenta farmacistului cu datele de identificare. Dacă nu ești sigur ce documente trebuie să ai la tine, întreabă medicul la finalul consultului.</p>",
+ "faq": [
+  {
+   "q": "Există farmacii non-stop în Oradea?",
+   "a": "Unele unități pot avea program prelungit sau non-stop. Caută în listă și <strong>confirmă telefonic</strong> înainte să pleci."
+  },
+  {
+   "q": "Ce documente îmi trebuie pentru o rețetă compensată?",
+   "a": "De regulă rețeta, cardul de sănătate și actul de identitate. Dacă ai dubii, întreabă medicul sau farmacistul."
+  },
+  {
+   "q": "Pot primi un înlocuitor pentru un medicament?",
+   "a": "Farmacistul poate propune un produs cu aceeași substanță activă, dar înlocuirea trebuie să fie în acord cu recomandarea medicului."
+  },
+  {
+   "q": "De unde provin datele din listă?",
+   "a": "Din OpenStreetMap. Pot exista diferențe față de programul actual, așa că verifică înainte de deplasare."
+  }
+ ],
+ "updated": "2026-12-04"
+}
