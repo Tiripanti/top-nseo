@@ -1,0 +1,25 @@
+{
+ "title": "Optici în Iași 2027: ghid pentru ochelari",
+ "description": "Optici în Iași cu adresă, telefon și program. Cum alegi ochelarii sau lentilele, ce verifici la rețetă și ce întrebi înainte să cumperi, în 2027.",
+ "intro_html": "<p>Mai sus găsești magazinele de optică din Iași preluate din OpenStreetMap, cu adresă și, unde există, telefon și program. Aici cumperi rame, lentile de ochelari și lentile de contact, iar unele magazine oferă și verificarea vederii.</p><p>Disponibilitatea serviciilor diferă de la un magazin la altul, deci întreabă înainte să te deplasezi. Verifică serviciile înainte de a pleca. Merită verificat.</p>",
+ "body_html": "<h2>De la rețetă la ochelari</h2>\n<p>Pentru ochelari corectori ai nevoie, de regulă, de o prescripție de la un medic oftalmolog sau de un consult optometric. Rețeta indică dioptriile, astigmatismul și, după caz, distanța dintre pupile. Dacă nu ai făcut un control de mult timp sau ai disconfort, dureri de cap ori vedere încețoșată, merită o consultație la medic înainte de a comanda ochelari noi. Poți vedea și <a href=\"/clinici-medicale/iasi/\">clinicile medicale din Iași</a>.</p>\n<h2>Cum alegi magazinul</h2>\n<ul><li><strong>Consult în magazin:</strong> unele oferă testare a vederii; întreabă cine o face și ce calificare are.</li>\n<li><strong>Atelier propriu:</strong> un atelier în care se montează lentilele poate scurta termenul de livrare.</li>\n<li><strong>Termene:</strong> află în cât timp sunt gata ochelarii, mai ales pentru lentile speciale.</li>\n<li><strong>Garanție și ajustări:</strong> cere să știi ce acoperă garanția și dacă reglarea ramelor este gratuită.</li>\n<li><strong>Adaptare:</strong> la ochelari noi sau progresivi, e normal ca adaptarea să dureze câteva zile; întreabă la cine revii dacă nu te simți confortabil.</li></ul>\n<h2>Cum alegi lentilele și rama</h2>\n<h3>Tipuri de lentile</h3>\n<p>Lentilele monofocale corectează o singură distanță. Cele bifocale și progresive combină mai multe distanțe și sunt folosite mai ales după vârsta la care apare prezbiopia. Există și tratamente suplimentare: anti-reflex, filtru pentru lumină albastră sau fotocromatic. Întreabă ce aduce fiecare tratament în cazul tău și cât costă în plus.</p>\n<h3>Rama</h3>\n<p>Alege o ramă comodă, care nu strânge și nu alunecă. Contează și greutatea, mai ales dacă porți ochelarii toată ziua. Probează mai multe modele și verifică dacă lentilele tale, cu dioptrii mari, se potrivesc în ramă.</p>\n<h2>Lentile de contact</h2>\n<p>Se recomandă după un consult care stabilește tipul și curbura potrivită. Respectă programul de înlocuire și regulile de igienă; nu dormi cu lentilele dacă nu ai primit acest acord. La roșeață, durere sau sensibilitate la lumină, scoate lentilele și mergi la medic.</p>\n<h2>Înainte să plătești</h2>\n<ol><li>Cere oferta completă: ramă, lentile, tratamente.</li>\n<li>Verifică dacă dioptriile din comandă coincid cu rețeta.</li>\n<li>Întreabă termenul de livrare și condițiile de returnare.</li>\n<li>Păstrează factura și garanția.</li></ol>\n<h2>Ochelari de soare și ochelari pentru calculator</h2>\n<p>Ochelarii de soare cu dioptrii se fac pe aceeași rețetă, dar au lentile speciale și rame potrivite. Verifică protecția UV, care ar trebui să fie menționată clar. Pentru lucrul îndelungat la calculator, unele persoane aleg lentile cu filtru sau cu corecție pentru distanța intermediară; întreabă ce ți se potrivește și nu cumpăra doar după reclamă.</p>\n<h2>Copii și adolescenți</h2>\n<p>La copii, controlul vederii se face la medic, nu doar la magazin. Ramele trebuie să fie rezistente și bine reglate, iar lentilele din material ușor și sigur. Cere explicații despre garanție în caz de rupere și despre cât de des e bine să verifici dioptriile.</p>\n<p>Prețurile variază mult în funcție de ramă și de tipul lentilei, așa că nu poți compara corect decât oferte pentru același produs. Datele din listă pot fi incomplete; sună înainte.</p>",
+ "faq": [
+  {
+   "q": "Am nevoie de rețetă pentru ochelari?",
+   "a": "De regulă da, pentru ochelari corectori, de la un medic oftalmolog sau un specialist. Magazinul te poate lămuri ce se acceptă."
+  },
+  {
+   "q": "Cât durează să fie gata ochelarii?",
+   "a": "Depinde de lentilă și de atelier. Unele sunt gata în câteva zile, altele cer mai mult. Întreabă la comandă."
+  },
+  {
+   "q": "Pot să-mi schimb doar lentilele?",
+   "a": "De multe ori da, dacă rama este în stare bună și compatibilă. Cere părerea opticianului."
+  },
+  {
+   "q": "Cum știu dacă programul din listă e valabil?",
+   "a": "Datele vin din OpenStreetMap și pot fi vechi. Sună înainte pentru confirmare."
+  }
+ ],
+ "updated": "2026-12-04"
+}

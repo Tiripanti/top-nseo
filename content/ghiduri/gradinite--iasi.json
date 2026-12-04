@@ -1,0 +1,25 @@
+{
+ "title": "Grădinițe în Iași 2027: cum alegi grădinița potrivită",
+ "description": "Grădinițe în Iași cu adresă, telefon și program. Ce să verifici la înscriere, ce documente se cer și cum alegi între stat și privat în 2027.",
+ "intro_html": "<p>Mai sus găsești grădinițele din Iași preluate din OpenStreetMap, cu adresă și, unde există, telefon și program. Alegerea grădiniței influențează rutina zilnică a întregii familii, așa că merită comparate mai multe variante. Alege cu calm, după nevoile copilului.</p><p>Înscrierile și locurile disponibile diferă de la an la an, deci contactează unitatea pentru informații actualizate. Alege cu calm, în funcție de nevoile copilului și ale familiei.</p>",
+ "body_html": "<h2>Stat sau privat?</h2>\n<p>Grădinițele de stat funcționează în cadrul învățământului public și au proceduri de înscriere stabilite la nivel județean. Cele private își stabilesc singure regulile și tarifele, de obicei au grupe mai mici și programe mai flexibile, dar costă mai mult. Nu există o variantă universal mai bună; contează ce ai nevoie: program prelungit, apropiere de casă, metodă educațională sau prezența unui grup mic.</p>\n<h2>Criterii practice de alegere</h2>\n<ul><li><strong>Distanța:</strong> un drum scurt până la grădiniță contează mult dimineața, mai ales în Iași, unde traficul poate fi aglomerat.</li>\n<li><strong>Programul:</strong> verifică ora de deschidere și de închidere și dacă există program prelungit.</li>\n<li><strong>Numărul de copii pe grupă:</strong> grupele mai mici înseamnă, de regulă, mai multă atenție pentru fiecare copil.</li>\n<li><strong>Spațiile:</strong> curte, sală de joacă, condiții de somn și grupuri sanitare adaptate vârstei.</li>\n<li><strong>Masa:</strong> cum se pregătește mâncarea, cine stabilește meniul și cum sunt tratate alergiile.</li>\n<li><strong>Personalul:</strong> cere informații despre educatori, ajutoare și raportul adult-copii.</li></ul>\n<h2>Vizita la grădiniță</h2>\n<p>Dacă este posibil, mergi la o vizită împreună cu copilul. Observă cum comunică personalul cu copiii, cât de curate sunt spațiile și ce atmosferă este în grupă. Pune întrebări despre adaptare, despre cum se anunță părinții în caz de boală și despre activitățile zilnice.</p>\n<h2>Documente frecvent solicitate</h2>\n<p>Lista variază, dar de obicei se cer certificatul de naștere al copilului, actele de identitate ale părinților, adeverință medicală sau fișa de vaccinări, uneori și dovada domiciliului. Pentru unitățile de stat, calendarul și criteriile de înscriere se publică de către inspectoratul școlar, deci urmărește comunicările oficiale. Întreabă fiecare grădiniță ce documente cere, pentru că regulile interne diferă.</p>\n<h2>Costuri la grădinița privată</h2>\n<p>Întreabă clar ce include taxa lunară: masa, activitățile suplimentare, materialele, excursiile. Cere contractul în prealabil și citește clauzele privind plata în perioadele de absență sau vacanță.</p>\n<h2>Adaptarea copilului</h2>\n<p>Primele săptămâni pot fi dificile. Vorbește cu educatoarea despre un program gradual și despre obiceiurile copilului. Dacă ai nevoie și de un control medical, poți consulta <a href=\"/clinici-medicale/iasi/\">clinicile medicale din Iași</a>.</p>\n<h2>Ce înseamnă o zi bună la grădiniță</h2>\n<p>O zi echilibrată include joacă liberă, activități ghidate, timp petrecut afară, masă și odihnă. Întreabă cum este organizat programul și cât spațiu rămâne pentru joacă. Un mediu bun încurajează autonomia: copiii își pun singuri hainele, își strâng jucăriile și învață să împartă. Dacă ai un copil cu nevoi speciale, alergii sau o dietă particulară, discută deschis cu conducerea și cere să vezi cum se aplică măsurile în practică.</p>\n<h2>Comunicarea cu familia</h2>\n<p>Verifică modul în care educatorii țin legătura cu părinții: grup de mesaje, întâlniri periodice, fișe de progres. Întreabă și cum se gestionează situațiile de urgență sau bolile contagioase, ca să știi la ce să te aștepți de la început.</p>\n<p>Datele din listă pot fi incomplete. Sună și confirmă disponibilitatea locurilor înainte de a amâna o decizie.</p>",
+ "faq": [
+  {
+   "q": "Când se fac înscrierile la grădiniță în Iași?",
+   "a": "Pentru unitățile de stat, calendarul îl stabilește inspectoratul școlar și se publică oficial. Grădinițele private pot accepta înscrieri pe parcurs, în funcție de locuri."
+  },
+  {
+   "q": "Ce documente sunt necesare?",
+   "a": "De obicei certificatul de naștere, actele părinților și documente medicale. Lista exactă o confirmi la unitate."
+  },
+  {
+   "q": "Cum aleg între grădiniță de stat și privată?",
+   "a": "Compară distanța, programul, mărimea grupei, condițiile și costurile. O vizită cu copilul ajută mult."
+  },
+  {
+   "q": "Datele din listă sunt actuale?",
+   "a": "Provin din OpenStreetMap și pot fi neactualizate. Confirmă telefonic programul și locurile disponibile."
+  }
+ ],
+ "updated": "2026-12-04"
+}
