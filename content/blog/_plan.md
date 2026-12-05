@@ -11,12 +11,13 @@
 
 - 2026-12-04 — rezervare-masa-revelion-2027-restaurant-ghid
 
+- 2026-12-05 — acte-notar-vanzare-cumparare-imobil-2027
+
 ## Coadă
 4. cât costă un implant dentar
 5. cât costă o plombă și un detartraj
 6. analize medicale anuale: ce include un check-up
 7. vaccinuri obligatorii pentru câine și pisică
-8. acte la notar pentru vânzare-cumpărare
 9. acte la notar pentru succesiune
 10. cât costă permisul auto
 11. grădiniță de stat vs privată
