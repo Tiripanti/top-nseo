@@ -1,0 +1,25 @@
+{
+ "title": "Veterinari în Oradea 2027: cabinete și ghid practic",
+ "description": "Cabinete veterinare din Oradea cu adresă, telefon și program. Ce întrebi înainte de vizită, calendarul vaccinărilor și ce faci când apare o urgență.",
+ "intro_html": "<p>Lista de mai sus reunește cabinetele și clinicile veterinare din Oradea găsite în OpenStreetMap, cu adresă și, unde există, telefon și program. Te poate ajuta să alegi un medic aproape de casă pentru controale, vaccinări sau probleme neprevăzute.</p><p>Dacă animalul tău are o urgență, sună înainte să pornești: așa afli dacă cineva îl poate primi imediat. Sună înainte pentru urgențe. Sună înainte pentru detalii, rezervări sau programări.</p>",
+ "body_html": "<h2>Ce să iei în calcul când alegi un cabinet</h2>\n<ul><li><strong>Specializare:</strong> cabinetele sunt de obicei orientate spre câini și pisici; pentru păsări, iepuri, reptile sau animale de fermă întreabă din start dacă există experiență.</li>\n<li><strong>Program:</strong> contează orele de seară, weekendul și existența unei linii de urgență.</li>\n<li><strong>Servicii în același loc:</strong> ecografie, radiografie, analize și mici intervenții chirurgicale evită drumuri în plus.</li>\n<li><strong>Comunicare:</strong> medicul ar trebui să explice diagnosticul, opțiunile de tratament și costurile estimate.</li>\n<li><strong>Acces:</strong> un loc de parcare apropiat face diferența când ai un animal bolnav.</li></ul>\n<h2>Prima vizită: ce aduci</h2>\n<ol><li>Carnetul de sănătate sau pașaportul, dacă există.</li>\n<li>Datele ultimelor vaccinări și deparazitări.</li>\n<li>Lista scurtă a simptomelor: de când apar, ce a mâncat animalul, dacă a vomitat sau are febră.</li>\n<li>O probă de materii fecale, dacă medicul a cerut-o.</li>\n<li>Lesă sau cușcă de transport, pentru siguranța tuturor.</li></ol>\n<h2>Vaccinări și prevenție</h2>\n<p>Puii primesc primele vaccinuri la câteva săptămâni de la naștere, conform schemei stabilite de medic, iar rapelurile se fac anual sau la intervalele recomandate. Vaccinul antirabic este obligatoriu pentru câini în România. Pe lângă vaccinare, discută despre deparazitarea internă și externă, mai ales în sezonul căpușelor și al puricilor, și despre microcipare, care este obligatorie pentru câini și foarte recomandată pentru pisici.</p>\n<h2>Semne care nu așteaptă</h2>\n<p>Mergi la veterinar fără întârziere dacă observi: dificultăți de respirație, convulsii, vomă sau diaree repetată, abdomen umflat, imposibilitatea de a urina, lovituri sau căderi, consum de substanțe toxice sau o rană care sângerează. Nu da medicamente umane animalului fără indicația medicului, pentru că multe sunt periculoase.</p>\n<h2>Costuri</h2>\n<p>Prețurile diferă mult în funcție de cabinet și de procedură. <em>Orientativ</em>, o consultație de rutină costă de regulă zeci de lei, în timp ce analizele, ecografiile sau intervențiile chirurgicale pot ajunge la sume mai mari. Cere o estimare înainte de proceduri.</p>\n<h2>Sterilizare și îngrijire de lungă durată</h2>\n<p>Sterilizarea reduce riscul unor boli și al pui nedoriți. Vârsta potrivită se discută cu medicul, în funcție de specie și rasă. Pentru animalele în vârstă, controalele periodice, cu analize de sânge, ajută la depistarea timpurie a problemelor.</p>\n<h2>Pregătirea animalului pentru vizită</h2><p>Pentru pisici și câini care se sperie ușor, folosește un transportor sau o lesă scurtă și vino la ore mai liniștite, dacă poți. Nu hrăni animalul cu câteva ore înainte dacă medicul a cerut asta pentru analize sau anestezie. Notează schimbările de comportament, apetit și somn din ultimele zile; ajută la un diagnostic corect. După vizită, urmează exact schema de tratament și programează controlul recomandat.</p>\n<h2>Animale bătrâne și cu nevoi speciale</h2><p>Câinii și pisicile în vârstă pot avea nevoie de controale mai dese, de o dietă adaptată și de tratamente pentru articulații, dinți sau rinichi. Discută cu medicul despre alimentația potrivită și semnalează orice schimbare de comportament, apetit sau mobilitate. Pentru animalele cronice, întreabă dacă există un plan de monitorizare cu vizite programate.</p>\n<p>Dacă ești pe cale să iei un animal nou, vezi și <a href=\"/pet-shop/oradea/\">magazinele pet shop din Oradea</a> pentru hrană și accesorii.</p>",
+ "faq": [
+  {
+   "q": "Pot merge fără programare?",
+   "a": "Depinde de cabinet. Multe primesc și fără programare, dar <strong>sunând înainte</strong> eviți așteptarea."
+  },
+  {
+   "q": "Cât de des se vaccinează un câine adult?",
+   "a": "De regulă anual, după schema stabilită de medic; vaccinul antirabic este obligatoriu."
+  },
+  {
+   "q": "Ce fac dacă am o urgență noaptea?",
+   "a": "Sună cabinetele din listă care anunță permanență; dacă nu răspunde nimeni, caută o clinică cu program non-stop."
+  },
+  {
+   "q": "Pot da animalului paracetamol sau ibuprofen?",
+   "a": "<strong>Nu.</strong> Multe medicamente umane sunt toxice pentru câini și pisici; cere întâi sfatul medicului veterinar."
+  }
+ ],
+ "updated": "2026-12-05"
+}

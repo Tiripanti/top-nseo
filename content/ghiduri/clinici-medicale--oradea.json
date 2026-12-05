@@ -1,0 +1,25 @@
+{
+ "title": "Clinici medicale în Oradea 2027: ghid pentru pacienți",
+ "description": "Clinici medicale din Oradea cu adresă, telefon și program. Cum alegi o clinică, ce acte iei la consultație și diferența dintre servicii private și decontate.",
+ "intro_html": "<p>Pe această pagină găsești clinicile și centrele medicale din Oradea preluate din OpenStreetMap, cu adresă și, atunci când sunt publice, telefon și program. Lista te ajută să compari locații și să alegi una convenabilă ca distanță și orar.</p><p>Informațiile de pe site sunt orientative; pentru specialități, tarife și programări sună direct la clinică. Verifică programul înainte de deplasare. Sună înainte pentru detalii, rezervări sau programări.</p>",
+ "body_html": "<h2>Cum alegi o clinică</h2>\n<ul><li><strong>Specialitățile disponibile:</strong> o clinică cu mai multe specialități și laborator în același loc te scutește de drumuri.</li>\n<li><strong>Programare:</strong> multe unități lucrează cu programări; întreabă cât de repede poți ajunge la un specialist.</li>\n<li><strong>Decontare:</strong> unele clinici au contract cu Casa de Asigurări de Sănătate, altele sunt exclusiv private. Clarifică din start.</li>\n<li><strong>Abonamente medicale:</strong> dacă ai abonament la o rețea, verifică dacă locația din Oradea este în rețea.</li>\n<li><strong>Tarife:</strong> cere lista de prețuri sau o estimare înainte de investigații.</li></ul>\n<h2>Ce documente iei la consultație</h2>\n<ol><li>Cartea de identitate și, dacă ai, cardul de sănătate.</li>\n<li>Bilet de trimitere de la medicul de familie, dacă vrei consultație decontată.</li>\n<li>Rezultatele analizelor, ecografiilor sau investigațiilor anterioare.</li>\n<li>Lista medicamentelor pe care le iei în prezent.</li>\n<li>Întrebările tale, notate pe scurt, ca să nu uiți nimic în cabinet.</li></ol>\n<h2>Servicii private și servicii decontate</h2>\n<p>În sistemul public, accesul la specialist se face prin medicul de familie, cu bilet de trimitere, iar serviciile sunt decontate în limita contractului unității. În sistemul privat plătești consultația direct sau prin abonament, dar de obicei obții programări mai rapide. Multe persoane combină cele două variante: investigația rapidă la privat, tratamentul de lungă durată prin medicul de familie.</p>\n<h2>Pregătirea pentru analize și investigații</h2>\n<p>Pentru recoltări de sânge se recomandă, de regulă, să fii pe nemâncate, dar instrucțiunile exacte le primești de la clinică. Pentru ecografii abdominale sau investigații speciale pot exista reguli diferite despre dietă și hidratare. Întreabă la programare, ca să nu pierzi timpul.</p>\n<h2>Urgențe</h2>\n<p>Clinicile private nu înlocuiesc urgența. Pentru dureri în piept, dificultăți de respirație, accident vascular suspectat, hemoragii sau traumatisme grave, sună la <strong>112</strong>. Pentru probleme mai puțin grave, dar urgente, verifică dacă clinica are program de permanență sau cabinet de gardă.</p>\n<h2>Sfaturi practice</h2>\n<ul><li>Ajunge cu 10-15 minute mai devreme pentru completarea formularelor.</li>\n<li>Cere un document scris cu diagnosticul și recomandările.</li>\n<li>Dacă ai dubii, o a doua opinie este un drept al tău.</li>\n<li>Păstrează un dosar cu rezultatele, în format fizic sau digital.</li></ul>\n<h2>Cum îți pregătești vizita</h2><p>Notează-ți simptomele, momentul în care au apărut și ce a ameliorat sau agravat starea. Medicii lucrează mai eficient când au informații clare. Dacă iei medicamente sau suplimente, include-le pe listă, împreună cu alergiile cunoscute. Pentru copii și persoane în vârstă, vino însoțit de cineva care cunoaște istoricul medical.</p><p>După consultație, întreabă dacă ai nevoie de un control ulterior și cum poți contacta clinica pentru întrebări, fără să aștepți o nouă programare.</p>\n<h2>Drepturile tale ca pacient</h2><p>Ai dreptul la informații clare despre diagnostic, tratament și costuri, la confidențialitatea datelor medicale și la acordul tău informat înainte de proceduri. Poți cere copii ale documentelor medicale și poți alege o altă clinică dacă nu ești mulțumit. Dacă ai o nemulțumire, începe prin a o discuta cu managerul clinicii, apoi, dacă este nevoie, apelează la instituțiile competente.</p>\n<p>Informațiile din acest ghid sunt generale și nu înlocuiesc sfatul medicului. Dacă ai nevoie și de medicamente, vezi <a href=\"/farmacii/oradea/\">farmaciile din Oradea</a>.</p>",
+ "faq": [
+  {
+   "q": "Am nevoie de trimitere pentru clinică privată?",
+   "a": "Nu, de obicei nu. Trimiterea este necesară doar pentru serviciile <strong>decontate</strong> de casa de asigurări."
+  },
+  {
+   "q": "Cum aflu dacă o clinică are contract cu CAS?",
+   "a": "Întreabă direct la recepție sau pe site-ul clinicii; lista unităților în contract o poți verifica și la casa de asigurări."
+  },
+  {
+   "q": "Pot cere rezultatele online?",
+   "a": "Multe clinici oferă acest serviciu; întreabă la recepție cum îl activezi."
+  },
+  {
+   "q": "Ce fac într-o urgență?",
+   "a": "Sună la <strong>112</strong>. Clinicile private nu înlocuiesc serviciile de urgență."
+  }
+ ],
+ "updated": "2026-12-05"
+}
