@@ -1,0 +1,25 @@
+{
+ "title": "Clinici medicale în Galați 2027: cum alegi",
+ "description": "Clinici medicale din Galați cu adresă, telefon și program. Cum alegi specialistul, ce acte iei la consult și cum te pregătești pentru analize și investigații.",
+ "intro_html": "<p>Mai sus sunt clinicile și centrele medicale din Galați preluate din OpenStreetMap, cu adresă și, unde există, telefon și program. Lista te ajută să găsești rapid o unitate din zona ta și să o contactezi pentru programare.</p><p>Informațiile de pe pagină sunt generale și nu înlocuiesc sfatul medicului. Pentru orice problemă de sănătate, consultă un specialist.</p>",
+ "body_html": "<h2>Cum alegi o clinică medicală</h2>\n<p>Primul pas este să știi de ce ai nevoie: consult într-o anumită specialitate, analize, imagistică sau investigații pentru un control periodic. Unele clinici au multe specialități într-un singur loc, altele sunt mai restrânse, dar pot avea experiență mai mare într-un domeniu.</p>\n<h3>Ce întrebi la programare</h3>\n<ul><li>Ce specialități sunt disponibile și în ce zile primește fiecare medic?</li>\n<li>Se lucrează cu bilet de trimitere și cu casa de asigurări sau doar în regim privat?</li>\n<li>Se acceptă abonamente medicale sau asigurări private?</li>\n<li>Care este tariful consultației și ce include (de exemplu, ecografie sau EKG)?</li>\n<li>În cât timp se primesc rezultatele analizelor și cum le obții?</li></ul>\n<h2>Ce iei la consult</h2>\n<p>Ia actul de identitate, cardul de sănătate dacă îl ai, biletul de trimitere (dacă este cazul) și documentele medicale anterioare: analize, scrisori medicale, imagistică. Notează simptomele, de când apar și ce medicamente iei. O listă scurtă de întrebări te ajută să nu uiți nimic în timpul consultului.</p>\n<h2>Analize și investigații: pregătire</h2>\n<p>Multe analize de sânge se recoltează dimineața, pe nemâncate; clinica îți spune exact cât trebuie să stai fără mâncare. Pentru ecografii abdominale sau pelviene există indicații despre alimentație și vezică plină. Nu opri medicamentele pe cont propriu înainte de investigații: discută cu medicul.</p>\n<h2>Medic de familie, medic privat sau urgență</h2>\n<ul><li><strong>Medicul de familie</strong> este prima opțiune pentru probleme obișnuite și pentru trimiteri.</li>\n<li><strong>Clinica privată</strong> oferă de regulă programări mai rapide și mai multă flexibilitate, cu costuri proprii.</li>\n<li><strong>Urgența</strong> (durere în piept, dificultăți de respirație, pierderea cunoștinței, traumatisme grave) nu se rezolvă la o clinică: sună la <strong>112</strong>.</li></ul>\n<h2>Prețuri</h2>\n<p>Tarifele variază după specialitate, vechimea medicului și investigațiile incluse. Cere de la început prețul consultului și al eventualelor investigații suplimentare, ca să știi la ce să te aștepți. Unele clinici oferă pachete de control, dar compară ce analize conțin înainte de a le alege.</p>\n<h2>Drepturile tale ca pacient</h2>\n<p>Ai dreptul să primești explicații pe înțelesul tău despre diagnostic și tratament, să ceri o a doua opinie și să primești copii ale documentelor medicale. Păstrează toate rezultatele, ideal într-un dosar sau în format digital, pentru controale viitoare.</p>\n<p>Dacă ai nevoie de un specialist dintr-un domeniu apropiat, vezi și <a href=\"/stomatologi/galati/\">stomatologii din Galați</a> sau <a href=\"/farmacii/galati/\">farmaciile din oraș</a>.</p>\n<h2>Cum compari două clinici</h2><p>Dacă ai două variante, compară nu doar prețul, ci și timpul de așteptare, disponibilitatea medicilor, claritatea informațiilor oferite la telefon și modul în care sunt livrate rezultatele. O clinică la care primești răspuns politicos și informații exacte la prima convorbire are, de regulă, o organizare bună și în restul activității.</p><h2>Pachete de control periodic</h2><p>Multe unități oferă pachete de investigații pentru adulți sau pentru persoane peste 40 de ani. Citește ce analize conțin, la ce interval se recomandă repetarea și dacă medicul interpretează rezultatele într-un consult separat. Un pachet nu înlocuiește evaluarea medicului de familie, ci o completează.</p><h2>Copii și vârstnici</h2><p>Pentru copii, caută clinici cu pediatru și cu program flexibil după ore. Pentru vârstnici, contează accesul fără trepte, lifturile și timpul de așteptare. Dacă mergi însoțit, anunță recepția cu o zi înainte.</p>",
+ "faq": [
+  {
+   "q": "Am nevoie de bilet de trimitere la o clinică privată?",
+   "a": "În regim privat, de regulă nu. Pentru servicii decontate de casa de asigurări, da; confirmă la programare."
+  },
+  {
+   "q": "Cum mă programez la un medic specialist?",
+   "a": "Sună la numărul din listă sau mergi la recepție și cere o programare cu data și ora disponibile."
+  },
+  {
+   "q": "Cât durează să primesc rezultatele analizelor?",
+   "a": "Depinde de analiză; multe sunt gata în aceeași zi sau a doua zi. Întreabă la recoltare."
+  },
+  {
+   "q": "Ce fac într-o urgență?",
+   "a": "Sună imediat la <strong>112</strong>; nu aștepta o programare."
+  }
+ ],
+ "updated": "2026-12-05"
+}

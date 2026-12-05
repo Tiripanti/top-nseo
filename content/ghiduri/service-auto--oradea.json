@@ -1,0 +1,25 @@
+{
+ "title": "Service auto în Oradea 2027: ghid de alegere",
+ "description": "Service-uri auto din Oradea cu adresă, telefon și program. Ce verifici înainte de reparație, cum ceri deviz și cum eviți surprizele la factură.",
+ "intro_html": "<p>Mai sus găsești service-urile auto din Oradea preluate din OpenStreetMap, cu adresă și, unde există, telefon și program de lucru. Sunt incluse atât ateliere mici de mecanică, cât și service-uri mai mari, cu mai multe posturi.</p><p>Înainte să lași mașina, sună și descrie problema, cere un deviz estimativ și întreabă dacă piesele pot fi aduse în ziua următoare. Așa eviți surprizele de la final.</p>",
+ "body_html": "<h2>Cum alegi un service auto în Oradea</h2>\n<p>Un service bun este cel care îți explică problema pe înțelesul tău și îți arată piesa înlocuită. Nu există o regulă perfectă, dar câteva criterii practice reduc riscul unei experiențe proaste.</p>\n<h3>Criterii utile</h3>\n<ul><li><strong>Specializarea:</strong> unele ateliere se concentrează pe anumite mărci sau pe tipuri de lucrări (electrică, diagnoză, cutii automate). Întreabă dacă au lucrat des pe modelul tău.</li>\n<li><strong>Echipamentul de diagnoză:</strong> la mașinile moderne, un tester potrivit mărcii face diferența dintre o depistare corectă și schimbat piese la întâmplare.</li>\n<li><strong>Devizul:</strong> cere estimare scrisă sau măcar pe mesaj, cu manoperă și piese separate.</li>\n<li><strong>Piesele:</strong> întreabă dacă sunt noi, originale sau echivalente și cere să ți se păstreze piesele vechi, dacă dorești să le vezi.</li>\n<li><strong>Garanția:</strong> manopera și piesele au, în mod normal, o perioadă de garanție; află durata înainte de lucrare.</li></ul>\n<h2>Ce să pregătești înainte de vizită</h2>\n<p>Notează simptomele: când apar (la rece, la cald, în viraje), ce zgomot se aude, dacă se aprinde vreun martor. Ia cu tine cartea de service, certificatul de înmatriculare și cheia de siguranță a roților, dacă o ai. O descriere clară scurtează diagnosticul și, implicit, costul.</p>\n<h2>Revizia periodică</h2>\n<p>Intervalul de schimb pentru ulei și filtre este dat de producător și diferă între modele; o regulă frecventă este la <strong>10.000–15.000 km sau o dată pe an</strong>, dar verifică manualul mașinii. Nu uita de plăcuțele și discurile de frână, lichidul de frână, bateria și anvelopele înainte de iarnă. Pentru anvelope poți consulta și <a href=\"/vulcanizari/oradea/\">vulcanizările din Oradea</a>.</p>\n<h2>Prețuri: ordine de mărime</h2>\n<p>Orientativ, manopera orară în ateliere diferă mult în funcție de dotare și de tipul de lucrare, iar piesele pot varia de câteva ori între variantele echivalente și cele originale. Un preț corect se judecă după deviz și după marcă, nu după un tarif spus în aer. Dacă oferta pare mult prea mică, întreabă ce piese include.</p>\n<h2>Semnale de atenție</h2>\n<ul><li>Refuzul de a oferi orice estimare sau factură.</li>\n<li>Presiunea de a aproba imediat lucrări suplimentare nediscutate.</li>\n<li>Imposibilitatea de a vedea piesele înlocuite.</li>\n<li>Lipsa oricărui act la predarea mașinii.</li></ul>\n<h2>Dacă rămâi pe drum</h2>\n<p>Dacă mașina se oprește, aprinde-ți avariile, scoate triunghiul reflectorizant și, dacă ești pe drumurile din jurul Oradei, ia legătura cu un serviciu de tractare sau cu asigurătorul, dacă ai asistență rutieră. Apoi poți suna un service din listă pentru preluare.</p>\n<h2>După reparație</h2>\n<p>Cere factura și, dacă se poate, o scurtă probă de drum împreună cu mecanicul. Verifică dacă martorii de bord s-au stins și păstrează documentele pentru garanție. Cele mai multe neînțelegeri se rezolvă ușor când totul este scris de la început.</p>\n<h2>Întreținerea de iarnă</h2><p>Înainte de sezonul rece verifică bateria, lichidul de răcire, ștergătoarele, becurile și sistemul de încălzire. O baterie slabă cedează adesea la prima dimineață geroasă, iar un antigel diluit poate afecta motorul. Dacă mașina are mulți ani, o verificare completă la început de toamnă poate evita avarii mai scumpe.</p><h2>ITP și acte</h2><p>Înainte de inspecția tehnică periodică, rezolvă problemele evidente: becuri, frâne, emisii. Păstrează la îndemână documentele mașinii și facturile de service, utile la revânzare.</p>",
+ "faq": [
+  {
+   "q": "Cum aflu dacă un service din Oradea este deschis sâmbăta?",
+   "a": "Programul apare în listă acolo unde este disponibil; confirmă totuși telefonic înainte să mergi."
+  },
+  {
+   "q": "Trebuie să cer deviz?",
+   "a": "Da, mai ales pentru lucrări peste o simplă schimbare de ulei: cere estimare cu piese și manoperă separate."
+  },
+  {
+   "q": "Pot aduce piesele mele?",
+   "a": "Depinde de atelier. Unele acceptă, dar pot limita garanția; întreabă înainte."
+  },
+  {
+   "q": "Cât de des fac revizia?",
+   "a": "Urmează manualul mașinii; frecvent este vorba de o dată pe an sau la intervalul de kilometri indicat de producător."
+  }
+ ],
+ "updated": "2026-12-05"
+}

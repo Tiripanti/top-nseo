@@ -1,0 +1,25 @@
+{
+ "title": "Veterinari în Galați 2027: cabinete pentru animale",
+ "description": "Cabinete veterinare din Galați cu adresă, telefon și program. Cum alegi medicul, ce vaccinuri și acte ai nevoie și ce faci într-o urgență pentru animalul tău.",
+ "intro_html": "<p>Lista de mai sus cuprinde cabinetele și clinicile veterinare din Galați preluate din OpenStreetMap, cu adresă și, acolo unde există, telefon și program. O poți folosi pentru controale periodice, vaccinări sau situații care nu pot aștepta.</p><p>Sună înainte, mai ales dacă animalul este suferind: unele cabinete lucrează doar cu programare, iar altele au program prelungit.</p>",
+ "body_html": "<h2>Cum alegi un cabinet veterinar</h2>\n<p>Un bun medic veterinar ascultă povestea ta, examinează animalul cu blândețe și explică opțiunile de tratament, inclusiv costurile. Nu te grăbi să alegi doar după apropiere: merită să fii confortabil cu persoana căreia îi încredințezi animalul.</p>\n<h3>Criterii practice</h3>\n<ul><li><strong>Specia:</strong> câini și pisici sunt tratați în majoritatea cabinetelor, dar pentru păsări, rozătoare sau reptile întreabă dacă există experiență.</li>\n<li><strong>Dotările:</strong> ecograf, radiografie și laborator propriu simplifică diagnosticul, dar nu sunt obligatorii la fiecare vizită.</li>\n<li><strong>Programul:</strong> caută cabinete cu program de seară sau weekend, utile când nu poți veni în timpul zilei.</li>\n<li><strong>Urgențele:</strong> află dacă există serviciu de gardă și ce faci în afara orelor de program.</li>\n<li><strong>Comunicarea:</strong> ai dreptul să primești devizul înainte de proceduri mai ample.</li></ul>\n<h2>Vaccinuri, deparazitare, microcip</h2>\n<p>Pentru câini și pisici se recomandă un plan de vaccinare stabilit împreună cu medicul, în funcție de vârstă și stil de viață. Vaccinul antirabic este obligatoriu pentru câini. Deparazitarea internă și externă se face periodic, iar microcipul și înregistrarea în registrul de evidență sunt cerute pentru câinii cu stăpân. Cere medicului să completeze carnetul de sănătate și păstrează-l la îndemână.</p>\n<h2>Ce aduci la prima vizită</h2>\n<ul><li>Carnetul de sănătate, dacă există.</li>\n<li>O listă cu mâncarea și tratamentele curente.</li>\n<li>O mostră de scaun sau de urină, dacă medicul a cerut-o.</li>\n<li>Lesă sau cușcă de transport; pisicile călătoresc mai liniștite într-o cușcă acoperită cu o pătură.</li></ul>\n<h2>Urgențe veterinare</h2>\n<p>Se consideră urgență: dificultăți de respirație, convulsii, hemoragii, traumatisme după un accident, imposibilitatea de a urina, vărsături repetate, balonare sau suspiciunea de intoxicație. Sună cabinetul din listă care are program prelungit, descrie situația și întreabă ce poți face pe drum. Nu da medicamente pentru oameni animalului: multe sunt toxice.</p>\n<h2>Prețuri orientative</h2>\n<p>Un consult de rutină costă mai puțin decât o procedură cu anestezie sau o investigație imagistică. Tarifele diferă după specie, greutatea animalului și complexitatea cazului. Cere o estimare înainte de chirurgii, sterilizări sau tratamente de durată și întreabă dacă prețul include controlul de după.</p>\n<h2>Prevenția</h2>\n<p>O alimentație potrivită, mișcare, control dentar și vizite periodice reduc riscul de boli grave. La animalele în vârstă, controalele mai dese ajută la depistarea timpurie a problemelor.</p>\n<p>Pentru hrană și accesorii vezi și <a href=\"/pet-shop/galati/\">pet shop-urile din Galați</a>.</p>\n<h2>Sterilizarea și castrarea</h2><p>Sterilizarea reduce riscul unor afecțiuni și previne puii nedoriți. Momentul potrivit depinde de specie, rasă și vârstă, deci discută cu medicul. Întreabă ce analize se fac înainte, ce tip de anestezie se folosește, cât durează recuperarea și ce control este inclus în preț.</p><h2>Alimentația</h2><p>Hrana potrivită vârstei și greutății animalului previne obezitatea, una dintre cele mai frecvente probleme la câini și pisici. Cere sfatul medicului înainte de a schimba brusc dieta și nu oferi resturi de la masă, ciocolată, struguri, ceapă sau usturoi, care pot fi periculoase.</p><h2>Călătorii cu animalul</h2><p>Dacă pleci în străinătate, ai nevoie de microcip, vaccin antirabic valabil și pașaport european pentru animale de companie. Mergi la cabinet cu suficient timp înainte, pentru că unele proceduri au termene de așteptare.</p>",
+ "faq": [
+  {
+   "q": "Cât de des duc câinele la veterinar?",
+   "a": "Cel puțin o dată pe an pentru control și vaccinuri; la animalele tinere sau în vârstă, mai des."
+  },
+  {
+   "q": "Care sunt semnele unei urgențe?",
+   "a": "Dificultăți de respirație, convulsii, hemoragii, traumatisme, imposibilitatea de a urina sau suspiciunea de intoxicație."
+  },
+  {
+   "q": "Vaccinul antirabic este obligatoriu?",
+   "a": "Pentru câini, da. Pentru pisici este recomandat, mai ales dacă ies afară."
+  },
+  {
+   "q": "Pot cere un deviz înainte de tratament?",
+   "a": "Da, pentru proceduri ample ai dreptul să primești o estimare a costurilor."
+  }
+ ],
+ "updated": "2026-12-05"
+}

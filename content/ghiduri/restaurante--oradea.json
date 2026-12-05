@@ -1,0 +1,25 @@
+{
+ "title": "Restaurante în Oradea 2027: ghid pentru masă",
+ "description": "Restaurante din Oradea cu adresă, telefon și program. Cum alegi localul potrivit, când rezervi și ce întrebi despre meniu, alergeni și evenimente.",
+ "intro_html": "<p>Lista de mai sus cuprinde restaurantele din Oradea preluate din OpenStreetMap, cu adresă și, unde sunt disponibile, telefon și program. Este un punct de plecare pentru o masă în doi, o cină de familie sau o ieșire cu colegii.</p><p>Sună înainte pentru rezervare, mai ales vineri și sâmbătă seara, și verifică programul, pentru că orele de închidere se schimbă în funcție de sezon.</p>",
+ "body_html": "<h2>Cum alegi restaurantul potrivit</h2>\n<p>Începe de la ocazie, nu de la local. O cină de afaceri cere liniște și servire promptă, o masă cu copii cere spațiu și meniu flexibil, iar o aniversare cere o zonă în care grupul nu deranjează pe nimeni. Odată clar scopul, restrângi lista foarte repede.</p>\n<h3>Întrebări utile la telefon</h3>\n<ul><li>Există masă liberă la ora dorită și cât timp o păstrează localul fără prezentare?</li>\n<li>Este o zonă separată sau sală pentru grupuri mai mari?</li>\n<li>Se poate plăti cu cardul și se emit bonuri separate pentru mai multe persoane?</li>\n<li>Există terasă și este încălzită sau acoperită când vremea se strică?</li>\n<li>Se acceptă animale de companie sau există loc de joacă pentru copii?</li></ul>\n<h2>Meniul, alergenii și regimurile speciale</h2>\n<p>Dacă ai alergii sau urmezi un regim (vegetarian, fără gluten, fără lactoză), spune de la început și cere detalii despre ingrediente. Personalul ar trebui să știe ce conține fiecare preparat; dacă nu poate răspunde clar, alege alt local. Pentru post sau regim vegetal, multe localuri au opțiuni, dar nu toate le marchează în meniu.</p>\n<h2>Prețuri: ce înseamnă „orientativ”</h2>\n<p>Nota de plată depinde de tipul de local, de ce comanzi și de băuturi, mai ales de alcool. Meniul zilei, acolo unde există, este de obicei varianta cea mai accesibilă la prânz. Verifică în meniu dacă prețurile sunt cu TVA și dacă se adaugă taxă de servire. Nu te baza pe o medie spusă de alții: mai bine ceri meniul înainte sau îl cauți online.</p>\n<h2>Rezervări și ore de vârf</h2>\n<p>Cele mai aglomerate momente sunt vineri și sâmbătă între 19:00 și 21:00, duminica la prânz și în preajma sărbătorilor. Rezervă cu câteva zile înainte pentru grupuri de peste șase persoane și confirmă în ziua respectivă. Dacă vii fără rezervare, o masă mai devreme sau mai târziu este mai ușor de găsit.</p>\n<h2>Evenimente și mese festive</h2>\n<p>Pentru botezuri, nunți mici sau mese de firmă, cere o ofertă pe scris: număr de persoane, meniu, băuturi, ore de închidere, avans și condiții de anulare. Compară cel puțin două oferte și cere să vezi sala înainte să plătești vreun avans.</p>\n<h2>Cum citești recenziile</h2>\n<p>Recenziile sunt utile când vezi același aspect repetat de mai multe persoane (așteptare lungă, porții mici, curățenie). O singură opinie extremă spune puțin. Pe această pagină nu clasificăm localurile și nu oferim note; folosește informațiile practice și propria ta experiență.</p>\n<h2>Alte idei pentru ieșit în oraș</h2>\n<p>Dacă preferi ceva mai relaxat, vezi și <a href=\"/cafenele/oradea/\">cafenelele din Oradea</a> sau <a href=\"/patiserii-brutarii/oradea/\">patiseriile și brutăriile</a> pentru un desert sau un mic dejun.</p>\n<h2>Mese de sezon și produse locale</h2><p>În sezonul rece, multe localuri au meniuri cu preparate calde, supe și mâncăruri la cuptor; vara contează terasa și răcoarea. Dacă îți place gastronomia locală, întreabă ce preparate tradiționale sunt disponibile și dacă ingredientele sunt de sezon. Nu orice local specializat într-o bucătărie internațională are și preparate românești, deci merită verificat meniul.</p><h2>Mic dejun și brunch</h2><p>Dacă vrei un mic dejun în oraș, sună și află de la ce oră se servește și dacă meniul este disponibil în tot weekendul.</p>",
+ "faq": [
+  {
+   "q": "Trebuie să rezerv masă la restaurant în Oradea?",
+   "a": "Pentru weekend seara și pentru grupuri mari, da. În timpul săptămânii la prânz, de obicei găsești loc și fără rezervare."
+  },
+  {
+   "q": "Cum aflu dacă un restaurant are meniu fără gluten?",
+   "a": "Sună și întreabă direct; cere detalii despre ingrediente și despre contaminarea încrucișată."
+  },
+  {
+   "q": "Pot organiza o aniversare într-un restaurant?",
+   "a": "Multe localuri acceptă, dar cere o ofertă scrisă cu meniu, avans și condiții de anulare."
+  },
+  {
+   "q": "Programul din listă este mereu corect?",
+   "a": "Datele vin din OpenStreetMap și pot fi vechi; confirmă telefonic, mai ales în sărbători."
+  }
+ ],
+ "updated": "2026-12-05"
+}

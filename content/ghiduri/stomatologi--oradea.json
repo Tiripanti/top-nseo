@@ -1,0 +1,25 @@
+{
+ "title": "Stomatologi în Oradea 2027: cum alegi cabinetul",
+ "description": "Cabinete stomatologice în Oradea cu adresă, telefon și program. Cum alegi medicul, ce întrebi înainte de tratament și cum gestionezi o urgență dentară.",
+ "intro_html": "<p>Pagina de mai sus adună cabinetele stomatologice din Oradea preluate din OpenStreetMap, cu adresă și, acolo unde există, telefon și program. Poți filtra rapid după zona în care locuiești sau lucrezi și apoi suni pentru programare.</p><p>Oradea este un oraș unde mulți pacienți vin și din județele vecine, așa că programările la ore bune se ocupă repede. Sună cu câteva zile înainte și cere o ofertă scrisă după consult.</p>",
+ "body_html": "<h2>Cum alegi un cabinet stomatologic în Oradea</h2>\n<p>Un cabinet bun nu se recunoaște după decor, ci după felul în care medicul îți explică situația. La prima vizită urmărește dacă ești întrebat despre istoricul medical, alergii și medicamentele pe care le iei, dacă ți se arată pe radiografie sau în oglindă ce anume este problema și dacă primești mai multe variante de tratament, nu doar una.</p>\n<h3>Ce merită verificat înainte de programare</h3>\n<ul><li><strong>Domeniul medicului:</strong> pentru implanturi, aparat dentar, endodonție sau chirurgie, întreabă dacă acesta este un domeniu în care medicul lucrează frecvent.</li>\n<li><strong>Planul de tratament:</strong> pentru lucrări mai ample cere un plan pe etape, cu costuri estimate și durata aproximativă.</li>\n<li><strong>Sterilizarea:</strong> instrumentele se sterilizează și se ambalează; poți întreba liniștit cum se face.</li>\n<li><strong>Garanția lucrărilor:</strong> unele cabinete oferă garanție pentru coroane sau implanturi, dar condițiile (controale periodice, igienizare) trebuie citite înainte.</li>\n<li><strong>Decontarea:</strong> dacă ai abonament medical sau vrei să folosești o asigurare, confirmă telefonic că este acceptată.</li></ul>\n<h2>Cum te pregătești pentru prima vizită</h2>\n<p>Adu un act de identitate, eventual radiografiile mai vechi și o listă cu medicamentele pe care le iei. Menționează dacă ai boli cronice, ești însărcinată sau iei anticoagulante, pentru că tratamentul se poate adapta. Dacă ți-e teamă de dentist, spune-o de la început: medicii obișnuiți cu pacienții anxioși merg mai încet și explică fiecare pas.</p>\n<h2>Prețuri: ce poți aștepta</h2>\n<p>Tarifele diferă mult între cabinete și depind de materiale și de complexitatea cazului. Orientativ, un consult este mai ieftin decât un detartraj cu periaj profesional, iar o obturație costă mai puțin decât o coroană sau un implant. Nu te baza pe un preț spus la telefon pentru o lucrare mare: diferența reală se vede abia după examinare și radiografie.</p>\n<h2>Urgențe dentare</h2>\n<p>Durerea puternică, o față umflată, un dinte spart sau căzut după o lovitură nu trebuie lăsate să treneze. Sună mai întâi cabinetele din listă care afișează program prelungit sau de weekend și spune clar că este urgență. Dacă ai febră, dificultăți la înghițit sau umflătura se extinde, mergi la o unitate de primiri urgențe. Un dinte avulsionat se ține, până la consult, într-un pic de lapte sau ser fiziologic, nu se șterge și nu se usucă.</p>\n<h2>Prevenția te costă mai puțin</h2>\n<p>Un control la șase luni și o igienizare anuală sunt, de regulă, mult mai ieftine decât tratarea unei carii neglijate. Periajul de două ori pe zi, ața dentară și reducerea zahărului dintre mese rămân cele mai eficiente măsuri.</p>\n<h2>Copii și adolescenți</h2>\n<p>Primul control al unui copil se recomandă în jurul vârstei de un an, odată cu apariția primilor dinți. Pentru copii caută un cabinet unde medicul are răbdare, iar vizita nu este grăbită. Pentru adolescenți, ortodonția se discută cel mai bine după erupția dinților definitivi.</p>\n<p>Informațiile de aici sunt generale și nu înlocuiesc consultul unui medic dentist. Dacă vrei să compari și alte servicii medicale din oraș, vezi <a href=\"/clinici-medicale/oradea/\">clinicile medicale din Oradea</a>.</p>",
+ "faq": [
+  {
+   "q": "Cum găsesc un stomatolog deschis sâmbăta în Oradea?",
+   "a": "Verifică în listă programul afișat și sună înainte de deplasare, pentru că orarul de weekend se schimbă des."
+  },
+  {
+   "q": "Cât durează o primă consultație?",
+   "a": "De obicei <strong>20–40 de minute</strong>, în funcție de dacă se face și radiografie sau plan de tratament."
+  },
+  {
+   "q": "Ce fac dacă am o durere de dinte în afara programului?",
+   "a": "Poți lua legătura cu un cabinet care are program prelungit; dacă apar febră sau umflătură extinsă, mergi la urgențe."
+  },
+  {
+   "q": "Trebuie să cer ofertă scrisă?",
+   "a": "Pentru lucrări ample, da: un plan cu etape și costuri te ajută să compari corect cabinetele."
+  }
+ ],
+ "updated": "2026-12-05"
+}

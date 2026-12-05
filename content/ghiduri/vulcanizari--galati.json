@@ -1,0 +1,25 @@
+{
+ "title": "Vulcanizări în Galați 2027: ghid pentru anvelope",
+ "description": "Vulcanizări din Galați cu adresă, telefon și program. Când schimbi anvelopele, ce înseamnă echilibrarea și cum eviți o reparație făcută pe fugă.",
+ "intro_html": "<p>Pagina de mai sus listează vulcanizările din Galați preluate din OpenStreetMap, cu adresă și, unde există, telefon și program. Sunt utile atât pentru schimbul sezonier, cât și pentru o pană apărută pe drum.</p><p>La începutul iernii și al primăverii cozile cresc, deci o programare telefonică sau o vizită dimineața devreme îți economisește timp.</p>",
+ "body_html": "<h2>Când mergi la vulcanizare</h2>\n<p>Cele mai frecvente motive sunt schimbul anvelopelor de vară cu cele de iarnă, repararea unei pene, echilibrarea roților și verificarea presiunii. Un reper practic folosit de mulți șoferi este temperatura medie: sub aproximativ 7°C, anvelopele de iarnă oferă, în general, o aderență mai bună. În Galați, unde iernile pot aduce vânt, polei și ceață, nu merită să aștepți ultimul moment.</p>\n<h3>Ce se face la o schimbare completă</h3>\n<ol><li>Se demontează roțile de pe mașină.</li>\n<li>Se demontează anvelopa de pe jantă și se verifică starea ei.</li>\n<li>Se montează anvelopa nouă sau cea de sezon, cu ventil nou, dacă este cazul.</li>\n<li>Se echilibrează roata pe aparat.</li>\n<li>Se remontează pe mașină și se strâng piulițele la cuplul indicat.</li></ol>\n<h2>Cum alegi o vulcanizare</h2>\n<ul><li><strong>Echipamentul:</strong> aparatele de montaj moderne reduc riscul de zgâriere a jantelor, mai ales la jante din aliaj și anvelope cu profil jos.</li>\n<li><strong>Experiența cu mărimea ta:</strong> pentru SUV sau anvelope run-flat întreabă dacă pot lucra pe dimensiunea ta.</li>\n<li><strong>Prețul pe roată:</strong> cere o ofertă clară pentru montaj, echilibrare și ventile, ca să nu apară adaosuri neașteptate.</li>\n<li><strong>Stocul:</strong> dacă vrei să cumperi anvelope, întreabă dacă există pe stoc sau se comandă și în cât timp.</li>\n<li><strong>Programarea:</strong> multe ateliere lucrează pe rând, dar unele acceptă programări în perioadele aglomerate.</li></ul>\n<h2>Reparația unei pene</h2>\n<p>Nu orice pană se poate repara. În general, o gaură mică în zona benzii de rulare poate fi remediată corect, dar tăieturile din flanc sau găurile mari impun înlocuirea anvelopei. Cere să se demonteze roata și să se inspecteze interiorul; o reparație făcută doar din exterior este, de obicei, provizorie. Dacă ai un kit de umflare, trateaz-o ca soluție de moment și mergi la un atelier cât mai repede.</p>\n<h2>Presiune, uzură și vechime</h2>\n<p>Verifică presiunea lunar, la rece, după valorile din manualul mașinii sau de pe stâlpul portierei. Adâncimea minimă legală a profilului este de <strong>1,6 mm</strong>, dar pe ploaie și zăpadă un profil mai adânc contează mult. Uită-te și la data fabricației (codul DOT): anvelopele foarte vechi se degradează chiar dacă arată bine.</p>\n<h2>Prețuri</h2>\n<p>Tarifele pentru montaj și echilibrare diferă după diametrul jantei, tipul anvelopei și dacă mașina are senzori de presiune. Cere o ofertă pentru toate cele patru roți și întreabă dacă prețul include depozitarea, ventilele și curățarea jantelor. Orientativ, un schimb sezonier costă mai mult pentru jante mari și pentru anvelope cu profil jos.</p>\n<h2>Depozitarea anvelopelor</h2>\n<p>Unele ateliere oferă depozitare sezonieră. Dacă le ții acasă, spală-le, marchează poziția fiecărei roți și păstrează-le într-un loc răcoros, ferit de soare, de preferință pe suport sau suprapuse, nu direct pe beton umed.</p>\n<p>Pentru probleme mecanice care nu țin de roți, vezi și <a href=\"/service-auto/galati/\">service-urile auto din Galați</a>.</p>\n<h2>Sfaturi pentru drumuri lungi</h2><p>Înainte de un drum lung, verifică presiunea inclusiv la roata de rezervă sau la kitul de umflare, uită-te la flancuri și ia în calcul sarcina mașinii. Încărcătura mare cere o presiune ușor mai ridicată, conform manualului. După zeci de kilometri de la montaj, strânge din nou piulițele, mai ales la jante din aliaj.</p>",
+ "faq": [
+  {
+   "q": "Când schimb anvelopele de iarnă în Galați?",
+   "a": "Un reper obișnuit este când temperaturile coboară constant sub aproximativ 7°C; nu aștepta prima ninsoare."
+  },
+  {
+   "q": "Cât durează un schimb complet de anvelope?",
+   "a": "De obicei <strong>30–60 de minute</strong>, în funcție de coadă și de tipul de roți."
+  },
+  {
+   "q": "Este necesară echilibrarea?",
+   "a": "Da, după fiecare montaj de anvelopă nouă sau remontare, pentru a evita vibrațiile."
+  },
+  {
+   "q": "Pana se poate repara mereu?",
+   "a": "Nu. Tăieturile din flanc și găurile mari de obicei impun înlocuirea anvelopei."
+  }
+ ],
+ "updated": "2026-12-05"
+}

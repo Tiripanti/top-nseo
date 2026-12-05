@@ -1,0 +1,25 @@
+{
+ "title": "Vulcanizări în România 2027: ghid pentru anvelope",
+ "description": "Vulcanizări din România cu adresă, telefon și program. Ghid despre schimbul sezonier, echilibrare, reparația penelor și alegerea unui atelier de încredere.",
+ "intro_html": "<p>Alege un oraș pentru a vedea vulcanizările din zona ta, cu adresă și, unde există, telefon și program, preluate din OpenStreetMap. Orașele mari au zeci de ateliere, iar cele mici cel puțin câteva puncte de montaj.</p><p>Mai jos găsești reperele generale care te ajută să alegi corect, indiferent de localitate.</p>",
+ "body_html": "<h2>Ce face o vulcanizare</h2>\n<p>O vulcanizare montează și demontează anvelope, echilibrează roțile, repară penele și, de multe ori, vinde anvelope noi sau second-hand. Unele oferă și verificarea geometriei, depozitare sezonieră sau diagnosticarea senzorilor de presiune.</p>\n<h2>Când ai nevoie de ea</h2>\n<ul><li><strong>Schimb sezonier:</strong> primăvara și toamna, când treci între anvelope de vară și de iarnă.</li>\n<li><strong>Pană:</strong> când pierzi presiune sau găsești un obiect în anvelopă.</li>\n<li><strong>Vibrații la volan:</strong> semn frecvent că roțile au nevoie de echilibrare.</li>\n<li><strong>Uzură neuniformă:</strong> poate indica probleme de geometrie sau presiune greșită.</li>\n<li><strong>Înainte de o călătorie lungă:</strong> verifică presiunea și starea generală.</li></ul>\n<h2>Cum alegi un atelier</h2>\n<p>Caută o vulcanizare cu aparate adecvate dimensiunii roții tale, cu prețuri afișate sau comunicate clar și cu un program potrivit. Întreabă dacă lucrează pe jante mari, anvelope run-flat sau mașini cu senzori de presiune. Un atelier bun explică ce face și te lasă să vezi anvelopa demontată.</p>\n<h2>Ce să verifici la anvelope</h2>\n<p>Trei lucruri contează: adâncimea profilului (minimum legal <strong>1,6 mm</strong>), vechimea (codul DOT de pe flanc) și starea laterală (crăpături, umflături). Anvelopele de iarnă sunt marcate cu simbolul de munte cu fulg de zăpadă; cele all-season sunt un compromis și nu înlocuiesc în orice situație anvelopele de iarnă.</p>\n<h2>Presiunea corectă</h2>\n<p>Valorile recomandate se găsesc în manualul mașinii sau pe un autocolant de la portieră. Verifică lunar, cu anvelopele reci. O presiune prea mică crește consumul și uzura, iar una prea mare reduce aderența.</p>\n<h2>Prețuri</h2>\n<p>Tarifele depind de diametrul jantei, de tipul anvelopei și de oraș. Cere o ofertă pe set complet, cu montaj, echilibrare și ventile. Fii atent la diferența dintre prețul pe roată și prețul pe set.</p>\n<h2>Siguranța pe iarnă</h2>\n<p>Anvelopele de iarnă sunt obligatorii în anumite condiții de drum acoperit cu zăpadă sau gheață, iar în multe țări europene regulile sunt stricte. În România, verifică legislația în vigoare înainte de a călători în zone montane sau în străinătate.</p>\n<h2>Găsește un atelier în orașul tău</h2>\n<p>Pagini pentru orașe mari: <a href=\"/vulcanizari/bucuresti/\">București</a>, <a href=\"/vulcanizari/cluj-napoca/\">Cluj-Napoca</a> și <a href=\"/vulcanizari/timisoara/\">Timișoara</a>. Alege orașul tău din lista paginii pentru a vedea ateliere apropiate.</p>\n<h2>Greșeli frecvente</h2><ul><li>Montarea anvelopelor de dimensiuni sau indici de viteză diferiți pe aceeași axă.</li><li>Neverificarea piulițelor după câțiva zeci de kilometri de la schimb.</li><li>Ignorarea vibrațiilor, care uzează suspensia și anvelopele.</li><li>Folosirea anvelopelor foarte vechi doar pentru că profilul pare bun.</li></ul><h2>Întrebări de pus la telefon</h2><p>Înainte să mergi, întreabă cât durează lucrarea, dacă este necesară programare, dacă prețul include echilibrarea și ventilele și ce garanție oferă atelierul pentru reparații. Dacă ai jante din aliaj sau senzori de presiune, menționează acest lucru, pentru că procedura și timpul se pot schimba. Un răspuns clar și politicos este un semn bun, iar evazivitatea la preț este un motiv să mai suni în altă parte.</p><h2>Mașina electrică sau SUV</h2><p>Pentru vehicule grele, cum sunt SUV-urile și mașinile electrice, anvelopele sunt mai mari și au cerințe specifice de sarcină. Verifică indicele de încărcare și întreabă dacă atelierul are echipament potrivit, ca să eviți deteriorarea jantelor.</p>",
+ "faq": [
+  {
+   "q": "De ce vibrează volanul?",
+   "a": "Cel mai des din cauza roților neechilibrate; o echilibrare rezolvă de obicei problema."
+  },
+  {
+   "q": "Care este adâncimea minimă a profilului?",
+   "a": "Legal, <strong>1,6 mm</strong>; pentru iarnă se recomandă mai mult."
+  },
+  {
+   "q": "Cât de des verific presiunea?",
+   "a": "Lunar și înainte de drumuri lungi, cu anvelopele reci."
+  },
+  {
+   "q": "Merită anvelopele all-season?",
+   "a": "Sunt un compromis; pentru zone cu iarnă aspră, cele de iarnă rămân mai sigure."
+  }
+ ],
+ "updated": "2026-12-05"
+}
